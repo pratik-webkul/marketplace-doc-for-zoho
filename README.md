@@ -1,1 +1,1 @@
-# marketplace-doc-for-zoho
+# marketplace-doc-for-wix
