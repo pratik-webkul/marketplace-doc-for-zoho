@@ -13,7 +13,7 @@ All the Product related configurations can be done from this menu.
 
 Here, you can provide an option to add/edit/delete the products to your sellers, you can enable the option to auto-approve your products, auto-enable the added products and much more.
 
-[![product configuration Multivendor Marketplace for Shopify by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/1-7.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/1-7.png)
+[![product configuration Multivendor Marketplace for Zoho Commerce by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/1-7.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2017/11/1-7.png)
 
 <!-- ### Add Video to Product
 
@@ -164,13 +164,13 @@ Now, while adding products to the marketplace (admin panel or seller panel), you
 
 [![Add-Product-Admin-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Add-Product-Admin-1-1200x627.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/12/Add-Product-Admin-1-1200x627.png)
 
-Know in-depth: [https://webkul.com/blog/minimum-purchase-quantity-multi-vendor-marketplace-for-shopify/](https://webkul.com/blog/minimum-purchase-quantity-multi-vendor-marketplace-for-shopify/)
+Know in-depth: [https://webkul.com/blog/minimum-purchase-quantity-multi-vendor-marketplace-for-zoho commerce/](https://webkul.com/blog/minimum-purchase-quantity-multi-vendor-marketplace-for-zoho commerce/)
 
 ### SHOPIFY-MULTIVENDOR PRODUCT SYNC
 
-If you make any changes to your products from Shopify end, you need to sync the products each time with the app to reflect the updates made at the multivendor end too.
+If you make any changes to your products from Zoho Commerce end, you need to sync the products each time with the app to reflect the updates made at the multivendor end too.
 
-_**It is advisable to make any changes in the products at the multivendor end because this way the products get auto-updated at Shopify too. But not vice-versa.**_
+_**It is advisable to make any changes in the products at the multivendor end because this way the products get auto-updated at Zoho Commerce too. But not vice-versa.**_
 
 Let's see the syncing process.
 
@@ -190,9 +190,9 @@ Go to **multivendor admin panel** > **products** > **product listing** > select 
 
 ### Sync Orders Updates
 
-When an item is purchased from your Shopify store, the inventory will only be synced with the app if the item is assigned to any seller registered on your marketplace.
+When an item is purchased from your Zoho Commerce store, the inventory will only be synced with the app if the item is assigned to any seller registered on your marketplace.
 
-Now, to fetch orders into the app, you need to click the Sync Orders button and sync your Shopify orders with the app.
+Now, to fetch orders into the app, you need to click the Sync Orders button and sync your Zoho Commerce orders with the app.
 
 [![Orders-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/Orders-Admin-1200x619.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/02/Orders-Admin-1200x619.png)
 
@@ -218,19 +218,19 @@ ALT text is basically your image description. Google bots examine these descrip
 
 For this, visit **Multi-Vendor Marketplace Admin/Seller Panel** > **Products** > **Product Listing** > **Edit Product**:
 
-[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01071527/AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_12_45-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01071527/AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_12_45-1200x597.png)
+[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01071527/AwesomeScreenshot-zoho commerce-trunk-webkul-zoho commerce-mp-admin-index.php-2019-08-01_12_45-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01071527/AwesomeScreenshot-zoho commerce-trunk-webkul-zoho commerce-mp-admin-index.php-2019-08-01_12_45-1200x597.png)
 
 Click on **Edit Image**:
 
-[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/01071652/AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_12_46.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/01071652/AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_12_46.png)
+[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/01071652/AwesomeScreenshot-zoho commerce-trunk-webkul-zoho commerce-mp-admin-index.php-2019-08-01_12_46.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/01071652/AwesomeScreenshot-zoho commerce-trunk-webkul-zoho commerce-mp-admin-index.php-2019-08-01_12_46.png)
 
 Hover over the image and then click on **ALT**:
 
-[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01071902/AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_12_48.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01071902/AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_12_48.png)
+[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01071902/AwesomeScreenshot-zoho commerce-trunk-webkul-zoho commerce-mp-admin-index.php-2019-08-01_12_48.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01071902/AwesomeScreenshot-zoho commerce-trunk-webkul-zoho commerce-mp-admin-index.php-2019-08-01_12_48.png)
 
 Now enter the ALT text and save.
 
-[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01072010/AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_12_49.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01072010/AwesomeScreenshot-shopify-trunk-webkul-shopify-mp-admin-index.php-2019-08-01_12_49.png)
+[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01072010/AwesomeScreenshot-zoho commerce-trunk-webkul-zoho commerce-mp-admin-index.php-2019-08-01_12_49.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/01072010/AwesomeScreenshot-zoho commerce-trunk-webkul-zoho commerce-mp-admin-index.php-2019-08-01_12_49.png)
 
 Similarly, you add alt text to multiple images of a product.
 
@@ -238,11 +238,11 @@ Similarly, you add alt text to multiple images of a product.
 
 By enabling the import product button from the product section of the configuration,
 
-And then visiting the imported product from Shopify from the main menu will enable the user to import the product either by selecting the period
+And then visiting the imported product from Zoho Commerce from the main menu will enable the user to import the product either by selecting the period
 
 And entering to and from the date or it can be imported by uploading a CSV.
 
-[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Import-Product-From-Shopify-_-Admin.jpg)](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Import-Product-From-Shopify-_-Admin.jpg)
+[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Import-Product-From-Zoho Commerce-_-Admin.jpg)](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Import-Product-From-Zoho Commerce-_-Admin.jpg)
 
 _Important Note: All of these imported products will be visible on the product section only after the products are assigned by admin to any seller._  
 
@@ -349,13 +349,13 @@ sellers can now **directly approve their own draft products** without waiting fo
 
 [![draft-product](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/draft-product-1200x943.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/draft-product-1200x943.webp)
 
-### MVM Admin & Seller Draft product Reflected in Shopify's draft product List
+### MVM Admin & Seller Draft product Reflected in Zoho Commerce's draft product List
 
 [![draft1](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/draft1-1-1200x943.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/draft1-1-1200x943.webp)
 
 On admin panel ->Configuration-> Product Configuration then turn on '**CREATE PRODUCT AS DRAFT ON SHOPIFY**' configuration.
 
-By allowing this configuration, When a product is created as a draft by the admin or seller in MVM, it will automatically appear in your Shopify product list for further editing or publishing.
+By allowing this configuration, When a product is created as a draft by the admin or seller in MVM, it will automatically appear in your Zoho Commerce product list for further editing or publishing.
 
 ### Product Preview button for Draft Items (Admin & Seller)
 
@@ -371,9 +371,9 @@ Both MVM admin and seller panels now include a **Preview** **button** for draft 
 
 Now, Products uploaded via CSV by both sellers and admins have option to select product status either as **Draft** status or Active Status.
 
-**Shopify Taxonomy category added to the product form**
+**Zoho Commerce Taxonomy category added to the product form**
 
-We've added a new option to the Product form: Shopify Taxonomy Category, making product categorization easier and more accurate.
+We've added a new option to the Product form: Zoho Commerce Taxonomy Category, making product categorization easier and more accurate.
 
 To display this field in the product form, the Admin can enable the Product taxonomy category config.
 
@@ -391,7 +391,7 @@ Once these steps are completed, the field will appear in the product form.
 
 Additionally, this option has been added to **Dual Sync**.
 
-If the admin wants to sync product categories from **Shopify to Multivendor**, they can go to the **Dual Sync** section and select **Product Taxonomy Category** for syncing.
+If the admin wants to sync product categories from **Zoho Commerce to Multivendor**, they can go to the **Dual Sync** section and select **Product Taxonomy Category** for syncing.
 
 [![Dual sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/dualsync.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/dualsync.webp)
 
@@ -412,5 +412,5 @@ Both the filter and search functionalities also work independently.
 However, admins and sellers can conveniently search using the “Search by” option.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

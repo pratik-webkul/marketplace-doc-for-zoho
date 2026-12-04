@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 For now, the app is not compatible with the IOS devices.
 
-[Multivendor Marketplace App](/zenith/introduction/) for Shopify is here with another feature app called **PWA** which lets you enable progressive web application functionality for your marketplace sellers.
+[Multivendor Marketplace App](/zenith/introduction/) for Zoho Commerce is here with another feature app called **PWA** which lets you enable progressive web application functionality for your marketplace sellers.
 
 Using this featured app, the admin can send different kinds of push notifications to his sellers. The notifications can be **automatic** as well as **manual**.
 
@@ -60,9 +60,9 @@ On the following page, you’ll find these options:
 
 You can get these keys from any mobile and web application development platform like **Firebase**.
 
-Have a look at how you can get Firebase ID and keys: [Click here.](https://webkul.com/blog/progressive-web-application-for-shopify/#how-to-get-your-firebase-id-and-keys)
+Have a look at how you can get Firebase ID and keys: [Click here.](https://webkul.com/blog/progressive-web-application-for-zoho commerce/#how-to-get-your-firebase-id-and-keys)
 
-[![screencapture-tarang-kumar-shopify-webkul-shopify-mp-admin-index-php-2020-03-17-14_26_44-1-](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/03/screencapture-tarang-kumar-shopify-webkul-shopify-mp-admin-index-php-2020-03-17-14_26_44-1--1200x856.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/03/screencapture-tarang-kumar-shopify-webkul-shopify-mp-admin-index-php-2020-03-17-14_26_44-1--1200x856.png)
+[![screencapture-tarang-kumar-zoho commerce-webkul-zoho commerce-mp-admin-index-php-2020-03-17-14_26_44-1-](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/03/screencapture-tarang-kumar-zoho commerce-webkul-zoho commerce-mp-admin-index-php-2020-03-17-14_26_44-1--1200x856.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/03/screencapture-tarang-kumar-zoho commerce-webkul-zoho commerce-mp-admin-index-php-2020-03-17-14_26_44-1--1200x856.png)
 
 After entering the following keys, the admin will get two more options to configure, i.e., **Manage Manifest** & **Push Notifications**.
 
@@ -106,28 +106,28 @@ This is how the **MultiVendor Marketplace PWA for Sellers** will look like:
 
 [![PWA](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-1-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-1-1.png)
 
-PWA for Sellers: Multivendor Marketplace for Shopify
+PWA for Sellers: Multivendor Marketplace for Zoho Commerce
 
 [![PWA](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-3-.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-3-.png)
 
-PWA for Sellers: Multivendor Marketplace for Shopify
+PWA for Sellers: Multivendor Marketplace for Zoho Commerce
 
 [![PWA](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-4-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-4-1.png)
 
-PWA for Sellers: Multivendor Marketplace for Shopify
+PWA for Sellers: Multivendor Marketplace for Zoho Commerce
 
 [![PWA](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-5-.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-5-.png)
 
-PWA for Sellers: Multivendor Marketplace for Shopify
+PWA for Sellers: Multivendor Marketplace for Zoho Commerce
 
 [![PWA](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-6-.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-6-.png)
 
-PWA for Sellers: Multivendor Marketplace for Shopify
+PWA for Sellers: Multivendor Marketplace for Zoho Commerce
 
 [![PWA](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-7-.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/collage-7-.png)
 
-PWA for Sellers: Multivendor Marketplace for Shopify
+PWA for Sellers: Multivendor Marketplace for Zoho Commerce
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

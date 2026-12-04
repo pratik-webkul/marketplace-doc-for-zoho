@@ -8,11 +8,11 @@ author: Chirag Tyagi
 
  INTRODUCTION
 -----------------
-Webkul **introduces the Daily Deals feature** for the **Multivendor Marketplace App for Shopify**.
+Webkul **introduces the Daily Deals feature** for the **Multivendor Marketplace App for Zoho Commerce**.
 
-You might have already **used our Lightning Deals App** for Shopify, where the admin **creates deals** on their products.
+You might have already **used our Lightning Deals App** for Zoho Commerce, where the admin **creates deals** on their products.
 
-Now, we have **integrated the Lightning Deals App** with our popular **Multivendor Marketplace for Shopify**.
+Now, we have **integrated the Lightning Deals App** with our popular **Multivendor Marketplace for Zoho Commerce**.
 
 With **Multivendor Marketplace – Daily Deals**, the admin can now **grant permission to sellers**, allowing them to **create deals on their own products**.
 
@@ -25,11 +25,11 @@ This serves as a powerful way to **attract customers** and **boost your store’
 *   Sellers will be able to add deals to their products.
 *   Admin can set the number of days for which he wants the deals to go on.
 *   Store's Admin can also set commissions on Daily Deals products.
-*   Daily Deal products can be viewed by the Admin from the lightning deals app in their Shopify store.
+*   Daily Deal products can be viewed by the Admin from the lightning deals app in their Zoho Commerce store.
 
  INSTALLATION
 --------------
-To use this feature app, the **admin must first install the Lightning Deals App** for Shopify from the **official Shopify App Store**.
+To use this feature app, the **admin must first install the Lightning Deals App** for Zoho Commerce from the **official Zoho Commerce App Store**.
 
 After installing the app, the **admin navigates to the Featured Apps section** from the **Multivendor Marketplace admin panel**. (Refer to the image below.)
 
@@ -39,17 +39,17 @@ From the **Multivendor feature app store**, the admin then **searches for 'Daily
 
 Click on Agree and you are done:
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772777814725.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772777814725.webp)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772777814725.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772777814725.webp)
 
  WORKFLOW
 --------------
 ### Admin's End:
 
-Admin can configure Multivendor Marketplace for Shopify- Daily Deals setting from the configuration section of his multivendor marketplace admin panel.
+Admin can configure Multivendor Marketplace for Zoho Commerce- Daily Deals setting from the configuration section of his multivendor marketplace admin panel.
 
 Simply go to _Configuration_ \>> _Product Configuration_:
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772777883410.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772777883410.webp)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772777883410.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772777883410.webp)
 
 From the Product Configuration page, scroll down to the bottom and there you will find an option to set the number of days after which the daily deal product will be disabled automatically:
 
@@ -76,7 +76,7 @@ Now, Admin can also add a commission on products which the sellers will sell on 
 
 From _multivendor marketplace Admin panel_ >> _Commission_ >> _Daily Deals Commission Settings_:
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780277204.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780277204.webp)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780277204.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780277204.webp)
 
 Admin will be redirected to such a page:
 
@@ -86,19 +86,19 @@ Furthermore, he needs to enter the percentage value for daily deals commission a
 
  Where will the Admin find deals created by the Sellers?
 --------------
-From Lightning Deals app (Admin's Shopify Store backend):
+From Lightning Deals app (Admin's Zoho Commerce Store backend):
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Apps-Shopify-e1552039671733.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Apps-Shopify-e1552039671733.png)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Apps-Zoho Commerce-e1552039671733.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Apps-Zoho Commerce-e1552039671733.png)
 
 Admin needs to go to the Lightning Deals section of the app and filter his search for the specific Vendor which he is looking for:
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Screenshot-from-2019-02-01-10-25-52-1-e1552039709649.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Screenshot-from-2019-02-01-10-25-52-1-e1552039709649.png)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Screenshot-from-2019-02-01-10-25-52-1-e1552039709649.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Screenshot-from-2019-02-01-10-25-52-1-e1552039709649.png)
 
 After clicking on the _Product Vendor_, _select a value_ i.e., the name of the Vendor from the drop-down suggestions and then click on _Add Filter_ to end your search.
 
 A list of Daily Deals of that particular Vendor will be listed below in the table.
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Shopify-e1552039744616.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Shopify-e1552039744616.png)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Zoho Commerce-e1552039744616.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Zoho Commerce-e1552039744616.png)
 
 This is all from the Admin's end, let's move on to Seller's end.
 
@@ -106,17 +106,17 @@ This is all from the Admin's end, let's move on to Seller's end.
 -------------------
 Sellers need to login to their multivendor marketplace Seller panel. Now to add deals on their products they need to go to the _Products_ >> _Product Listing_:
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780354279.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780354279.webp)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780354279.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780354279.webp)
 
 On the product listing page, click on the three dots under the Action menu of a particular product and click on '_\+ Add to Deal_':
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780373033.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780373033.webp)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780373033.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780373033.webp)
 
 Note: The products on the deal can be filtered by selecting 'Deal Products' from the 'Sort By' menu.
 
 After this you will land on this page:
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780591854.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780591854.webp)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780591854.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772780591854.webp)
 
 The **seller selects the product variant** from the drop-down menu, **enters the start date** and the **discounted price**, then **clicks “Save Changes”** to add the product to the deal.
 
@@ -124,19 +124,19 @@ The **seller selects the product variant** from the drop-down menu, **enters the
 
 To **edit a deal product**, the seller can **follow the steps shown in the image below**.
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772781678093.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772781678093.webp)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772781678093.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772781678093.webp)
 
 On this page, Seller can see the details of the product added on the deal. Click on the '_Remove from Deal_' option, Seller can remove that product from the deal.
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772781913537.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772781913537.webp)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772781913537.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/new1772781913537.webp)
 
  FRONTEND VIEW
 ------------
 To make the deals visible on the frontend, Admin needs to configure the frontend settings of the Lightning Deals app.
 
-From _Shopify store > App section > Lightning Deals app_:
+From _Zoho Commerce store > App section > Lightning Deals app_:
 
-[![daily deals for shopify by webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Shopify-1-e1552039787546.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Shopify-1-e1552039787546.png)
+[![daily deals for zoho commerce by webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Zoho Commerce-1-e1552039787546.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/wk-daily-deals-Lightning-Deals-Zoho Commerce-1-e1552039787546.png)
 
 Click on _Configure Front_ option on the top right.
 
@@ -150,17 +150,17 @@ For manual code pasting, copy the codes given on this page and add them to the l
 ----------------
 You can view the deals created on the products by the seller under the '_Deals_' page on frontend store:
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Daily-Deals-–-wk-daily-deals.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Daily-Deals-–-wk-daily-deals.png)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Daily-Deals-–-wk-daily-deals.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Daily-Deals-–-wk-daily-deals.png)
 
 This is how Seller's Product on Daily Deals will be visible:
 
-[![Multivendor Marketplace for Shopify by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Daily-Deals-–-wk-daily-deals-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Daily-Deals-–-wk-daily-deals-1.png)
+[![Multivendor Marketplace for Zoho Commerce by Webkul- Daily Deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Daily-Deals-–-wk-daily-deals-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Daily-Deals-–-wk-daily-deals-1.png)
 
 ### Multivendor Marketplace Daily Deals: Demo
 
-Moreover, check out the daily deals demo using the link: [https://wk-daily-deals.myshopify.com/pages/daily-deals](https://wk-daily-deals.myshopify.com/pages/daily-deals)
+Moreover, check out the daily deals demo using the link: [https://wk-daily-deals.zoho commerce.com/pages/daily-deals](https://wk-daily-deals.zoho commerce.com/pages/daily-deals)
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

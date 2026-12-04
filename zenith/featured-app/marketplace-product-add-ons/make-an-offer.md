@@ -7,9 +7,9 @@ author: Chirag Tyagi
 
 # User Guide for Make An Offer
 
-We are here with another featured app "Make an offer" within the [Multivendor Marketplace for Shopify](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html).
+We are here with another featured app "Make an offer" within the [Multivendor Marketplace for Zoho Commerce](https://store.webkul.com/Zoho Commerce-Multi-Vendor-Marketplace.html).
 
-You can create "Make an Offer" products and get the request quotes from the customers on any of those products within the [Multivendor Marketplace for Shopify](/zenith/introduction/).
+You can create "Make an Offer" products and get the request quotes from the customers on any of those products within the [Multivendor Marketplace for Zoho Commerce](/zenith/introduction/).
 
 And as you have all the details of your customers to easily contact them and pursue them for the purchase.
 
@@ -17,7 +17,7 @@ This app will help you to increase the conversion rate as well as reduce the aba
 
 With "Make an Offer" app, you can improve sales and retain customers by providing them with amazing offers.
 
-This featured app will cost you **10$ per month** apart from the monthly cost of the Multivendor Marketplace for Shopify app.
+This featured app will cost you **10$ per month** apart from the monthly cost of the Multivendor Marketplace for Zoho Commerce app.
 
 Once you enable the feature app, you will get some additional features.
 
@@ -35,7 +35,7 @@ Once you enable the feature app, you will get some additional features.
 
  How to activate the "Make an offer" App
 ----------------
-You can enable this feature from the "featured app" menu of the Multivendor Marketplace for Shopify app.
+You can enable this feature from the "featured app" menu of the Multivendor Marketplace for Zoho Commerce app.
 
 Just click on the enable button and use this feature on your store. Which will cost you 11$ USD per month in addition to the Multivendor app plan.
 
@@ -45,13 +45,13 @@ Dashboard>> Feature Apps>> Make an offer>> Click on **Enable** button.
 
 Once you enable the 'Make an Offer' feature within your app, you accept the additional monthly charges for this feature.
 
-Which the system adds to the Multivendor Marketplace for Shopify app charges.
+Which the system adds to the Multivendor Marketplace for Zoho Commerce app charges.
 
 [![Make an Offer2](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/maoagree.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/maoagree.webp)
 
  How to Create "Make an Offer" Products
 ----------------
-Both admin and Sellers can create "Make an Offer" Products from their respective panel. You can visit the "Products" section of the Multivendor Marketplace for Shopify app.
+Both admin and Sellers can create "Make an Offer" Products from their respective panel. You can visit the "Products" section of the Multivendor Marketplace for Zoho Commerce app.
 
 Clicking on the "Add Product" button on the "Product Listing Page", choose the product type as "Make an Offer" product and fill the rest of the details to create a product.
 
@@ -60,7 +60,7 @@ Clicking on the "Add Product" button on the "Product Listing Page", choose the p
 **Admin Panel:**
 ----------------
 
-Similarly, Your sellers too can create "Make an Offer" Products from the "Product" section of the Multivendor Marketplace for Shopify app.
+Similarly, Your sellers too can create "Make an Offer" Products from the "Product" section of the Multivendor Marketplace for Zoho Commerce app.
 
 [![Make an Offer4](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/maoseller.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/maoseller.webp)
 
@@ -73,7 +73,7 @@ Once you create the 'Make an Offer' product, the system lists it on the 'Product
 
  Front End Display
 ------------
-In order to apply this “Make an offer” feature on the products, seller end and on the customer end, simply copy and paste the following codes in the respective liquid files on your Shopify store.
+In order to apply this “Make an offer” feature on the products, seller end and on the customer end, simply copy and paste the following codes in the respective liquid files on your Zoho Commerce store.
 
 1. To display the “Make an offer” button on the front end
 
@@ -95,7 +95,7 @@ In order to apply this “Make an offer” feature on the products, seller end a
 ```
  "Make an offer" Configurations
 -------------
-Once you enable the 'Make an Offer' feature in your Multivendor Marketplace for Shopify app, you can configure it on the admin end, seller end, and customer end.
+Once you enable the 'Make an Offer' feature in your Multivendor Marketplace for Zoho Commerce app, you can configure it on the admin end, seller end, and customer end.
 
 Let us understand this one by one.
 
@@ -351,14 +351,14 @@ Now, the seller will contact the buyer through email outside the app.
 
 And the buyer will see a confirmation message that the seller will contact him/her once the quote request is received.
 
-That's all about this feature of the Multivendor Marketplace app for Shopify. Now, the store owner can get the customer's requests which help him to offer the desired product to the customers.
+That's all about this feature of the Multivendor Marketplace app for Zoho Commerce. Now, the store owner can get the customer's requests which help him to offer the desired product to the customers.
 
 Check the Demo
 --------------
 
 Check the Demo of Make an Offer App:  
-[https://multivendor-makeanoffer.myshopify.com/products/travel-bags-1](https://multivendor-makeanoffer.myshopify.com/products/travel-bags-1)
+[https://multivendor-makeanoffer.zoho commerce.com/products/travel-bags-1](https://multivendor-makeanoffer.zoho commerce.com/products/travel-bags-1)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

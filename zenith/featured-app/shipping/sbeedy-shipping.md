@@ -7,9 +7,9 @@ author: Chirag Tyagi
 
 # User Guide for Sbeedy Shipping
 
-[Multi-Vendor Marketplace for Shopify](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) is here with another marketplace feature add-on, i.e., **Sbeedy.**
+[Multi-Vendor Marketplace for Zoho Commerce](https://store.webkul.com/Zoho Commerce-Multi-Vendor-Marketplace.html) is here with another marketplace feature add-on, i.e., **Sbeedy.**
 
-This is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Shopify to let sellers fulfill their orders via the Sbeedy shipment service.
+This is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Zoho Commerce to let sellers fulfill their orders via the Sbeedy shipment service.
 
 By enabling this feature app, the admin can allow sellers to manage the order fulfillment via Sbeedy shipping.
 
@@ -91,5 +91,5 @@ After this, you will receive the tracking number for the product, along with the
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy6-1200x518.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy6-1200x518.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

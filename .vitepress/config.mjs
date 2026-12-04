@@ -4,8 +4,8 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   base : '/',
   lang: 'en',
-  title: 'Multivendor Marketplace For Shopify',
-  description: 'This is the documentation regading webkul multivendor marketplace for shopify',
+  title: 'Multivendor Marketplace For Zoho Commerce',
+  description: 'This is the documentation regarding webkul multivendor marketplace for zoho commerce',
 markdown: {
   config(md) {
 
@@ -258,17 +258,17 @@ markdown: {
     ['link', { rel: 'icon', href: '/image/favicon.png' }],
     // ['script', { src: '/js/toggle-sidebar.js' }],
     ['script', { src: 'https://webkul.chatwhizz.com/chat-support/js/wk-chat-support.js'}],
-    ['meta', { name: 'title', content: 'Multi-Vendor Marketplace for Shopify' }],
-    ['meta', { name: 'description', content: 'Powerful Multi-Vendor Marketplace solution for Shopify store owners to convert their store into a fully functioning marketplace.' }],
+    ['meta', { name: 'title', content: 'Multi-Vendor Marketplace for Zoho Commerce' }],
+    ['meta', { name: 'description', content: 'Powerful Multi-Vendor Marketplace solution for Zoho Commerce store owners to convert their store into a fully functioning marketplace.' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'Multi-Vendor Marketplace for Shopify' }],
-    ['meta', { property: 'og:description', content: 'Powerful Multi-Vendor Marketplace solution for Shopify store owners to convert their store into a fully functioning marketplace.' }],
+    ['meta', { property: 'og:title', content: 'Multi-Vendor Marketplace for Zoho Commerce' }],
+    ['meta', { property: 'og:description', content: 'Powerful Multi-Vendor Marketplace solution for Zoho Commerce store owners to convert their store into a fully functioning marketplace.' }],
     ['meta', { property: 'og:image', content: 'https://webkul.com/blog/ogimage/?ogid=MTAwMDIz' }],
     ['meta', { property: 'og:url', content: 'https://marketplace-doc.webkul.com/' }],  
     
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Multi-Vendor Marketplace for Shopify' }],
-    ['meta', { name: 'twitter:description', content: 'Powerful Multi-Vendor Marketplace solution for Shopify store owners to convert their store into a fully functioning marketplace.' }],
+    ['meta', { name: 'twitter:title', content: 'Multi-Vendor Marketplace for Zoho Commerce' }],
+    ['meta', { name: 'twitter:description', content: 'Powerful Multi-Vendor Marketplace solution for Zoho Commerce store owners to convert their store into a fully functioning marketplace.' }],
     ['meta', { name: 'twitter:image', content: 'https://webkul.com/blog/ogimage/?ogid=MTAwMDIz' }],
   ],
   themeConfig: {
@@ -388,15 +388,15 @@ markdown: {
           collapsed: true,
           items: [
             { text: 'Seller payment', link: '/zenith/payment/seller-payment' },
-            { text: 'Stripe', link: '/zenith/payment/stripe' },
-            { text: 'Stripe Transfer', link: '/zenith/payment/stripe-transfer' },
-            { text: 'Stripe configuration', link: '/zenith/payment/stripe-configuration' },
+            // { text: 'Stripe', link: '/zenith/payment/stripe' },
+            // { text: 'Stripe Transfer', link: '/zenith/payment/stripe-transfer' },
+            // { text: 'Stripe configuration', link: '/zenith/payment/stripe-configuration' },
             { text: 'Paypal', link: '/zenith/payment/paypal' },
             { text: 'Razorpay-X', link: '/zenith/payment/razorpayx' },
-            { text: 'Mollie Connect', link: '/zenith/payment/mollie-connect' },
-            { text: 'Network payout', link: '/zenith/payment/network-payout' },
+            // { text: 'Mollie Connect', link: '/zenith/payment/mollie-connect' },
+            // { text: 'Network payout', link: '/zenith/payment/network-payout' },
             { text: 'Seller payment configuration', link: '/zenith/payment/seller-payment-configuration' },
-            { text: 'Seller membership payment methods', link: '/zenith/payment/seller-membership-payment-methods' }
+            // { text: 'Seller membership payment methods', link: '/zenith/payment/seller-membership-payment-methods' }
 
             // Add more payment-related links here if needed
           ]
@@ -598,17 +598,17 @@ markdown: {
             }
           ]
         },
-        {
-          text: 'Distributed Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Distributed Marketplace',
-              link: '/zenith/distributed-marketplace/distributed-marketplace'
-            }
-          ]
-        },
+        // {
+        //   text: 'Distributed Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Distributed Marketplace',
+        //       link: '/zenith/distributed-marketplace/distributed-marketplace'
+        //     }
+        //   ]
+        // },
         {
           text: 'Hyperlocal Marketplace',
           collapsible: true,
@@ -668,25 +668,25 @@ markdown: {
             }
           ]
         },
-        {
-          text: 'Service-Based Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Appointment & Booking Marketplace',
-              link: '/zenith/service-based-marketplace/appointment-&-booking-marketplace'
-            },
-            {
-              text: 'Rental Marketplace',
-              link: '/zenith/service-based-marketplace/rental-marketplace'
-            },
-            {
-              text: 'Service Marketplace',
-              link: '/zenith/service-based-marketplace/service-marketplace'
-            }                        
-          ]
-        },
+        // {
+        //   text: 'Service-Based Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Appointment & Booking Marketplace',
+        //       link: '/zenith/service-based-marketplace/appointment-&-booking-marketplace'
+        //     },
+        //     {
+        //       text: 'Rental Marketplace',
+        //       link: '/zenith/service-based-marketplace/rental-marketplace'
+        //     },
+        //     {
+        //       text: 'Service Marketplace',
+        //       link: '/zenith/service-based-marketplace/service-marketplace'
+        //     }                        
+        //   ]
+        // },
 
         // {
         //   text: 'Booking Product',
@@ -710,17 +710,17 @@ markdown: {
         //     }
         //   ]
         // },
-        {
-          text: 'Crowdfunding Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Crowdfunding marketplace',
-              link: '/zenith/crowdfunding-marketplace/crowdfunding-marketplace'
-            }
-          ]
-        },
+        // {
+        //   text: 'Crowdfunding Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Crowdfunding marketplace',
+        //       link: '/zenith/crowdfunding-marketplace/crowdfunding-marketplace'
+        //     }
+        //   ]
+        // },
         {
           text: 'Freelancing Marketplace',
           collapsible: true,
@@ -732,21 +732,21 @@ markdown: {
             }
           ]
         },
-        {
-          text: 'Creator & Print-on-Demand Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Artist Marketplace',
-              link: '/zenith/creator-&-print-on-demand-marketplace/artist-marketplace'
-            },
-            {
-              text: 'Print-on-Demand Marketplace',
-              link: '/zenith/creator-&-print-on-demand-marketplace/print-on-demand-marketplace'
-            }
-          ]
-        },
+        // {
+        //   text: 'Creator & Print-on-Demand Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Artist Marketplace',
+        //       link: '/zenith/creator-&-print-on-demand-marketplace/artist-marketplace'
+        //     },
+        //     {
+        //       text: 'Print-on-Demand Marketplace',
+        //       link: '/zenith/creator-&-print-on-demand-marketplace/print-on-demand-marketplace'
+        //     }
+        //   ]
+        // },
         {
           text: 'Digital Storage',
           collapsible: true,

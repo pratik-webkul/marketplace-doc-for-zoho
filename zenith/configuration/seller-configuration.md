@@ -11,13 +11,13 @@ In this section of the blog, you’ll find everything related to seller configur
 
 From here, you can allow your sellers to fulfill items, enable the option to auto-approve the added sellers, allow sellers to view customers' details and much more.
 
-[![ seller configuration Multivendor Marketplace for Shopify by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerconfig-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerconfig-scaled.webp)
+[![ seller configuration Multivendor Marketplace for Zoho Commerce by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerconfig-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerconfig-scaled.webp)
 
-This Guide is dedicated to letting you aware of all the new Seller menu of the [Multi-Vendor Marketplace App](/zenith/introduction/) for Shopify. 
+This Guide is dedicated to letting you aware of all the new Seller menu of the [Multi-Vendor Marketplace App](/zenith/introduction/) for Zoho Commerce. 
 
 Please keep following and tracking the **Seller Updates** to know about all the updates in the app.
 
-Have a look at the newly introduced and updated features of the Seller menu of Multi vendor Marketplace app for Shopify:
+Have a look at the newly introduced and updated features of the Seller menu of Multi vendor Marketplace app for Zoho Commerce:
 
  Update Seller Handle
 -----------------------------------------
@@ -322,13 +322,13 @@ Go to the admin panel of the Multi-vendor app.
 *   Visit the **Configuration**.
 *   Click **Instruction for Marketplace**.
 *   Get the option to display the seller's store logo carousel.
-*   Click the "**Generate**" button to generate liquid files on the Shopify end.
+*   Click the "**Generate**" button to generate liquid files on the Zoho Commerce end.
 
 [![Instruction](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerlogo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerlogo.webp)
 
-This will create a **Seller Listing** section in the theme editor of your Shopify store. So, add it to the homepage and drag & drop the carousel anywhere on the home page.
+This will create a **Seller Listing** section in the theme editor of your Zoho Commerce store. So, add it to the homepage and drag & drop the carousel anywhere on the home page.
 
-Shopify backend>>Online Stores>>**Theme**\>>**Customize** Theme>>**Add** Section>>Seller Listing appears (Sellers)>>**Add** it to the Homepage.
+Zoho Commerce backend>>Online Stores>>**Theme**\>>**Customize** Theme>>**Add** Section>>Seller Listing appears (Sellers)>>**Add** it to the Homepage.
 
 [![customize theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Screenshot-26-1200x599.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Screenshot-26-1200x599.png)
 
@@ -439,11 +439,11 @@ Now, the Admin can see the Seller's "Created Date" and "Last Login" date on the 
 
 [![Seller Edit Page](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci8.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ci8.webp)
 
- **Sync Seller data to Shopify MetaObjects**
+ **Sync Seller data to Zoho Commerce MetaObjects**
 ------------------------------------
-Admins can now easily sync seller data directly into Shopify using metaobjects.
+Admins can now easily sync seller data directly into Zoho Commerce using metaobjects.
 
-This feature streamlines seller data management and ensures that all essential information is centrally accessible within the Shopify dashboard.
+This feature streamlines seller data management and ensures that all essential information is centrally accessible within the Zoho Commerce dashboard.
 
 **How to Enable Seller Data Sync:**
 
@@ -451,18 +451,18 @@ Go to: Admin dashboard>>Configuration>Seller configuration>>Enable Sync seller d
 
 [![Seller data sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellersyncdata-3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellersyncdata-3.webp)
 
-Once enabled, the system will automatically push seller details into Shopify's metaobject section.  
+Once enabled, the system will automatically push seller details into Zoho Commerce's metaobject section.  
   
 **Note: The new seller created after enabling this configuration will be synced automatically.**
 
-**However, to fetch the details of existing (old) sellers, you'll need to edit and save those sellers again; only then will the data be sent to Shopify.**
+**However, to fetch the details of existing (old) sellers, you'll need to edit and save those sellers again; only then will the data be sent to Zoho Commerce.**
 
-Where to View Synced Seller Data in Shopify:  
+Where to View Synced Seller Data in Zoho Commerce:  
 After syncing, the admin can view seller data by navigating to:  
-**Shopify dashboard>>Content>>Metaobject>>Seller**
+**Zoho Commerce dashboard>>Content>>Metaobject>>Seller**
 
 [![Seller data](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sellerdata2-1200x569.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/sellerdata2-1200x569.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

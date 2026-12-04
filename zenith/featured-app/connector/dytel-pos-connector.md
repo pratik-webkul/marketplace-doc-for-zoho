@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 DYTEL POS offers a seamless, centralized system for managing orders, payments, and inventory in one place.
 
-If you have a restaurant marketplace and use DYTEL POS, you can streamline operations by integrating it with [Shopify Multivendor Marketplace](https://apps.shopify.com/multi-vendor-marketplace) for efficient vendor and transaction management .
+If you have a restaurant marketplace and use DYTEL POS, you can streamline operations by integrating it with [Zoho Commerce Multivendor Marketplace](https://apps.shopify.com/multi-vendor-marketplace) for efficient vendor and transaction management .
 
 DYTEL POS integrates with the [Multivendor Marketplace](/zenith/introduction/overview.html), syncing Marketplace store orders directly into the seller's POS system .
 
@@ -227,5 +227,5 @@ For that you have to click on Add DYTEL POS Products .
 [![export-product](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/dpc17-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/dpc17-1.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

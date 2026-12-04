@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Admin Staff
 
-We are here with another feature within [the Multivendor Marketplace App](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) for Shopify called "**Admin Staff**".
+We are here with another feature within [the Multivendor Marketplace App](https://store.webkul.com/Zoho Commerce-Multi-Vendor-Marketplace.html) for Zoho Commerce called "**Admin Staff**".
 
 It enables the store owner to add members and assign different permissions to them in order to manage activities on admin panel.
 
@@ -115,15 +115,15 @@ Moreover, they can also change their account password as per their preference
 
 That is how, an added staff can manage the admin's account.
 
-Require Login for Shopify App access-
-** Enable this option to restrict Admin/Staff users from accessing the app through Shopify login. Once enabled, they must log in through the Admin Staff Login Panel using their credentials.**
+Require Login for Zoho Commerce App access-
+** Enable this option to restrict Admin/Staff users from accessing the app through Zoho Commerce login. Once enabled, they must log in through the Admin Staff Login Panel using their credentials.**
 
 https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/adminstaff.webp
 
 
-## Require Login for Shopify App Access
+## Require Login for Zoho Commerce App Access
 
-Enable this option to restrict Admin/Staff users from accessing the app through Shopify login. Once enabled, they must log in through the Admin Staff Login Panel using their credentials.
+Enable this option to restrict Admin/Staff users from accessing the app through Zoho Commerce login. Once enabled, they must log in through the Admin Staff Login Panel using their credentials.
 
 [![Admin Staff Login Panel](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/adminstaff.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/adminstaff.webp)
 

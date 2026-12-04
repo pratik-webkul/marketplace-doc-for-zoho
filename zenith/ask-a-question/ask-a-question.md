@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Ask A Question
 
-[Multivendor Marketplace app for Shopify](https://webkul.com/blog/shopify-multivendor-marketplace-new-theme-launched/): Ask a Question- We have introduced an additional feature in our multivendor marketplace app
+[Multivendor Marketplace app for Zoho Commerce](https://webkul.com/blog/shopify-multivendor-marketplace-new-theme-launched/): Ask a Question- We have introduced an additional feature in our multivendor marketplace app
 
 Through which, if the customer has any doubt related to any product or order, then they can directly ask questions from the sellers of the products.
 
@@ -321,7 +321,7 @@ This is how the FAQ button appears on the front end:-
 
 **NOTE**: The customers need to have an account on the admin's store to ask a question to be published as FAQ.
 
-Clicking the FAQ button, the customers log in to their Shopify account and ask a question to the seller of this product.
+Clicking the FAQ button, the customers log in to their Zoho Commerce account and ask a question to the seller of this product.
 
 [![faq](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/faqqryff-957x1024.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/01/faqqryff-957x1024.webp)
 
@@ -469,7 +469,7 @@ The sellers can first provide a response to the customer's query and then procee
 
 ### Customers can manage queries from the customer account
 
-Customers can manage all their queries from their respective Shopify customer accounts.
+Customers can manage all their queries from their respective Zoho Commerce customer accounts.
 
 They can simply click on the **"View All Queries"** button on the customer account page to easily access all queries they have raised.
 
@@ -485,10 +485,10 @@ Customers can click on the "view" button to view the complete conversation.
 
 This was all about the **Ask a Question app**.
 
-### Shopify Multivendor Marketplace: Ask a Question DEMO DETAILS
+### Zoho Commerce Multivendor Marketplace: Ask a Question DEMO DETAILS
 
-Go to the below link to use the demo: [https://multivendor-ask-a-question.myshopify.com/pages/demo](https://multivendor-ask-a-question.myshopify.com/pages/demo)
+Go to the below link to use the demo: [https://multivendor-ask-a-question.zoho commerce.com/pages/demo](https://multivendor-ask-a-question.zoho commerce.com/pages/demo)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

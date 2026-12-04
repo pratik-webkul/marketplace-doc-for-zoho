@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Dhl Express Shipping
 
-[Multi-Vendor Marketplace for Shopify](/zenith/introduction/) is here with another marketplace shipping feature app, i.e., **DHL Express**.
+[Multi-Vendor Marketplace for Zoho Commerce](/zenith/introduction/) is here with another marketplace shipping feature app, i.e., **DHL Express**.
 
 Using this featured app, the merchants can allow sellers to ship your goods through **DHL** using multiple carrier shipping methods and then print **Shipping Label**.
 
@@ -20,7 +20,7 @@ This feature will have an additional charge of **USD 11 per month** over & abo
 
 This feature app is available only with the Multivendor Max Plan ($100/month).. Moreover, you need to enable the [**Shipping**](/zenith/featured-app/overview) add-on (free) from the ‘featured apps’ section of the app.
 
-Above all, access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
+Above all, access to Shipping requires your Zoho Commerce store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
 
  Installation
 ----------------
@@ -111,9 +111,9 @@ From where you can disable the following shipping method for that seller (as sho
 ----------------------
 To use this feature add-on, the admin needs to make the **shipping** **address phone number mandatory** at the time of **checkout**.
 
-So, to do this, go to **Shopify Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
+So, to do this, go to **Zoho Commerce Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
 
-[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)
+[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Zoho Commerce-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Zoho Commerce-1200x597.png)
 
  Configuration: Seller End
 ------------------
@@ -153,13 +153,13 @@ Further, click on the **Global Configuration** menu:
 
 So, from here, the seller can do the **SHIPPING PACKET CONFIGURATION**:
 
-[![screencapture-shopify-trunk-webkul-shopify-mp-index-php-2020-05-14-17_40_04](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalconfigseller.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalconfigseller.webp)
+[![screencapture-zoho commerce-trunk-webkul-zoho commerce-mp-index-php-2020-05-14-17_40_04](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalconfigseller.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/globalconfigseller.webp)
 
 Enter the shipping packet configurations & pickup time & days for DHL Express shipping.
 
 **NOTE**: It is mandatory to add product weight while creating one.
 
-### Shopify Store Frontend
+### Zoho Commerce Store Frontend
 
 Likewise, the customer will have an option to select the shipping method as per configured from the backend after entering the information:
 
@@ -197,5 +197,5 @@ Furthermore, this is how the shipping label will be downloaded in pdf form:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

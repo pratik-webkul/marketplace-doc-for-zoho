@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Product Expiry
 
-[Multivendor Marketplace app for Shopify](/zenith/introduction/)\- Product Expiry App:- We have introduced a new feature in our Multivendor Marketplace app for Shopify name "Expiry App"
+[Multivendor Marketplace app for Zoho Commerce](/zenith/introduction/)\- Product Expiry App:- We have introduced a new feature in our Multivendor Marketplace app for Zoho Commerce name "Expiry App"
 
 Which enables both admins as well as sellers to set an expiry date for the product while adding any new product or editing the existing product.
 

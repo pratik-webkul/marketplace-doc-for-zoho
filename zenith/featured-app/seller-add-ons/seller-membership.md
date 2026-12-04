@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 Till now you must have switched to the new theme, or some of you have just installed the [Multivendor Marketplace App](/zenith/introduction/) and want to have the "Seller Membership" feature app, then do refer to this.
 
-This feature app allows the Admin/Store Owner to make plans for the Sellers and they need to subscribe to the plan in case they need to publish the products in the Admin Shopify Store.
+This feature app allows the Admin/Store Owner to make plans for the Sellers and they need to subscribe to the plan in case they need to publish the products in the Admin Zoho Commerce Store.
 
  Features
 -----------------
@@ -251,5 +251,5 @@ Test with EcPay sandbox:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

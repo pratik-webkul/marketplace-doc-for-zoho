@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 **[Route](https://route.com/)**:- An android/iOS app that allows to virtually track the orders i.e. packages to be delivered. It enables package protection and one-click refunds and reorders.
 
-Using the [Multi-vendor Marketplace app](/zenith/introduction/overview.html) for Shopify, you can allow customers to ensure their orders with **Routes**.
+Using the [Multi-vendor Marketplace app](/zenith/introduction/overview.html) for Zoho Commerce, you can allow customers to ensure their orders with **Routes**.
 
 In Short, you can allow customers to enable insurance on product purchases and virtually track the packages to be shipped.
 
@@ -81,7 +81,7 @@ Copy following code into **cart.liquid (or cart-template.liquid,** if exist) tem
 ```
 To Display Insurance Model at Customers/Order Page, copy the following code as first-line in **customers/order.liquid.**
 ```liquid
-    <header><script src="https://route-cdn.s3.amazonaws.com/route-widget-shopify/route-widget-static.min.js"></script></header>
+    <header><script src="https://route-cdn.s3.amazonaws.com/route-widget-zoho commerce/route-widget-static.min.js"></script></header>
 ```
 Copy following code into **customers/order.liquid** template, After your order details tabel code:
 ```liquid
@@ -109,5 +109,5 @@ This is how the Route Insurance Feature App works.
 Demo Details
 ------------
 
-You can check the demo of the Multivendor Marketplace App for Shopify: [https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile](https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile)
+You can check the demo of the Multivendor Marketplace App for Zoho Commerce: [https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile](https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile)
 

@@ -7,11 +7,11 @@ author: Chirag Tyagi
 
 # User Guide for Amazon S3 Setup
 
-If you are looking to build a marketplace with no restriction of shop type then [Multi-Vendor Marketplace for Shopify](/zenith/introduction/) is the solution.
+If you are looking to build a marketplace with no restriction of shop type then [Multi-Vendor Marketplace for Zoho Commerce](/zenith/introduction/) is the solution.
 
 Selling physical as well as digital products on this Multi-Vendor Marketplace is really flexible & easy.
 
-In **Multivendor Marketplace App** for Shopify, a merchant can set up a store for physical (normal) products, digital products & even both.
+In **Multivendor Marketplace App** for Zoho Commerce, a merchant can set up a store for physical (normal) products, digital products & even both.
 
 They can easily select the [**Shop Type**](/zenith/products/digital-products) from the app’s configuration section.  
 Now, for adding digital products to your multivendor store, you require [digital storage](/zenith/digital-storage/digital-storage).
@@ -22,7 +22,7 @@ However, if you want to have more storage than provided, you can [upgrade](/zeni
 
 Moreover, using your own AWS, you'll have total control over the marketplace data.
 
-So, in this documentation, we'll see how a merchant can configure his own Amazon S3 in the [Multivendor Marketplace](/zenith/introduction/) for Shopify.
+So, in this documentation, we'll see how a merchant can configure his own Amazon S3 in the [Multivendor Marketplace](/zenith/introduction/) for Zoho Commerce.
 
 Configuration
 -------------
@@ -65,7 +65,7 @@ Further, inside this bucket, you need to create the following folders by the exa
 *   **store\_banner**: Used to store the banner image used by your marketplace sellers.
 *   **checkout-image**: This will store the checkout image used in your shop.
 *   **shipping\_label**: All the shipping labels generate using any [shipping feature app](/zenith/marketplace-shipping/marketplace-shipping) will be stored here.
-*   **seller\_shop\_logo**: Here, the shop logos of your sellers' synced Shopify stores will be stores. (Only for '[Create an app for sellers](/zenith/featured-app/connector/seller-shopify-store-connector)' feature app users. )
+*   **seller\_shop\_logo**: Here, the shop logos of your sellers' synced Zoho Commerce stores will be stores. (Only for '[Create an app for sellers](/zenith/featured-app/connector/seller-zoho commerce-store-connector)' feature app users. )
 *   **icon\_img**: This will store icon images, only for '[Create an app for sellers](https://webkul.com/blog/shopify-multivendor-marketplace-seller-product-sync-new-theme/)' feature app users.
 *   **favicon\_img**: This will store the favicon image used in your marketplace.
 *   **ff\_logo**: Used to store 'fulfilled by admin' logo. (Only for '[Stock Management](/zenith/featured-app/marketplace-product-add-ons/stock-management)' feature app users.)
@@ -87,7 +87,7 @@ Further, inside this bucket, you need to create the following folders by the exa
 *   **manifest**: This will store the manifest details. (Only for merchants using '[PWA for Sellers](/zenith/featured-app/seller-add-ons/pwa)' feature app.)
 *   **manifest\_icon**: This will store the image used in the manifest configuration. (Only for merchants using '[PWA for Sellers](/zenith/featured-app/seller-add-ons/pwa)' feature app.)
 *   **pwa\_icon**: This will store the PWA icon used on your marketplace. (Only for merchants using '[PWA for Sellers](/zenith/featured-app/seller-add-ons/pwa)' feature app.)
-*   **og\_image**: Will store the OG image used in '[PWA for sellers](/zenith/featured-app/seller-add-ons/pwa)' & '[Create an app for sellers](/zenith/featured-app/connector/seller-shopify-store-connector)' feature app.
+*   **og\_image**: Will store the OG image used in '[PWA for sellers](/zenith/featured-app/seller-add-ons/pwa)' & '[Create an app for sellers](/zenith/featured-app/connector/seller-zoho commerce-store-connector)' feature app.
 *   **ask\_a\_question**: This will store the files related to [Ask a Question](/zenith/featured-app/seller-add-ons/ask-a-question.html#ask-a-question-as-faq) feature app.
 *   **product\_video**: It will store all the product images.
 
@@ -109,5 +109,5 @@ Need help?
 Furthermore, if you have any issues or if you want us to configure the Amazon S3 for you, please drop an email at support@webkul.com. You can also create a ticket at  [Webkul UV Desk](https://webkul.uvdesk.com/en/customer/create-ticket/).
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

@@ -10,7 +10,7 @@ author: Chirag Tyagi
 
 Instead of relying only on static images and descriptions, brands can showcase products through live video streams and shoppable recordings.
 
-With our [**Live**](https://webkul.com/blog/live-commerce/) **[Commerce App for Shopify](https://webkul.com/blog/live-commerce/)**, you can interact with customers in real time, demonstrate products effectively, and drive higher conversions—all in one seamless solution.
+With our [**Live**](https://webkul.com/blog/live-commerce/) **[Commerce App for Zoho Commerce](https://webkul.com/blog/live-commerce/)**, you can interact with customers in real time, demonstrate products effectively, and drive higher conversions—all in one seamless solution.
 
 "**The Multivendor Marketplace introduces Live Commerce as a featured app, allowing sellers to use it directly for live selling and shoppable video experiences.**"
 
@@ -32,7 +32,7 @@ Sellers will be able to take advantage of the features listed below:
 How to activate this feature app?
 ---------------------------------
 
-To get this feature, you need to install the Live Commerce App on your Shopify store.
+To get this feature, you need to install the Live Commerce App on your Zoho Commerce store.
 
 Once done, visit the Feature App section in the Multivenodre Marketplace and activate this featured app.
 
@@ -57,7 +57,7 @@ You can grant permissions to sellers from the admin portal, allowing them to **e
 
 **Note: Please note that any changes made to the Live Commerce configuration will apply only to newly onboarded sellers. Existing sellers who are already using**
 
-**Live Commerce will not be affected. If you want to update permissions for existing sellers, you can do so directly from the Staff section within the Webkul Live Commerce Shopify app.**
+**Live Commerce will not be affected. If you want to update permissions for existing sellers, you can do so directly from the Staff section within the Webkul Live Commerce Zoho Commerce app.**
 
 **Seller Panel**
 
@@ -168,7 +168,7 @@ Live Streams
 
 Live streams are real-time video sessions where merchants showcase products, interact with viewers through live chat, and enable instant purchases directly during the broadcast.
 
-With our Live Commerce featured app for Shopify, you can host live selling events directly on your store, creating a seamless, engaging, and high-conversion shopping experience.
+With our Live Commerce featured app for Zoho Commerce, you can host live selling events directly on your store, creating a seamless, engaging, and high-conversion shopping experience.
 
 **How to Create a Live Stream?**
 --------------------------------
@@ -235,5 +235,5 @@ Your customers will see your real-time shopping information on the same page.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

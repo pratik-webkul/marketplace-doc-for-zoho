@@ -8,7 +8,7 @@ author: Chirag Tyagi
 # User Guide for Multivendor Marketplace configuration Updates
 
 
-We keep on updating the [Multivendor Marketplace app for Shopify](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html) to make it even more desirable. Bookmark this blog to check the configuration updates for the app!
+We keep on updating the [Multivendor Marketplace app for Zoho Commerce](https://store.webkul.com/Zoho Commerce-Multi-Vendor-Marketplace.html) to make it even more desirable. Bookmark this blog to check the configuration updates for the app!
 
 Product Status Management from Edit Product Page
 -----------------
@@ -126,7 +126,7 @@ So, in case you want to shut the seller's account but need to keep the informati
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerdelete.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellerdelete.webp)
 
-Clicking on **Delete Seller** will give you a pop-up like so. You can check-mark on the delete product option if you want to delete the seller's products from Shopify as well.
+Clicking on **Delete Seller** will give you a pop-up like so. You can check-mark on the delete product option if you want to delete the seller's products from Zoho Commerce as well.
 
 [![image-26](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/deletesellerpop-up.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/deletesellerpop-up.webp)
 
@@ -231,13 +231,13 @@ Go to the admin panel of the Multi-vendor app.
 *   Further, visit the **Configuration**.
 *   Click **Instruction for Marketplace**.
 *   Get the option to display the seller’s store logo carousel.
-*   Furthermore, click on the “**Generate**” button to generate liquid files on the Shopify end.
+*   Furthermore, click on the “**Generate**” button to generate liquid files on the Zoho Commerce end.
 
 [![Instruction MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/displaysellerlogo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/displaysellerlogo.webp)
 
-This will create a Seller Listing in the theme editor of your Shopify store.
+This will create a Seller Listing in the theme editor of your Zoho Commerce store.
 
-Shopify backend>>Online Stores>>**Theme**>>**Customize** Theme>>**Add** Section>>Seller Listing appears (Sellers)>> Further, **Add** it to the Homepage.
+Zoho Commerce backend>>Online Stores>>**Theme**>>**Customize** Theme>>**Add** Section>>Seller Listing appears (Sellers)>> Further, **Add** it to the Homepage.
 
 [![customize theme](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/addtohomepage.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/addtohomepage.webp)
 
@@ -273,7 +273,7 @@ Multivendor Admin Panel > Configuration > General Configuration
 
 *   BEFORE GIVING FEEDBACK CHECK WHETHER CUSTOMER LOGIN OR NOT  
     By enabling this feature, you can restrict customers to give feedback if they are not logged in to your store.  
-    **Note:** In case this is enabled, you need to make the customer account mandatory from Shopify backend. [Refer.](https://help.shopify.com/en/manual/customers/customer-accounts)  
+    **Note:** In case this is enabled, you need to make the customer account mandatory from Zoho Commerce backend. [Refer.](https://help.shopify.com/en/manual/customers/customer-accounts)  
     
 
 Before enabling this feature, add the following code to the end of **page.mp_seller_profile.liquid** file.
@@ -317,7 +317,7 @@ With this setting, admin can also allow/disallow the seller to view the customer
 
 SSO (SINGLE SIGN-ON) FOR SELLER
 ------------------------
-If an admin has multiple Shopify stores and is using our MVM app on these different stores, they often have to go to each store individually to add sellers in MVM.
+If an admin has multiple Zoho Commerce stores and is using our MVM app on these different stores, they often have to go to each store individually to add sellers in MVM.
 
 To simplify this process, we've introduced an option where admins can connect all their stores in one place. The seller signup page will display the stores they connect to.
 
@@ -394,7 +394,7 @@ The sellers will be added as a customer as soon as they get registered to the ma
 
 **In case the 2nd option “At the time of seller approval” is enabled:-**
 
-If a seller registers on the marketplace, the 'Auto Approve Seller' tab should be disabled. This action will ensure that sellers are added as customers to the admin’s Shopify store
+If a seller registers on the marketplace, the 'Auto Approve Seller' tab should be disabled. This action will ensure that sellers are added as customers to the admin’s Zoho Commerce store
 
 **Don’t need to create customers.  
 **Select this option if you don’t want to add the registered sellers as customers.
@@ -495,7 +495,7 @@ To enable this feature visit configuration >>> Product >>> enable “auto-disab
 
 DIRECTORY LISTING
 ---------------------------
-Multivendor App Directory Listing Feature for Shopify enables you as admin to convert the marketplace into a directory listing marketplace.
+Multivendor App Directory Listing Feature for Zoho Commerce enables you as admin to convert the marketplace into a directory listing marketplace.
 
 You just have to enable this directory listing feature, and then sellers can redirect buyers to their website. To enable this feature you will have to visit:
 
@@ -583,9 +583,9 @@ Now, we have added an option to add Tag to Customers who become sellers from the
 
 [![C2C MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ctwocmarketplace.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ctwocmarketplace.webp)
 
-After adding the tag, as soon as the customer becomes the seller on your marketplace, you can view this Tag for the customer from the Shopify backend in the Customer section.
+After adding the tag, as soon as the customer becomes the seller on your marketplace, you can view this Tag for the customer from the Zoho Commerce backend in the Customer section.
 
-[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Demo-Store-Customers-Test-Customer1-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Demo-Store-Customers-Test-Customer1-Shopify.png)
+[![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Demo-Store-Customers-Test-Customer1-Zoho Commerce.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2016/02/Demo-Store-Customers-Test-Customer1-Zoho Commerce.png)
 
 ADDITIONAL FIELDS FOR SELLERS TO MANAGE PRODUCTS
 --------------------------------
@@ -618,15 +618,15 @@ You can disable the “**Allow Sellers to Edit Product”** tab and enable the 
 
 SYNC APPROVAL DATETIME TO SHOPIFY METAFIELD
 -------------------------
-When the admin enables the "Sync Approval Datetime to Shopify Metafield" configuration and approves or creates a product,
+When the admin enables the "Sync Approval Datetime to Zoho Commerce Metafield" configuration and approves or creates a product,
 
-a metafield named "Webkul Product Published Date" is added to the Shopify product page, storing the timestamp value.
+a metafield named "Webkul Product Published Date" is added to the Zoho Commerce product page, storing the timestamp value.
 
 However, when the product is disabled, this meta field is updated with a "null" value.
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/dfasdfasdfdfsadfsddf-1200x456.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/dfasdfasdfdfsadfsddf-1200x456.webp)
 
-To enable Admin need to navigate to the Admin panel of the marketplace >> Configurations >> Product Configurations>> Enable Sync Approval Datetime to Shopify Metafield.
+To enable Admin need to navigate to the Admin panel of the marketplace >> Configurations >> Product Configurations>> Enable Sync Approval Datetime to Zoho Commerce Metafield.
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/syncproductdatetime.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/syncproductdatetime.webp)
 
@@ -636,7 +636,7 @@ Above all, introduced the Seller Navigation menu in the Multivendor admin panel 
 
 [![MULTIVENDOR MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellernavigation.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellernavigation.webp)
 
-Furthermore, refer to this Blog of Ours to know about this Feature in Detail: [Multivendor Marketplace for Shopify: Manage Seller Menus](/zenith/seller/seller-navigation)
+Furthermore, refer to this Blog of Ours to know about this Feature in Detail: [Multivendor Marketplace for Zoho Commerce: Manage Seller Menus](/zenith/seller/seller-navigation)
 
 min will now have the access to login seller dashboards directly from your admin panel.
 
@@ -652,16 +652,16 @@ So, go to Multi-vendor Admin Panel>>Sellers>>Seller Listing>>Click Login as Sel
 Furthermore, clicking this button, the seller will be redirected to the respective seller panel.
 
 UPDATE PRODUCT VENDORS IN SHOPIFY  
-Now, the admin can choose whether he wants to update the Product Vendor in Shopify with Seller Store name or not.
+Now, the admin can choose whether he wants to update the Product Vendor in Zoho Commerce with Seller Store name or not.
 
-In other words, if the Admin enables this option from the product configuration then the Seller name is updated at Shopify end whenever a product is created or updated at Multivendor.
+In other words, if the Admin enables this option from the product configuration then the Seller name is updated at Zoho Commerce end whenever a product is created or updated at Multivendor.
 
 So, to enable this option, visit Multi-Vendor Marketplace Admin Panel > Configuration > Product Configuration:
 
   
-For instance, let's take this case: In the above screenshot, the first product is added when the ‘Allow Seller Name to Update on Shopify Store‘ option was disabled.
+For instance, let's take this case: In the above screenshot, the first product is added when the ‘Allow Seller Name to Update on Zoho Commerce Store‘ option was disabled.
 
-So, as you can see, the Vendor Name at Shopify end says ‘demo-store’ (the name of the admin’s store).
+So, as you can see, the Vendor Name at Zoho Commerce end says ‘demo-store’ (the name of the admin’s store).
 
 Whereas the second product is added when the following option was enabled, in this case, the Vendor Name is ‘Seller 1’ (name of the seller selling this product).
 
@@ -713,7 +713,7 @@ In short, if the cart amount is equal or greater than the minimum purchase amoun
 
 MANAGE DEFAULT TRACK PRODUCT INVENTORY
 ---------------------
-In a multivendor marketplace app for Shopify, while adding a product either from seller panel or admin panel, the INVENTORY DETAILS is by default set to ‘don’t track inventory’ option.
+In a multivendor marketplace app for Zoho Commerce, while adding a product either from seller panel or admin panel, the INVENTORY DETAILS is by default set to ‘don’t track inventory’ option.
 
 Now, the admin or seller can also select it to ‘track’ manually for individual products.
 
@@ -745,7 +745,7 @@ So, if you **want to have the seller’s product designs different from the nor
 *   Once verified, **submit** it.
 *   Furthermore, save changes.
 
-**Note**: Make sure you have an [alternate template](https://www.shopify.in/partners/blog/shopify-alternate-templates) created at the Shopify admin end.
+**Note**: Make sure you have an [alternate template](https://www.zoho commerce.in/partners/blog/zoho commerce-alternate-templates) created at the Zoho Commerce admin end.
 
 This will directly assign the mentioned template to the products once added by the seller.
 
@@ -886,7 +886,7 @@ Then, the Admin can manually go to the seller edit section of the marketplace ad
 
 **Manage product visibility for all sales channels & Markets**
 -------------------------------
-We now offer the option to list products on all sales channels and Shopify markets as soon as they are added to the marketplace panel.
+We now offer the option to list products on all sales channels and Zoho Commerce markets as soon as they are added to the marketplace panel.
 
 For this, navigate to the marketplace Admin panel >> configuration >> product configuration >> Sales channel availability & allow sellers to publish products on all markets
 
@@ -910,9 +910,9 @@ The template for this email can be configured by navigating to Mail configuratio
 
 [![Mail configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/lowinventorymail.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/lowinventorymail.webp)
 
-Future Publishing: Schedule products for publishing on Shopify
+Future Publishing: Schedule products for publishing on Zoho Commerce
 ---------------------------------------------------
-In the Multivendor marketplace app for Shopify, the Future Publishing feature lets sellers schedule when their products will go live on a shared storefront.
+In the Multivendor marketplace app for Zoho Commerce, the Future Publishing feature lets sellers schedule when their products will go live on a shared storefront.
 
 Rather than publishing a product immediately after listing it, sellers can choose a specific date and time for the product to go live on the marketplace.
 
@@ -931,19 +931,19 @@ After enabling and saving these settings, the seller or admin can schedule the p
 
 [![publish date ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/futurepublishdate.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/futurepublishdate.webp)
 
-When a future publish date is set for new products, they are created as 'Drafts' in the Shopify admin and are published on the storefront on the specified date.
+When a future publish date is set for new products, they are created as 'Drafts' in the Zoho Commerce admin and are published on the storefront on the specified date.
 
 **Note:** For products that were once approved but are now disable, the seller can set up a schedule.
 
 However, products that have never been active can't be scheduled for publishing if auto-approval is off.
 
-Admins and sellers have the flexibility to remove a scheduled publish date. Once removed, the product will be published on Shopify immediately.
+Admins and sellers have the flexibility to remove a scheduled publish date. Once removed, the product will be published on Zoho Commerce immediately.
 
 [![Remove future publish](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/removefuturepublish.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/removefuturepublish.webp)
 
 **Future Selling Date on Product**
 ----------------------------------------------
-The **Future Selling Date on Product** feature in the Multivendor Marketplace app for Shopify allows sellers to schedule when their products will become available for purchase.
+The **Future Selling Date on Product** feature in the Multivendor Marketplace app for Zoho Commerce allows sellers to schedule when their products will become available for purchase.
 
 While the product will appear in the store immediately, customers will only be able to purchase once the scheduled date has passed, based on the time specified.
 
@@ -993,9 +993,9 @@ And once the product is added the product ID will be added and it will show up i
 
 [![add](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productprifix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productprifix.webp)
 
-The prefix value along with the product name will be synced to Shopify.
+The prefix value along with the product name will be synced to Zoho Commerce.
 
-[![shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/five-1-1200x603.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/five-1-1200x603.webp)
+[![zoho commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/five-1-1200x603.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/five-1-1200x603.webp)
 
 ### **"Mark As Sold" on the Action menu under the product listing page for both the admin**s and sellers
 
@@ -1263,7 +1263,7 @@ Now, both sellers and admins can upload videos directly from the Product Media s
 
 Now, it is possible to add up to 2000 variants per product!
 
-Previously, Shopify limited the number of variants to just 100 per product, which often created challenges for merchants managing products with multiple attributes like size, color, material, etc.
+Previously, Zoho Commerce limited the number of variants to just 100 per product, which often created challenges for merchants managing products with multiple attributes like size, color, material, etc.
 
 But with this significant upgrade, you can now offer far more choices to your customers without needing workarounds
 
@@ -1323,5 +1323,5 @@ Once you're on the seller profile page, switch to the “Reviews” tab to see a
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

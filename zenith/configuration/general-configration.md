@@ -12,7 +12,7 @@ In this section of the blog, you’ll find everything related to the admin accou
 
 From here, the admin can enter the business email, set the currency for the shop, choose the weight unit for products, and much more.
 
-[![General configuration Multivendor Marketplace for Shopify by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/general.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/general.webp)
+[![General configuration Multivendor Marketplace for Zoho Commerce by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/general.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/general.webp)
 
 To know about the **Configuration Updates**, [Kindly refer :](/zenith/configuration/configuration-updates)
 
@@ -72,7 +72,7 @@ The sellers will be added as a customer as soon as they get registered to the ma
 
 **In case the 2nd option “At the time of seller approval” is enabled:-**
 
-If a seller registers on the marketplace, the 'Auto Approve Seller' tab should be disabled. This action will ensure that sellers are added as customers to the admin’s Shopify store
+If a seller registers on the marketplace, the 'Auto Approve Seller' tab should be disabled. This action will ensure that sellers are added as customers to the admin’s Zoho Commerce store
 
 **Don’t need to create customers.  
 **Select this option if you don’t want to add the registered sellers as customers.
@@ -196,5 +196,5 @@ This makes it easier for admins and sellers from different regions to use the ap
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

@@ -7,15 +7,15 @@ author: Chirag Tyagi
 # User Guide for Postcode Shipping
 
 
-**Postcode Shipping**: You can provide your customers shipping rates based on postcode ranges by enabling the free [**Shipping Add-on**](https://webkul.com/blog/shopify-multivendor-marketplace-shipping/) within the **Multivendor Marketplace App** for **Shopify**.
+**Postcode Shipping**: You can provide your customers shipping rates based on postcode ranges by enabling the free [**Shipping Add-on**](https://webkul.com/blog/shopify-multivendor-marketplace-shipping/) within the **Multivendor Marketplace App** for **Zoho Commerce**.
 
-**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Shopify store. This is a requirement defined by Shopify for your store to retrieve shipping rates from third-party sources, such as this shipping app.
+**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Zoho Commerce store. This is a requirement defined by Zoho Commerce for your store to retrieve shipping rates from third-party sources, such as this shipping app.
 
 **Enable the Add-on**: Visit Multivendor Admin Panel > **Feature Apps** > Enable the Add-on. This add-on has three different methods to provide shipping rates: **Country-wise**, **Zone-wise** & **Postcode-wise**. These can be added on the basis on **Price** or **Weight** of the product.
 
 In this documentation, we'll learn how to setup Postcode-wise Shipping. In case you want to know more about the rest two (country & zone-wise), kindly [click here](https://webkul.com/blog/shopify-multivendor-marketplace-shipping/).
 
-**Note**: At least one zone must be created at Shopify end. Learn how to do it [here](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/setting-up-shipping-zones).
+**Note**: At least one zone must be created at Zoho Commerce end. Learn how to do it [here](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/setting-up-shipping-zones).
 
 Check the below video of Postcode Shipping:
 
@@ -299,5 +299,5 @@ Then at checkout page customer will get
                 If no shipping is common between both sellers than the customer will not be able to checkout out(in that case the customer has to check out each product individually).
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

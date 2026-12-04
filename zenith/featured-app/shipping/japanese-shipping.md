@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for Japanese Shipping
 
- Japanese Shipping: Multi-vendor Marketplace for Shopify
+ Japanese Shipping: Multi-vendor Marketplace for Zoho Commerce
 ----------------
 We are delighted to announce a new Japanese Shipping feature in our Multivendor Marketplace App .
 Now, sellers can easily manage shipping and generate shipping labels directly from their seller panel.  
@@ -139,5 +139,5 @@ Once the shipment is completed successfully, the order status will automatically
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ergwergerg.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/ergwergerg.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

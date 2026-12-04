@@ -8,10 +8,10 @@ author: Chirag Tyagi
 
 
 
- Commission Overview – Shopify Multivendor Marketplace App
+ Commission Overview – Zoho Commerce Multivendor Marketplace App
 -------------------------------------------------
 
-[Multivendor Marketplace for Shopify](/zenith/introduction/) offers a robust **commission management system**, allowing store owners to earn from every sale made by their sellers.
+[Multivendor Marketplace for Zoho Commerce](/zenith/introduction/) offers a robust **commission management system**, allowing store owners to earn from every sale made by their sellers.
 
 In a marketplace model, **commissions** are the core of the revenue structure for the admin. They represent the amount earned by the marketplace owner from each transaction made by vendors.
 

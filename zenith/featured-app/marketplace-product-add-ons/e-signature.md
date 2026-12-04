@@ -8,13 +8,13 @@ author: Chirag Tyagi
 
 In today's fast-paced e-commerce landscape, staying ahead of the curve is essential for success.
 
-That's why our E-Signature Feature app in the [Multivendor Marketplace App](/zenith/introduction/) for Shopify is a game-changer for your online business.
+That's why our E-Signature Feature app in the [Multivendor Marketplace App](/zenith/introduction/) for Zoho Commerce is a game-changer for your online business.
 
 Unlock the potential of e-signatures, empowering you to streamline transactions, foster trust among customers, and elevate the overall shopping experience.
 
  Introduction
 -------------
-Using our E-Signature Feature app in the [Multivendor Marketplace App for Shopify, admins,](https://apps.shopify.com/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
+Using our E-Signature Feature app in the [Multivendor Marketplace App for Zoho Commerce, admins,](https://apps.shopify.com/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
 
 These documents can be connected to seller products, allowing customers to sign them before adding items to their cart, streamlining the shopping experience.
 
@@ -215,5 +215,5 @@ Also, the customers can log in to their account and preview and download the doc
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

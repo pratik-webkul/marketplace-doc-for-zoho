@@ -20,7 +20,7 @@ There are certain steps that the seller needs to follow :
 2.  If the Seller has signup then wait for account approval from the Admin.
 3.  Once approved, the seller can start uploading the products.
 4.  Products also need to be approved by the Admin.
-5.  Once approved, the products will be available on the Shopify Store.
+5.  Once approved, the products will be available on the Zoho Commerce Store.
 6.  The seller needs to add the payment details to which he wish to receive the order payments.
 7.  The seller can contact the Admin in case of an issue.
 
@@ -43,7 +43,7 @@ There are certain steps that the seller needs to follow :
 
 The seller/vendor needs to sign up on the store or log in to access the account.
 
-The seller will be provided a URL from the admin, which you can use to signup/login. Or sellers can do it from the link on the admin Shopify store.
+The seller will be provided a URL from the admin, which you can use to signup/login. Or sellers can do it from the link on the admin Zoho Commerce store.
 
 This the signup/login page for the seller.
 
@@ -91,7 +91,7 @@ In case you have selected "digital product" to be added then the form will diffe
 
 This is how you add a new product.
 
-We have another menu here: Products > Smart Collections: A list of all the automated/smart collections made at Shopify end.
+We have another menu here: Products > Smart Collections: A list of all the automated/smart collections made at Zoho Commerce end.
 
 [![Smart Collection • Multivendor MarketPlace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellersmartcollection.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/02/sellersmartcollection.webp)
 

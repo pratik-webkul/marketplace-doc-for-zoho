@@ -8,7 +8,7 @@ author: Chirag Tyagi
 # User Guide for Stripe
 
 
-[Multivendor Marketplace for Shopify](/zenith/introduction/) has got the Stripe Connect Payment Gateway.
+[Multivendor Marketplace for Zoho Commerce](/zenith/introduction/) has got the Stripe Connect Payment Gateway.
 
 Using this, the order amount directly goes to the respective Seller & Admin account as per the share configured on the basis of commission.
 
@@ -24,7 +24,7 @@ To use this payment gateway, the admin needs to enable the [Stripe Connect](/zen
 
 Multivendor Admin Panel > 'Feature Apps'
 
-You may visit this guide for more details: [Multi-Vendor Marketplace for Shopify: Stripe Connect Integration](/zenith/payment/stripe.html)
+You may visit this guide for more details: [Multi-Vendor Marketplace for Zoho Commerce: Stripe Connect Integration](/zenith/payment/stripe.html)
 
 As we have introduced the **Strong Customer Authentication** for the Stripe Connect Payment Gateway.
 
@@ -179,7 +179,7 @@ The stripe processing fee will be borne by the seller only and the admin commiss
 In this case, The checkout page branding will be a seller stripe account.
 
 *   STRIPE FEE BEAR BY: (Only in the case of **Separate Charges & transfer**) Select whether admin or seller will bear the Stripe Fees.
-*   STRIPE PAYMENT NAME: Configure the Stripe Payment name label created at Shopify Payment Page.
+*   STRIPE PAYMENT NAME: Configure the Stripe Payment name label created at Zoho Commerce Payment Page.
 
 [![Checkout Payment Method SCA STRIPE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripecsix.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/03/stripecsix.webp)
 
@@ -304,4 +304,4 @@ iDEAL Payment Method
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

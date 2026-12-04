@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Vamaship Shipping
 
-[Multi-Vendor Marketplace for Shopify](/zenith/introduction/) has come up with another marketplace shipping feature app for **Indian Merchants**, i.e., **Vamaship**.
+[Multi-Vendor Marketplace for Zoho Commerce](/zenith/introduction/) has come up with another marketplace shipping feature app for **Indian Merchants**, i.e., **Vamaship**.
 
 Vamaship
 --------
@@ -26,7 +26,7 @@ This feature app is available only with the Multivendor Max Plan ($100/month).
 
 **NOTE:**
 
-Access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
+Access to Shipping requires your Zoho Commerce store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
 
 THE VAMASHIP SHIPPING FEATURE APP IS AVAILABLE FOR BOTH **RATE CALCULATION & FULFILLMENT**.
 
@@ -45,9 +45,9 @@ Furthermore, agree & approve the charges:
 
 MultiVendor Marketplace Admin End
 
-[![APPROVE CHARGES](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Approve-fees-Shopify-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Approve-fees-Shopify-1.png)
+[![APPROVE CHARGES](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Approve-fees-Zoho Commerce-1.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Approve-fees-Zoho Commerce-1.png)
 
-Shopify Backend (Admin End)
+Zoho Commerce Backend (Admin End)
 
  Configuration: Admin End
 -----------------------------
@@ -131,11 +131,11 @@ Make **Shipping** **Address Phone Number** Mandatory
 
 The admin needs to make the **Shipping** **address phone number mandatory** at the time of **checkout**.
 
-So, go to **Shopify Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
+So, go to **Zoho Commerce Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
 
-[![PHONE NUMBER REQUIRED](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify.png)
+[![PHONE NUMBER REQUIRED](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Zoho Commerce.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Zoho Commerce.png)
 
-Shopify Backend (Admin End)
+Zoho Commerce Backend (Admin End)
 
 ### Configuration: Seller End
 
@@ -178,14 +178,14 @@ So, go to **Multi-vendor marketplace seller panel** > **Products** >**Product Li
 
 MultiVendor Marketplace Seller End
 
-Shopify Store Frontend
+Zoho Commerce Store Frontend
 ----------------------
 
 Further, the customer will have an option to select the shipping method as **Vamaship** after entering the information:
 
 [![CHECKOUT PAGE](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Shipping-demo-store-Checkout.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/Shipping-demo-store-Checkout.png)
 
-Shopify Storefront
+Zoho Commerce Storefront
 
 Shipping Label Generation
 -------------------------
@@ -205,5 +205,5 @@ Furthermore, this is how the shipping label will be downloaded in pdf form:
 Vamaship Shipping Label
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

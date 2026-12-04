@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for Pack Product Integration
 
-The **[Pack & Combo Product app](https://webkul.com/blog/shopify-pack-product-app/)** is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Shopify.
+The **[Pack & Combo Product app](https://webkul.com/blog/zoho commerce-pack-product-app/)** is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Zoho Commerce.
 
 Enabling this feature, you can allow sellers to create pack and combo products from their seller panel. You as an admin can also add pack & combo products from your admin panel in the app.
 
@@ -31,18 +31,18 @@ by selecting proper variant, size, shipment separately for each product availabl
 
 So, the Multi-vendor Pack Product Integration feature app let you bring in various products together to create packs & combos and have the best upselling method for your marketplace.
 
-NOTE:- This integration is FREE, but to use this feature app, firstly you need to **[install the Pack & Combo Product App](https://app-sp.webkul.com/pack-combo-product/index.php?p=landing_page)** on your Shopify store.
+NOTE:- This integration is FREE, but to use this feature app, firstly you need to **[install the Pack & Combo Product App](https://app-sp.webkul.com/pack-combo-product/index.php?p=landing_page)** on your Zoho Commerce store.
 
 Let's see how to configure this in the app.
 
  Installation & Workflow
 -------------
-To enable the feature app, visit the featured apps section of the Multivendor Marketplace for Shopify.
+To enable the feature app, visit the featured apps section of the Multivendor Marketplace for Zoho Commerce.
 
 [![759ee1cb-5cbb-4a57-852c-2f9a17885d6e](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/packproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/packproduct.webp)
 
 And activate the "Pack Product Integration" feature app.  
-NOTE:- Make sure that you have enabled the [Pack & Combo product App](https://app-sp.webkul.com/pack-combo-product/index.php?p=landing_page) on your Shopify store.
+NOTE:- Make sure that you have enabled the [Pack & Combo product App](https://app-sp.webkul.com/pack-combo-product/index.php?p=landing_page) on your Zoho Commerce store.
 
 After that, accept the charges and you are ready to use the app.
 
@@ -112,7 +112,7 @@ Let's check the visibility of the Pack & Combo products on the store frontend fo
 
  Configurating Front End
 ------------------
-In order to show the pack & combo product details, you as an admin need to make sure that you have added the codes to Shopify theme template.
+In order to show the pack & combo product details, you as an admin need to make sure that you have added the codes to Zoho Commerce theme template.
 
 The code instructions are provided as an Important Note in the Home Page of the Pack & Combo Product App.
 
@@ -132,11 +132,11 @@ Combo Products
 
 Furthermore, check out the demo for this app:-
 
-Combo Product: [https://pack-combo-demo.myshopify.com/collections/combo-product](https://pack-combo-demo.myshopify.com/collections/combo-product)
+Combo Product: [https://pack-combo-demo.zoho commerce.com/collections/combo-product](https://pack-combo-demo.zoho commerce.com/collections/combo-product)
 
-Pack Product: [https://pack-combo-demo.myshopify.com/collections/pack-product](https://pack-combo-demo.myshopify.com/collections/pack-product)
+Pack Product: [https://pack-combo-demo.zoho commerce.com/collections/pack-product](https://pack-combo-demo.zoho commerce.com/collections/pack-product)
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

@@ -36,15 +36,15 @@ As soon as you enable the feature apps, a new menu gets added to the **Configura
 
 Change Status:- Firstly, you need to enable the Multi-location status for the sellers. Later if you disable this tab, all the seller's default location will be disabled with this action.
 
-#### **Only Shopify Location**
+#### **Only Zoho Commerce Location**
 
-Now You choose this location type, your product inventory will get transferred to the primary location added from Shopify end (Shopify Settings>Locations>Add Location).
+Now You choose this location type, your product inventory will get transferred to the primary location added from Zoho Commerce end (Zoho Commerce Settings>Locations>Add Location).
 
-![multi vendor marketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/JohnDoe2-_-Locations-_-Shopify-1.png)
+![multi vendor marketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/JohnDoe2-_-Locations-_-Zoho Commerce-1.png)
 
 Now, you can view all the added inventory locations in the **Multi-location Inventory** section of the app.
 
-In the Multi-location Inventory section, you can view the list of all the added locations. You can sync the Shopify locations to the app.
+In the Multi-location Inventory section, you can view the list of all the added locations. You can sync the Zoho Commerce locations to the app.
 
 ![MTLSTP 4](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/08/mltstp4-1-1200x602.webp)
 
@@ -106,7 +106,7 @@ You can use this feature with the split cart. This means that you can now displa
 **CONCLUSION**
 --------------
 
-Being a merchant, you can manage product inventory in the app & track it on multiple locations. You can add these locations both on Shopify end as well as on the multi-vendor app.
+Being a merchant, you can manage product inventory in the app & track it on multiple locations. You can add these locations both on Zoho Commerce end as well as on the multi-vendor app.
 
 Now, while adding or editing products, both you and your sellers can manage product quantity at multiple locations.
 
@@ -120,5 +120,5 @@ Now, once the customer selects the "Store Pickup" option for any product, he/she
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

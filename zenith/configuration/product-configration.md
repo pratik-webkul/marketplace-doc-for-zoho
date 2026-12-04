@@ -12,7 +12,7 @@ In this section of the blog, you’ll find everything related to product configu
 
 Here, you can provide an option to add/edit/delete the products to your sellers, you can enable the option to auto-approve your products, auto-enable the added products and much more.
 
-[![product configuration Multivendor Marketplace for Shopify by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pproduct-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pproduct-scaled.webp)
+[![product configuration Multivendor Marketplace for Zoho Commerce by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pproduct-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/pproduct-scaled.webp)
 
 Here are some new product configurations you might want to check out . 
 <!-- ### Add Video to Product
@@ -451,9 +451,9 @@ Now, while adding products to the marketplace (admin panel or seller panel), you
 
 SHOPIFY-MULTIVENDOR PRODUCT SYNC
 --------------------------------------------
-If you make any changes to your products from Shopify end, you need to sync the products each time with the app to reflect the updates made at the multivendor end too.
+If you make any changes to your products from Zoho Commerce end, you need to sync the products each time with the app to reflect the updates made at the multivendor end too.
 
-_**It is advisable to make any changes in the products at the multivendor end because this way the products get auto-updated at Shopify too. But not vice-versa.**_
+_**It is advisable to make any changes in the products at the multivendor end because this way the products get auto-updated at Zoho Commerce too. But not vice-versa.**_
 
 Let's see the syncing process.
 
@@ -473,9 +473,9 @@ Go to **multivendor admin panel** > **products** > **product listing** > select 
 
  Sync Orders Updates
 ----------------------------------
-When an item is purchased from your Shopify store, the inventory will only be synced with the app if the item is assigned to any seller registered on your marketplace.
+When an item is purchased from your Zoho Commerce store, the inventory will only be synced with the app if the item is assigned to any seller registered on your marketplace.
 
-Now, to fetch orders into the app, you need to click the Sync Orders button and sync your Shopify orders with the app.
+Now, to fetch orders into the app, you need to click the Sync Orders button and sync your Zoho Commerce orders with the app.
 
 [![Orders-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ordersync-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/ordersync-scaled.webp)
 
@@ -521,7 +521,7 @@ Similarly, you add alt text to multiple images of a product.
 --------------------------
 By enabling the import product button from the product section of the configuration,
 
-And then visiting the imported product from Shopify from the main menu will enable the user to import the product either by selecting the period
+And then visiting the imported product from Zoho Commerce from the main menu will enable the user to import the product either by selecting the period
 
 And entering to and from the date or it can be imported by uploading a CSV.
 
@@ -678,13 +678,13 @@ sellers can now **directly approve their own draft products** without waiting fo
 
 [![draft-product](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/draftenable-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/draftenable-scaled.webp)
 
- MVM Admin & Seller Draft product Reflected in Shopify's draft product List
+ MVM Admin & Seller Draft product Reflected in Zoho Commerce's draft product List
 --------------------------
 [![draft1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/draftshopify.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/draftshopify.webp)
 
 On admin panel ->Configuration-> Product Configuration then turn on '**CREATE PRODUCT AS DRAFT ON SHOPIFY**' configuration.
 
-By allowing this configuration, When a product is created as a draft by the admin or seller in MVM, it will automatically appear in your Shopify product list for further editing or publishing.
+By allowing this configuration, When a product is created as a draft by the admin or seller in MVM, it will automatically appear in your Zoho Commerce product list for further editing or publishing.
 
  Product Preview button for Draft Items (Admin & Seller)
 ----------------------------
@@ -712,7 +712,7 @@ Once the date is set, the product status will change from Draft to Scheduled for
 
 Further, once the scheduled date is reached, the product will be automatically published on the frontend.
 
-Also, please note that the Publish Date field will appear for draft products only when the **“Create Product as Draft on Shopify”** setting is enabled.
+Also, please note that the Publish Date field will appear for draft products only when the **“Create Product as Draft on Zoho Commerce”** setting is enabled.
 
 You can do this by navigating to the Multivendor Admin Panel >> Configuration >> Product Configuration.
 
@@ -726,7 +726,7 @@ Sellers can now change an active product's status back to **Draft** from the Sel
 To enable this functionality, the admin must ensure that the following configurations are enabled in the MultiVendor Marketplace app:
 
 - **Save Product as Draft**
-- **Create Product as Draft on Shopify**
+- **Create Product as Draft on Zoho Commerce**
 
 Once both configurations are enabled, sellers can change their active products to Draft status as required.
 
@@ -734,9 +734,9 @@ Once both configurations are enabled, sellers can change their active products t
 
 ![Draft Product Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/draftstatus.webp)
 
-**Shopify Taxonomy category added to the product form**
+**Zoho Commerce Taxonomy category added to the product form**
 ------------------------------------------
-We've added a new option to the Product form: Shopify Taxonomy Category, making product categorization easier and more accurate.
+We've added a new option to the Product form: Zoho Commerce Taxonomy Category, making product categorization easier and more accurate.
 
 To display this field in the product form, the Admin can enable the Product taxonomy category config.
 
@@ -754,7 +754,7 @@ Once these steps are completed, the field will appear in the product form.
 
 Additionally, this option has been added to **Dual Sync**.
 
-If the admin wants to sync product categories from **Shopify to Multivendor**, they can go to the **Dual Sync** section and select **Product Taxonomy Category** for syncing.
+If the admin wants to sync product categories from **Zoho Commerce to Multivendor**, they can go to the **Dual Sync** section and select **Product Taxonomy Category** for syncing.
 
 [![Dual sync](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dualsyncproducttax.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dualsyncproducttax.webp)
 
@@ -794,5 +794,5 @@ To access the product activity logs, follow the steps below:
 [![Product Activity Logs](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/listing.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/listing.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

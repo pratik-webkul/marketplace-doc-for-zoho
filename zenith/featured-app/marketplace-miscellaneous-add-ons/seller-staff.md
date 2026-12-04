@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Seller Staff
 
-**Shopify Multivendor Marketplace App | Seller Staff |**
+**Zoho Commerce Multivendor Marketplace App | Seller Staff |**
 
 We are here with an another "Feature App" of  [Multivendor Marketplace](/zenith/introduction/) on your high demand called **"Seller Staff".**
 
@@ -168,7 +168,7 @@ This enhancement provides greater flexibility in managing staff access and helps
 
 ### Demo Details
 
-Follow the below links to use the demo of Multivendor Marketplace app for Shopify:
+Follow the below links to use the demo of Multivendor Marketplace app for Zoho Commerce:
 
 [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
 

@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Seller Tags And Categories
 
-The [Multivendor Marketplace App for Shopify](/zenith/introduction/) is up with another most requested add-on by the name **Seller Tags & Categories**.
+The [Multivendor Marketplace App for Zoho Commerce](/zenith/introduction/) is up with another most requested add-on by the name **Seller Tags & Categories**.
 
 **Purpose of the app**: Using this featured app, the vendors will be able to choose tags & categories for themselves added by the admin. Further, these can be used as filters on the storefront.
 
@@ -89,5 +89,5 @@ Further, this how the sellers can be filtered based on categories & tags:
 **Note**: In case you are using **Theme 4** for the seller profile page then please check [this](https://webkul.uvdesk.com/en/blog/theme-4-code-for-seller-tags-categories).
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

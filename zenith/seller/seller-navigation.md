@@ -10,7 +10,7 @@ author: Chirag Tyagi
 
 
 
-**Multivendor Marketplace for Shopify : Manage Seller Menus**
+**Multivendor Marketplace for Zoho Commerce : Manage Seller Menus**
 
 If You own an online Marketplace having multiple sellers registered on it, "Managing Seller Menus" & "Keeping track of Items sold" are the important aspects of Selling.
 
@@ -86,5 +86,5 @@ This is the way, admin can manage the Menus & Submenus for Seller dashboard in t
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

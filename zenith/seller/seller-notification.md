@@ -17,7 +17,7 @@ Check the below video of Seller Notification:
 
  Configuration
 -----------------
-Let's dive into the process to configure this feature in your multivendor app for Shopify.
+Let's dive into the process to configure this feature in your multivendor app for Zoho Commerce.
 
 To enable this, please visit-  
 Multivendor Admin Panel > Sellers > Sellers Notification
@@ -71,5 +71,5 @@ View Notification
 Delete notification
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Sms Alert
 
-The [Multivendor Marketplace for Shopify](/zenith/introduction/) is now integrated with the **SMS Gateway tools**(SMS Alert) for sending automated messages & calls.
+The [Multivendor Marketplace for Zoho Commerce](/zenith/introduction/) is now integrated with the **SMS Gateway tools**(SMS Alert) for sending automated messages & calls.
 
 Enable the SMS Alert feature app to include this functionality in your marketplace.
 
@@ -21,7 +21,7 @@ Earlier in the multivendor marketplace, notification of a new order placed by th
 ---------------
 Visit the '**Feature app**' section from your multivendor marketplace admin panel. Now, click on the enable button to install the app.
 
-[![Multivendor Marketplace for Shopify: Clockwork Integration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/smsalert.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/smsalert.webp)
+[![Multivendor Marketplace for Zoho Commerce: Clockwork Integration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/smsalert.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/smsalert.webp)
 
 Once done, you need to accept the payment. Further, you can enable the app successfully.
 
@@ -142,5 +142,5 @@ Configure the following details:
 *   Monthly payment to your SMS Gateway providers on the basis of their plan chosen by you will be separate. That is, it will be over and above the marketplace plan + SMS Alert feature app's monthly charges.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

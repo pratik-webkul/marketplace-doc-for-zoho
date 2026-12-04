@@ -43,7 +43,7 @@ Once this configuration is enabled, an additional option will appear:
 
 Select **Auto Assign** as the distribution algorithm type.
 
-![Distributed Marketplace Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/distriglobalconfig.webp)
+![Distributed Marketplace Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/distriglobalconfig.webp)
 
 ### Step 2: Enable Hyperlocal Marketplace
 
@@ -51,7 +51,7 @@ The Distributed Marketplace feature works together with the **[Hyperlocal Market
 
 Therefore, you must have the Hyperlocal Marketplace feature enabled and configured in your application.
 
-![Distributed Marketplace Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/distrihyperlocalconfig.webp)
+![Distributed Marketplace Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/distrihyperlocalconfig.webp)
 
 ### Step 3: Configure Seller Service Areas
 
@@ -61,7 +61,7 @@ For automatic seller assignment to work correctly, sellers must be configured ba
 2.  Open the **My Account** page.
 3.  Configure the seller's serviceable ZIP codes and related hyperlocal settings.
 
-![Distributed Marketplace Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/distriselleracchyoezip.webp)
+![Distributed Marketplace Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/distriselleracchyoezip.webp)
 
 These configurations determine which sellers can serve customers in specific locations.
 
@@ -93,7 +93,7 @@ All three sellers serve the customer's ZIP code.
 
 When the customer places an order, the system automatically identifies the nearest eligible seller and assigns the order accordingly.
 
-![Distributed Marketplace Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/distriorderlist.webp)
+![Distributed Marketplace Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/distriorderlist.webp)
 
 The customer continues to see only the global product, while the order is routed behind the scenes to the most appropriate seller.
 
@@ -132,5 +132,5 @@ The Auto Assign Distribution Algorithm then efficiently distributes orders among
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

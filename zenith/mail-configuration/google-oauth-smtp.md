@@ -8,7 +8,7 @@ author: Chirag Tyagi
 # User Guide for Google OAuth Smtp
 
 
-In this guide, we have explained the step by step directions to setup **Google OAuth SMTP Configuration** in [Multivendor Marketplace App For shopify](/zenith/introduction/) .
+In this guide, we have explained the step by step directions to setup **Google OAuth SMTP Configuration** in [Multivendor Marketplace App For zoho commerce](/zenith/introduction/) .
 
 This feature allows you to set up your own SMTP to send emails directly from your mail server, giving you full control over the communication process with your customers.
 
@@ -120,5 +120,5 @@ Now, simply go to your SMTP configuration page, enter the Client ID, Client Secr
 Once you finalize the Google OAuth SMTP configuration, the newly configured Google OAuth SMTP server will send all future emails.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

@@ -83,5 +83,5 @@ With the **Digital Product feature** in the Webkul Multivendor Marketplace app, 
 Your digital music journey starts here 🎵
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

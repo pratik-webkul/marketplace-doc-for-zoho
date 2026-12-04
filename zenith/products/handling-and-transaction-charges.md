@@ -7,7 +7,7 @@ author: Chirag Tyagi
 # User Guide for Handling & Transaction Charges
 
 
-**[Multivendor Marketplace for Shopify](/zenith/introduction/): Handling & Transaction Charges**
+**[Multivendor Marketplace for Zoho Commerce](/zenith/introduction/): Handling & Transaction Charges**
 
 In many marketplace scenarios, the admin has to bear the handling and transaction charges applied to each transaction or transfer. As a result, these charges directly impact overall profitability.
 
@@ -307,6 +307,6 @@ Transaction Fee = 10% + 5$
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 
 

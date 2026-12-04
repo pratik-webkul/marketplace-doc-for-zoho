@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User guide for Seller Terms & Conditions 
 
-You might be using the [Multi-vendor Marketplace App](/zenith/introduction/) on your Shopify store. This app allows sellers to get registered to your marketplace and sell products.
+You might be using the [Multi-vendor Marketplace App](/zenith/introduction/) on your Zoho Commerce store. This app allows sellers to get registered to your marketplace and sell products.
 
 Once a user gets registered as a "Seller" to a marketplace, there has to be a contract between the admin & the user.
 
@@ -98,7 +98,7 @@ Enable the seller terms & conditions checkbox and click **Create Account** butto
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 
 Questions?
 ----------

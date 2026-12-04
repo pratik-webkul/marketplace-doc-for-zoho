@@ -7,7 +7,7 @@ author: Chirag Tyagi
 # User Guide for Product Review
 
 Do you want your customers to rate & review your marketplace products?  
-If yes, then we are here with another add-on for the [MultiVendor Marketplace App](/zenith/introduction/) for Shopify called **Product Review**!
+If yes, then we are here with another add-on for the [MultiVendor Marketplace App](/zenith/introduction/) for Zoho Commerce called **Product Review**!
 
 **PURPOSE**:
 
@@ -54,7 +54,7 @@ For **'product-card-grid.liquid**' template to show ratings on collection page:
 ```liquid
     {% include "mvm-product-collection-review" %}
 ```
-If you are having trouble while updating the codes, let us know by emailing at **shopify@webkul.com** or creating a ticket for the same at [**Webkul UV Desk**](https://webkul.uvdesk.com/en/customer/create-ticket/). We’ll do it for you!
+If you are having trouble while updating the codes, let us know by emailing at **zoho commerce@webkul.com** or creating a ticket for the same at [**Webkul UV Desk**](https://webkul.uvdesk.com/en/customer/create-ticket/). We’ll do it for you!
 
  Configuration: Admin Panel
 ----------------
@@ -116,7 +116,7 @@ Customers can add an image while adding a review:
 
 This is how the reviews & ratings will look like:
 
-[![screencapture-multivendor-product-review-myshopify-products-beige-overcoat-2020-01-09-19_36_44-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/screencapture-multivendor-product-review-myshopify-products-beige-overcoat-2020-01-09-19_36_44-1-1075x1024.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/screencapture-multivendor-product-review-myshopify-products-beige-overcoat-2020-01-09-19_36_44-1-1075x1024.png)
+[![screencapture-multivendor-product-review-zoho commerce-products-beige-overcoat-2020-01-09-19_36_44-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/screencapture-multivendor-product-review-zoho commerce-products-beige-overcoat-2020-01-09-19_36_44-1-1075x1024.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/screencapture-multivendor-product-review-zoho commerce-products-beige-overcoat-2020-01-09-19_36_44-1-1075x1024.png)
 
 Ratings on the collection page:
 
@@ -131,12 +131,12 @@ Clicking on the **Edit** button will give you a pop-up where you can edit & subm
 
 [![product-review-–-multivendor-product-review](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/product-review-%E2%80%93-multivendor-product-review-1200x647.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/product-review-%E2%80%93-multivendor-product-review-1200x647.png)
 
-Show Review Status on Shopify Customer Account Page
+Show Review Status on Zoho Commerce Customer Account Page
 ---------------------------------------------------
 
 [![review status](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/reviewstatus-1200x543.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/reviewstatus-1200x543.webp)
 
-To enhance transparency and user experience, the app now displays the **review status** (Approved or Pending) directly on the **Shopify Customer Account Page**.
+To enhance transparency and user experience, the app now displays the **review status** (Approved or Pending) directly on the **Zoho Commerce Customer Account Page**.
 
 This allows customers to easily track whether their submitted reviews have been approved by the store admin or are still pending for moderation.
 
@@ -175,7 +175,7 @@ The pagination feature for the review list allows customers to control how many 
 
 Customers can click on the **"View all reviews"** option to see more reviews.
 
-When they select this option on a Shopify product page, they will be redirected to another page displaying all reviews for that product.  
+When they select this option on a Zoho Commerce product page, they will be redirected to another page displaying all reviews for that product.  
 
 [![REviews](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/allreviews.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/allreviews.webp)
 
@@ -242,8 +242,8 @@ Seller Dashboard
 
 [![Dashboard-Seller-•-Multivendor-MarketPlace-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/productreview13.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/productreview13.webp)
 
-This was all about the **Product Review** Add-on for the **Multivendor Marketplace** for **Shopify**.
+This was all about the **Product Review** Add-on for the **Multivendor Marketplace** for **Zoho Commerce**.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

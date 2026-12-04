@@ -70,7 +70,7 @@ Building a marketplace platform from scratch is way too expensive, time-consumin
 
 For rescue comes the ready-to-use modules. It's best to go for **white label Softwares** as you can turn the platform into your own brand.
 
-To get your website up & running within weeks, go for **SAAS based products**. You don't need a team of developers if you are building up your website using **Shopify**.
+To get your website up & running within weeks, go for **SAAS based products**. You don't need a team of developers if you are building up your website using **Zoho Commerce**.
 
 They have real-time support to help you on every step.
 
@@ -96,9 +96,9 @@ You need to set up multiple other things before the final launch as well. Once y
 
 * * *
 
-### Crowdfunding X Multi-Vendor Marketplace for Shopify
+### Crowdfunding X Multi-Vendor Marketplace for Zoho Commerce
 
-The [Multivendor Marketplace App](https://marketplace-doc.webkul.com/zenith/introduction/) is integrated with the [Crowd Funding App](https://webkul.com/blog/shopify-crowd-funding-app/) for Shopify. Using this, you can allow multiple creators to add crowdfunding projects/campaigns and raise funds for the cause.
+The [Multivendor Marketplace App](https://marketplace-doc.webkul.com/zenith/introduction/) is integrated with the [Crowd Funding App](https://webkul.com/blog/zoho commerce-crowd-funding-app/) for Zoho Commerce. Using this, you can allow multiple creators to add crowdfunding projects/campaigns and raise funds for the cause.
 
 Creators can register on your marketplace. From their panel, they just need to add their project title, image, goal amount, duration & description of the campaign.
 
@@ -118,5 +118,5 @@ You can drop your suggestions for further improving this module at support@webk
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

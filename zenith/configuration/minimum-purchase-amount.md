@@ -124,7 +124,7 @@ Copy the below-given code & paste it to theme.liquid just above </body> tag:
 ```
 To add the codes to the liquid file, please follow below-given steps:-
 
-*   Go to the Shopify store back end.
+*   Go to the Zoho Commerce store back end.
 *   Click the **Online Store** menu in the **sales channel** section.
 *   Click the **Themes** & select the **Edit Code** Option from the drop-down menu.
 *   Get the template files & add the codes as instructed in the app.
@@ -147,7 +147,7 @@ If the cart amount is equal or greater than the minimum purchase amount, custome
 
 [![Cart Validation-checkout condition](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/image-33-1126x1024.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/06/image-33-1126x1024.png)
 
-This is all about the Minimum Purchase Amount feature of the Multi-vendor Marketplace app for Shopify.
+This is all about the Minimum Purchase Amount feature of the Multi-vendor Marketplace app for Zoho Commerce.
 
 Minimum Purchase Amount On Seller Pages
 ---------------------------------------------
@@ -185,9 +185,9 @@ The Multi Vendor Marketplace app now supports automatic cart refresh for Minimum
 
 When a product does not meet the seller-defined minimum purchase quantity, the cart will automatically refresh and apply the required quantity validation.
 
-This functionality works on both the **Shopify Cart page** and **Cart Drawer**, ensuring consistent minimum quantity validation across the cart experience.
+This functionality works on both the **Zoho Commerce Cart page** and **Cart Drawer**, ensuring consistent minimum quantity validation across the cart experience.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

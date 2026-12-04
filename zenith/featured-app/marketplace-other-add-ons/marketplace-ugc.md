@@ -51,7 +51,7 @@ These settings apply to:
 
 - Add/Edit UGC forms
 - UGC listings
-- Future Shopify metafield payloads
+- Future Zoho Commerce metafield payloads
 
 ![UGC Configuration](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/08/ugcconf.webp)
 
@@ -188,5 +188,5 @@ The approved UGC is also displayed on the seller's collection/store page.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

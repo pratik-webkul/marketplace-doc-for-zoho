@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 [Multivendor Marketplace](/zenith/introduction/) | **Seller Vacation App** |
 
-The purpose of the **[Multi-vendor Marketplace Seller Vacation App](https://store.webkul.com/Shopify-Multi-Vendor-Marketplace.html)** for Shopify is to provide the information to the admin as well as to the buyer about the unavailability of the Seller.
+The purpose of the **[Multi-vendor Marketplace Seller Vacation App](https://store.webkul.com/Zoho Commerce-Multi-Vendor-Marketplace.html)** for Zoho Commerce is to provide the information to the admin as well as to the buyer about the unavailability of the Seller.
 
 So that they can manage the purchase accordingly.
 

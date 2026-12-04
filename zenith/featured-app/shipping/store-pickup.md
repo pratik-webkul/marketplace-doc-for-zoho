@@ -55,7 +55,7 @@ Click the "**Enable**" button to activate this feature app.
 
 Once you find this feature app, click on the Enable button to proceed. Now, you need to agree with the charge of $11 per month for this feature app.
 
-[![Approve Charges](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/08/Demo-Store-Approve-fees-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/08/Demo-Store-Approve-fees-Shopify.png)
+[![Approve Charges](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/08/Demo-Store-Approve-fees-Zoho Commerce.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/08/Demo-Store-Approve-fees-Zoho Commerce.png)
 
 Once you agree with this charge proceed further to approve the charge and finally get this feature app activated on your marketplace.
 
@@ -198,7 +198,7 @@ Now Once the order is placed by the customer and the customer has selected the o
 
 In this way, you can provide the option to pickup the ordered product to your customers using this feature app.
 
-This is all about the Store Pickup feature of the [Multivendor Marketplace](/zenith/introduction/) app for Shopify.
+This is all about the Store Pickup feature of the [Multivendor Marketplace](/zenith/introduction/) app for Zoho Commerce.
 
 ### Allow Store Pick Up on Cart
 
@@ -236,7 +236,7 @@ In case the quantity is not available on the customer’s selected location then
 
 This is all about the **Split Cart+ Store Pickup feature**.
 
-[**CHECK THE DEMO**](https://multivendor-store-pickup.myshopify.com/products/headphones)
+[**CHECK THE DEMO**](https://multivendor-store-pickup.zoho commerce.com/products/headphones)
 
  Store Pick Up & Address Detail for Customer
 -----------------------
@@ -344,7 +344,7 @@ Moreover, you can display the shipping methods on the checkout page as shown in 
 
  Compatibility with "Product auction app":
 -------------------------------
-Now, the store pickup app is compatible with [product auction app for shopify](https://store.webkul.com/Shopify-Product-Auction.html).
+Now, the store pickup app is compatible with [product auction app for zoho commerce](https://store.webkul.com/Zoho Commerce-Product-Auction.html).
 
 This will allow customers to choose their delivery preference while placing bid if the seller has applied storepickup on their products.
 
@@ -354,5 +354,5 @@ This will allow customers to choose their delivery preference while placing bid 
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

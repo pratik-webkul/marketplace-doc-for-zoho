@@ -8,11 +8,11 @@ author: Chirag Tyagi
 # User Guide for Digital Products
 
 
-If you are looking to build a marketplace with no restriction of shop type then [Multi-Vendor Marketplace for Shopify](/zenith/introduction/) is the solution.
+If you are looking to build a marketplace with no restriction of shop type then [Multi-Vendor Marketplace for Zoho Commerce](/zenith/introduction/) is the solution.
 
 Selling physical as well as digital products on this Multi-Vendor Marketplace is really flexible & easy.
 
-So, in this blog, we'll see how to add digital products on the [Multivendor Marketplace for Shopify](/zenith/introduction/).
+So, in this blog, we'll see how to add digital products on the [Multivendor Marketplace for Zoho Commerce](/zenith/introduction/).
 
 **Note**: In case the customers are paying for the digital product order via PayPal then the order will be fulfilled automatically.
 
@@ -145,9 +145,9 @@ Here, the admin will have the code that needs to be pasted with all the instruct
 
 [![Instructions Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg15.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg15.webp)
 
-For pasting the codes, go to Shopify Backend > Online Store > Actions >Edit Code:
+For pasting the codes, go to Zoho Commerce Backend > Online Store > Actions >Edit Code:
 
-[![multivendor marketplace 4 Themes Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg16.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg16.webp)
+[![multivendor marketplace 4 Themes Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg16.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/dg16.webp)
 
 Search for customer/order.liquid template file, search 'line\_item' in the code & paste the following code in the tag as shown in the image below:
 ```
@@ -155,7 +155,7 @@ Search for customer/order.liquid template file, search 'line\_item' in the code 
 ```
 * * *
 
-[![multivendor marketplace 4 Edit Debut Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/04/multivendor-marketplace-4-Edit-Debut-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/04/multivendor-marketplace-4-Edit-Debut-Shopify.png)
+[![multivendor marketplace 4 Edit Debut Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/04/multivendor-marketplace-4-Edit-Debut-Zoho Commerce.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/04/multivendor-marketplace-4-Edit-Debut-Zoho Commerce.png)
 
 ### Frontend View
 
@@ -163,7 +163,7 @@ Search for customer/order.liquid template file, search 'line\_item' in the code 
 
  Digital Product Storage
 -----------------------
-The digital storage provided in the Multivendor Marketplace for Shopify depends on the plan that you have activated:
+The digital storage provided in the Multivendor Marketplace for Zoho Commerce depends on the plan that you have activated:
 
 *   Max Plan ($100/month)- 15 GB digital storage
 *   Executive Plan ($40/month)- 5 GB digital storage
@@ -175,7 +175,7 @@ Moreover, the admin can check this storage by going to Multi vendor Marketplace 
 
 In case if the admin wants to increase this digital storage, then, he can go for either way:
 
-*   **Upgrade Digital Storage Plan:** [Multi-Vendor Marketplace for Shopify: Digital Storage](/zenith/digital-storage/digital-storage)
+*   **Upgrade Digital Storage Plan:** [Multi-Vendor Marketplace for Zoho Commerce: Digital Storage](/zenith/digital-storage/digital-storage)
 *   **Configure Amazon S3/Box:** If you want to upload digital products using your own Amazon S3 or Box, then, follow the given steps:
 
 Go to Multi vendor Marketplace Admin Panel > Configuration > Products Configuration:
@@ -217,5 +217,5 @@ This all about Multivendor Marketplace digital products!
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

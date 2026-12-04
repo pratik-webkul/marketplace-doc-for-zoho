@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Envia Shipping
 
-[Multi-Vendor Marketplace for Shopify](/zenith/introduction/) is here with another marketplace shipping feature app, i.e., **Envia Shipping**.
+[Multi-Vendor Marketplace for Zoho Commerce](/zenith/introduction/) is here with another marketplace shipping feature app, i.e., **Envia Shipping**.
 
 Using this featured app, the merchants can enable shipment through **Envia**. Moreover, he can allow sellers to automatically generate shipping labels.
 
@@ -19,7 +19,7 @@ This feature will have an additional charge of **USD 10 per month** over & abo
 
 **NOTE:**
 
-Above all, access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
+Above all, access to Shipping requires your Zoho Commerce store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
 
 ENVIA SHIPPING FEATURE APP IS AVAILABLE **BOTH FOR RATE CALCULATION & FULFILLMENT**.
 
@@ -102,9 +102,9 @@ Make **Shipping** **Address Phone Number** Mandatory
 
 To use this feature add-on, the admin needs to make the **Shipping** **address phone number mandatory** at the time of **checkout**.
 
-So, to do this, go to **Shopify Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
+So, to do this, go to **Zoho Commerce Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
 
-[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)
+[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Zoho Commerce-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Zoho Commerce-1200x597.png)
 
 Configuration: Seller End
 -------------------------
@@ -135,7 +135,7 @@ So, go to **Multi-vendor marketplace seller panel** > **Products** >**Produc
 
 [![Screenshot-from-2020-04-07-17-33-51](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sixfour.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/sixfour.webp)
 
-Shopify Store Frontend
+Zoho Commerce Store Frontend
 ----------------------
 
 Likewise, the customer will have an option to select the shipping method as **Envia** after entering the information:
@@ -196,5 +196,5 @@ In the case of same-day: Pickup time will be till 12 am.
 In the case of the next day: Pickup time will be between 9 am to 8 pm.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

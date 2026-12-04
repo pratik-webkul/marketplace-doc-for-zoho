@@ -8,7 +8,7 @@ author: Chirag Tyagi
 
 
 
-**Commission Types**:-  In [Multivendor Marketplace app for Shopify](/zenith/introduction/) commission is the admin/merchant share from the seller/vendor's total earnings.
+**Commission Types**:-  In [Multivendor Marketplace app for Zoho Commerce](/zenith/introduction/) commission is the admin/merchant share from the seller/vendor's total earnings.
 
 Admin can charge any commission(Like Global, seller commission, etc.) in the following 4 ways:-
 

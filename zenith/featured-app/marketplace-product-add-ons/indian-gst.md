@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Indian Gst
 
-We are here to introduce the basic version of the Indian GST module in [Multivendor Marketplace App](/zenith/introduction/   ) for Shopify
+We are here to introduce the basic version of the Indian GST module in [Multivendor Marketplace App](/zenith/introduction/   ) for Zoho Commerce
 
 Which enables the seller to declare the product price inclusive of GST along with other taxes.
 

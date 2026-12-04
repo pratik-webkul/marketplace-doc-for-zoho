@@ -11,9 +11,9 @@ author: Chirag Tyagi
 
 
 
- Seller Payment Configuration in Shopify Multivendor Marketplace
+ Seller Payment Configuration in Zoho Commerce Multivendor Marketplace
 --------------------
-Managing payments efficiently is a critical part of any online marketplace. As an admin using the [Shopify Multivendor Marketplace app by Webkul](/zenith/introduction/), it’s essential to have full control over seller earnings, deductions (like transaction and handling charges), and how discounts affect those calculations.
+Managing payments efficiently is a critical part of any online marketplace. As an admin using the [Zoho Commerce Multivendor Marketplace app by Webkul](/zenith/introduction/), it’s essential to have full control over seller earnings, deductions (like transaction and handling charges), and how discounts affect those calculations.
 
 In this guide, we’ll walk you through all key aspects of Seller Payment Configuration, including how to manage:
 
@@ -218,11 +218,11 @@ Admin Panel >> Configuration >> Seller Configuration >> Enable “ALLOW SELLER T
 
 
 
-We hope this guide helped you understand the complete flow of seller payment configuration in the Shopify Multivendor Marketplace App by Webkul.
+We hope this guide helped you understand the complete flow of seller payment configuration in the Zoho Commerce Multivendor Marketplace App by Webkul.
 
 [Explore the app](/zenith/introduction/)
 
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

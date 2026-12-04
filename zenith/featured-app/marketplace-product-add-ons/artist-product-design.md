@@ -8,7 +8,7 @@ author: Chirag Tyagi
 
  INTRODUCTION
 --------------
-Till now, the Admin was able to create/allow Sellers on his [Multivendor Marketplace for Shopify](/zenith/introduction/), but now with the new Multivendor Marketplace feature app, **Artist Product Design**.
+Till now, the Admin was able to create/allow Sellers on his [Multivendor Marketplace for Zoho Commerce](/zenith/introduction/), but now with the new Multivendor Marketplace feature app, **Artist Product Design**.
 
 Admin can create/add Artists on his store and let them add designs for the products to sell.
 
@@ -29,7 +29,7 @@ This app comes at a cost of **$15.00** per month.
 Installation
 ------------
 
-Visit the featured apps section of the Multivendor Marketplace for Shopify & enable the _Artist Product Design_ feature app:
+Visit the featured apps section of the Multivendor Marketplace for Zoho Commerce & enable the _Artist Product Design_ feature app:
 
 [![Feature Apps Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/artistproductdesign.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/artistproductdesign.webp)
 
@@ -112,7 +112,7 @@ The admin can add custom fields for the designs added by the seller.
 Perform this function by visiting Multi-vendor Marketplace Admin Panel > Configuration > Custom Fields. While adding the fields, select the field type as **design**.
 
 Further, to know more regarding custom fields, check out the following blog:  
-[Add Custom Fields on Multi-Vendor Marketplace for Shopify](/zenith/configuration/custom-fields).
+[Add Custom Fields on Multi-Vendor Marketplace for Zoho Commerce](/zenith/configuration/custom-fields).
 
 **WHETHER YOU WANT TO HAVE SELLER ALSO ON THE STORE**
 -----------------------------------------------------
@@ -337,8 +337,8 @@ The commissions will charge on the basis of the commission set on your marketpla
 
 Furthermore, to know more about marketplace commissions:
 
-*   [Multivendor Marketplace for Shopify: Commissions](/zenith/commission/overview)
-*   [Multivendor Marketplace app for Shopify- Commission Type](/zenith/commission/commission-type) 
+*   [Multivendor Marketplace for Zoho Commerce: Commissions](/zenith/commission/overview)
+*   [Multivendor Marketplace app for Zoho Commerce- Commission Type](/zenith/commission/commission-type) 
 
  Mail Configuration
 --------------------
@@ -380,7 +380,7 @@ Moreover, you need to select the country and shipping method to fulfill the Prin
 
 Now, proceed to add categories. Go to Producta and choose **Print On Demand Category** sub-menu.
 
-[![screenshot-shopify-trunk.webkul.com-2021.08.20-09_42_05](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/wfxerfcercggrre.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/wfxerfcercggrre.webp)
+[![screenshot-zoho commerce-trunk.webkul.com-2021.08.20-09_42_05](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/wfxerfcercggrre.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/wfxerfcercggrre.webp)
 
 Click **Add Category** button and add Print On Demand product category.
 
@@ -406,5 +406,5 @@ That's all.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

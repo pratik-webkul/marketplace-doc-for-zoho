@@ -7,7 +7,7 @@ author: Chirag Tyagi
 # User Guide for Order Prepare Status
 
 
-**[Multivendor Marketplace for Shopify](/zenith/introduction/) | Order Prepare Status Feature**  
+**[Multivendor Marketplace for Zoho Commerce](/zenith/introduction/) | Order Prepare Status Feature**  
 With this feature, the seller can intimate admin about the status of the order step by step.
 
 When the order is placed & received then admin & seller can mark the order prepare status on various stages.
@@ -48,4 +48,4 @@ NOTE:  In case, the seller is unable to collect the order in the mentioned tim
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

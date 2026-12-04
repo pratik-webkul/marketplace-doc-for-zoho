@@ -1,5 +1,5 @@
 ---
-title: Seller Guide & Management for Shopify Multivendor Marketplace
+title: Seller Guide & Management for Zoho Commerce Multivendor Marketplace
 description: "Complete seller guide covering signup, dashboard, profile settings, policies, notifications, navigation, currencies, updates, URL customisation, and terms for multivendor marketplace vendors."
 author: Chirag Tyagi
 date: 2025-07-01

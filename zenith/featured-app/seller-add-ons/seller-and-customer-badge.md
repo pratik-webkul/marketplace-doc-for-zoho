@@ -13,7 +13,7 @@ It is a fact that badges keep up the zeal or motivation to work harder towards s
 
 It's good to recognize your sellers if they are working hard to uplift your online store.
 
-Hence, thinking from the same viewpoint, we came up with another most requested feature app for our [Multivendor Marketplace for Shopify](/zenith/introduction/): **Seller and Customer Badge**.
+Hence, thinking from the same viewpoint, we came up with another most requested feature app for our [Multivendor Marketplace for Zoho Commerce](/zenith/introduction/): **Seller and Customer Badge**.
 
 Customer badges on the other hand can be used to indicate various attributes of a customer, such as their level of activity, reliability, and trustworthiness.
 
@@ -154,7 +154,7 @@ Refer:
 Where to find this liquid file?
 -------------------------------
 
-1.  From your **Shopify** **admin**, go to **Online Store** > **Themes**.
+1.  From your **Zoho Commerce** **admin**, go to **Online Store** > **Themes**.
 2.  Click **Actions** > **Edit code**.
 3.  Further, search for the '**product-template.liquid**' file & paste the code.
 
@@ -164,5 +164,5 @@ This is how the seller badges will look on the product description page:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

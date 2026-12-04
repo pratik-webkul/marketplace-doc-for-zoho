@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for Seller Currencies
 
-The [Multi-vendor Marketplace app for Shopify](/zenith/introduction/) has now come up with another amazing feature i.e. **Seller Currencies**.
+The [Multi-vendor Marketplace app for Zoho Commerce](/zenith/introduction/) has now come up with another amazing feature i.e. **Seller Currencies**.
 
 
 You can now select multiple currencies from the admin panel that you would like to allow for your sellers. Thus, **the sellers can add products in their own currencies**.
@@ -90,4 +90,4 @@ This way, the sellers can add products in their own currency.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

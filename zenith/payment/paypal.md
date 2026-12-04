@@ -10,7 +10,7 @@ author: Chirag Tyagi
 
 
 Want to auto-pay your Sellers once they mark the order as delivered/fulfilled?  
-For this, configure **PayPal Payout Payment** in your [Multivendor Marketplace for Shopify](/zenith/introduction/).
+For this, configure **PayPal Payout Payment** in your [Multivendor Marketplace for Zoho Commerce](/zenith/introduction/).
 
 **Purpose of this feature**:  
 This feature lets your sellers automatically receive their total earnings once they mark the order as delivered/fulfilled.
@@ -259,7 +259,7 @@ Now, PayPal will pay out all the eligible payouts (fulfilled orders) to the sell
 
 Let’s dive into the settings part:
 
-[![This image show the direction to enable the "schedule payout" setting in Multi-vendor Marketplace app for Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/sellerpaymentconfig.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/sellerpaymentconfig.webp)
+[![This image show the direction to enable the "schedule payout" setting in Multi-vendor Marketplace app for Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/sellerpaymentconfig.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/sellerpaymentconfig.webp)
 
 Enable this to access this feature:
 
@@ -276,16 +276,16 @@ You can now schedule your payouts on these time frames as per your need:
 *   Weekly
 *   Monthly
 
-[![This image describe the daily, weekly and monthly payout settings in multi-vendor marketplace for Shopify.](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/autopayperiod.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/autopayperiod.webp)
+[![This image describe the daily, weekly and monthly payout settings in multi-vendor marketplace for Zoho Commerce.](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/autopayperiod.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/autopayperiod.webp)
 
 Now, when you use the 'schedule payout' feature, the system will trigger the sum of all eligible payouts in one transaction. Here's how you can see all the orders associated with a transaction:
 
-[![This image show how you can see all your orders associated with a payout transaction in Multi-vendor marketplace app for Shopify by Webkul.](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/vieworder-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/vieworder-1.webp)
+[![This image show how you can see all your orders associated with a payout transaction in Multi-vendor marketplace app for Zoho Commerce by Webkul.](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/vieworder-1.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/vieworder-1.webp)
 
-[![This images shows all the orders that are associated with a paypal payout in multi-vendor Marketplace app for Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/bulkorderpayoutdetail.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/bulkorderpayoutdetail.webp)
+[![This images shows all the orders that are associated with a paypal payout in multi-vendor Marketplace app for Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/bulkorderpayoutdetail.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/11/bulkorderpayoutdetail.webp)
 
 This was all regarding the PayPal Payout Payment Method!
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

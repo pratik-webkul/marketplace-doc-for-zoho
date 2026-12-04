@@ -8,10 +8,10 @@ author: Chirag Tyagi
 
 
 
-Let's see how orders can be fulfilled in the Multi-Vendor Marketplace for Shopify
+Let's see how orders can be fulfilled in the Multi-Vendor Marketplace for Zoho Commerce
 ---------------------------------------------------------------------------------
 
-In [Multi-Vendor Marketplace](/zenith/introduction/), once the order is being placed from the Shopify store then each seller can do the fulfillment of their respective products directly from their seller panel on the app.
+In [Multi-Vendor Marketplace](/zenith/introduction/), once the order is being placed from the Zoho Commerce store then each seller can do the fulfillment of their respective products directly from their seller panel on the app.
 
 But, we do give the Admin an option to restrict his Sellers from fulfilling the orders. In other words, if the admin doesn't want his sellers to fulfill the orders & instead he wants to fulfill the order then he can do so in the Multivendor Marketplace.
 
@@ -124,23 +124,23 @@ MultiVendor Marketplace Seller Panel > Orders > Order Listing > View:
 
 The seller can only generate a customer invoice from the Order Details section.
 
-Coming to the Admin end, he can fulfill the order from Shopify backend.
+Coming to the Admin end, he can fulfill the order from Zoho Commerce backend.
 
-Shopify Backend > Orders > All Orders > Click on the order ID:
+Zoho Commerce Backend > Orders > All Orders > Click on the order ID:
 
-[![multivendor marketplace 4 Orders Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Shopify.png)
+[![multivendor marketplace 4 Orders Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Zoho Commerce.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-Zoho Commerce.png)
 
 On this page, the Admin will capture the payment & mark the order as fulfilled.
 
-[![multivendor marketplace 4 Orders 1038 Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Shopify.png)
+[![multivendor marketplace 4 Orders 1038 Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Zoho Commerce.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Orders-1038-Zoho Commerce.png)
 
 After clicking on the 'Mark as fulfilled' button, the Admin needs to enter the tracking number & shipping carrier. These are optional fields.
 
-If the Admin is using a carrier other than Shopify Shipping, then he needs to enter the tracking number given by his shipping provider. The tracking URL will appear in the customer's shipping confirmation and shipping update emails.
+If the Admin is using a carrier other than Zoho Commerce Shipping, then he needs to enter the tracking number given by his shipping provider. The tracking URL will appear in the customer's shipping confirmation and shipping update emails.
 
 To send the shipping information to your customers right after the fulfillment, check the 'Send shipment details to your customers now' option.
 
-[![multivendor marketplace 4 Fulfillment Shopify](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Shopify.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Shopify.png)
+[![multivendor marketplace 4 Fulfillment Zoho Commerce](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Zoho Commerce.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/05/multivendor-marketplace-4-Fulfillment-Zoho Commerce.png)
 
 The fulfillment details will auto-update on both Admin & Seller Panel.
 
@@ -174,4 +174,4 @@ This was all about the Order Fulfillment in MultiVendor Marketplace App.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

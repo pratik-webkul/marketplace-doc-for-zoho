@@ -9,9 +9,9 @@ author: Chirag Tyagi
 
 
 
-Seller Policy Configuration in Shopify Multivendor Marketplace
+Seller Policy Configuration in Zoho Commerce Multivendor Marketplace
 -----------------
-The [Multivendor Marketplace app for Shopify](/zenith/introduction/overview.html) allows merchants and sellers to configure two types of seller policies:
+The [Multivendor Marketplace app for Zoho Commerce](/zenith/introduction/overview.html) allows merchants and sellers to configure two types of seller policies:
 
 - **Normal Seller Policy**
 - **Advanced Seller Policy**
@@ -84,5 +84,5 @@ The final saved values will be visible on the seller’s public profile:
 [![View Screenshot](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/asp10.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/asp10.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

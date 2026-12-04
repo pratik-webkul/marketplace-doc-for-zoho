@@ -10,7 +10,7 @@ author: Chirag Tyagi
 
 **Global Product + Stock Management Integration**
 
-With the [Multi-vendor Marketplace](/zenith/introduction/) app for Shopify, You might have used the [Global Product](/zenith/featured-app/marketplace-product-add-ons/global-product-stock) feature app to allow multiple sellers to sell a product.
+With the [Multi-vendor Marketplace](/zenith/introduction/) app for Zoho Commerce, You might have used the [Global Product](/zenith/featured-app/marketplace-product-add-ons/global-product-stock) feature app to allow multiple sellers to sell a product.
 
 The Global Product app is now compatible with the [Stock Management](/zenith/featured-app/marketplace-product-add-ons/stock-management) feature app. Thus, you can now manage the stock of the global products sold by multiple sellers.
 
@@ -88,4 +88,4 @@ This is how you can manage the global product stock in the app.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

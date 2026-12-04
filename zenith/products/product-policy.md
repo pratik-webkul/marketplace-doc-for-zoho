@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for How To Add Product Policies
 
-In the [Multi-vendor Marketplace app](/zenith/introduction/) for Shopify, both you and your sellers can add policies to products. And your customers can see the policies on the product description page for your store.
+In the [Multi-vendor Marketplace app](/zenith/introduction/) for Zoho Commerce, both you and your sellers can add policies to products. And your customers can see the policies on the product description page for your store.
 
 The process will take just a few minutes of yours. So, all you need to do is just follow these three simple steps to add policies to products in the app.
 
@@ -57,7 +57,7 @@ You will get the code from the "**Instruction for Marketplace**" section of the 
 
 Once you get the codes, you can follow these steps to paste the codes into liquid files:
 
-*   Click on **Online Store** at Shopify end.
+*   Click on **Online Store** at Zoho Commerce end.
 *   Go To **Themes**.
 *   Then, click on **Edit Code** from the drop-down of the Action menu.
 *   Select the **product.liquid template file** and **add the codes**.
@@ -69,7 +69,7 @@ This is how the policy appears on the product description page:-
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 
 ### Support
 

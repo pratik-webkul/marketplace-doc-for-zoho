@@ -7,10 +7,10 @@ author: Chirag Tyagi
 
 # User Guide for Analytics feature
 
-Introducing Analytics in Multivendor Marketplace for Shopify
+Introducing Analytics in Multivendor Marketplace for Zoho Commerce
 ------------------------------------------------------------
 
-Yes, we have added a brand-new **Analytics** section to our Multivendor Marketplace app for Shopify.
+Yes, we have added a brand-new **Analytics** section to our Multivendor Marketplace app for Zoho Commerce.
 
 You can now see how your catalogue and your orders are doing, for any period you choose, without exporting a single CSV.
 
@@ -20,20 +20,20 @@ You will find **Analytics** in the left navigation menu of the Multivendor Marke
 *   **Order Analytics**: how many orders came in, what they were worth and where they ended up.
 
 ![admin product analytics
-Multivendor Marketplace for Shopify Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/1productanalyticsadmin-1135x1024.webp)
+Multivendor Marketplace for Zoho Commerce Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/1productanalyticsadmin-1135x1024.webp)
 
 ![admin order analytics
-Multivendor Marketplace for Shopify Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/2orderanalyticsadmin-1200x855.webp)
+Multivendor Marketplace for Zoho Commerce Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/2orderanalyticsadmin-1200x855.webp)
 
 **Admin End:** Multivendor Marketplace >> Analytics >> Product Analytics / Order Analytics
 
 The same section is available in the **Seller Portal** too, so every seller can track the performance of their own store.
 
 ![seller product analytics
-Multivendor Marketplace for Shopify Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/4productanalyticsseller-1-1200x694.webp)
+Multivendor Marketplace for Zoho Commerce Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/4productanalyticsseller-1-1200x694.webp)
 
 ![seller order analytics
-Multivendor Marketplace for Shopify Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/3orderanalyticsseller-1-1200x694.webp)
+Multivendor Marketplace for Zoho Commerce Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/3orderanalyticsseller-1-1200x694.webp)
 
 **Seller End:** Seller Portal >> Analytics >> Product Analytics / Order Analytics
 
@@ -45,7 +45,7 @@ Both pages share one date filter, placed right under the page title. Every numbe
 The filter shows two chips: the name of the selected preset and the exact dates it covers, for example, "1 Jan - 31 Mar 2026". This way, users never mistake a number for an all-time total.
 
 ![date select 
-Multivendor Marketplace for Shopify Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/5dateselect-1200x694.webp)
+Multivendor Marketplace for Zoho Commerce Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/5dateselect-1200x694.webp)
 
 **How it works:**
 
@@ -151,7 +151,7 @@ Net Revenue also shows how it moved against the previous period of the same leng
 *   **Returned Units**.
 
 ![order cards
-Multivendor Marketplace for Shopify Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/11ordercards-1200x694.webp)
+Multivendor Marketplace for Zoho Commerce Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/11ordercards-1200x694.webp)
 
 Change indicators appear as a green up arrow, a red down arrow or a grey flat arrow.
 
@@ -198,10 +198,10 @@ Sellers get the same Analytics section, with **Product Analytics** and **Order A
 **Seller End:** Seller Portal >> Analytics >> Product Analytics / Order Analytics
 
 ![seller product analytics
-Multivendor Marketplace for Shopify Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/4productanalyticsseller-1-1200x694.webp)
+Multivendor Marketplace for Zoho Commerce Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/4productanalyticsseller-1-1200x694.webp)
 
 ![seller order analytics
-Multivendor Marketplace for Shopify Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/3orderanalyticsseller-1-1200x694.webp)
+Multivendor Marketplace for Zoho Commerce Analytics](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/3orderanalyticsseller-1-1200x694.webp)
 
 
 | **Area** | **Admin End** | **Seller End** |
@@ -226,5 +226,5 @@ Why You Will Love It
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

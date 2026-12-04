@@ -9,15 +9,15 @@ author: Chirag Tyagi
 
 ### INTRODUCTION
 
-We are here to discuss one of the functionalities which you get in the [Multivendor Marketplace Shipping](/zenith/marketplace-shipping/marketplace-shipping) feature app for Shopify i.e., **Shipping Calculator.**
+We are here to discuss one of the functionalities which you get in the [Multivendor Marketplace Shipping](/zenith/marketplace-shipping/marketplace-shipping) feature app for Zoho Commerce i.e., **Shipping Calculator.**
 
-You must be using our very famous [Multivendor Marketplace app for Shopify](/zenith/introduction/) and might have installed the Multivendor Marketplace Shipping feature app for Shopify which is free of cost.
+You must be using our very famous [Multivendor Marketplace app for Zoho Commerce](/zenith/introduction/) and might have installed the Multivendor Marketplace Shipping feature app for Zoho Commerce which is free of cost.
 
  This feature app enables the admin to configure shipping methods from his end for sellers and sellers can also configure shipping from their end.
 
 ## Shipping Calculator
 
-This option will let you display a shipping calculator on the **Cart Page** on your Shopify store's frontend.
+This option will let you display a shipping calculator on the **Cart Page** on your Zoho Commerce store's frontend.
 
 On the cart page, customers will have an option to calculate the shipping rates on the added products.
 
@@ -64,13 +64,13 @@ Here, the customer can see the option to calculate shipping. Click on that and i
 
 Further, it will ask you to select the state and enter the zip code:
 
-![Multivendor Marketplace for Shopify by Webkul: Shipping Calculator](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Your-Shopping-Cart-–-Multivendor-Shipping-Calculator-2.png)
+![Multivendor Marketplace for Zoho Commerce by Webkul: Shipping Calculator](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Your-Shopping-Cart-–-Multivendor-Shipping-Calculator-2.png)
 
 After this, click on 'Calculate' and it will show you the store name, product name and the shipping charges set by the sellers:
 
-![Multivendor Marketplace for Shopify by Webkul: Shipping Calculator](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Your-Shopping-Cart-–-Multivendor-Shipping-Calculator-3.png)
+![Multivendor Marketplace for Zoho Commerce by Webkul: Shipping Calculator](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/02/Your-Shopping-Cart-–-Multivendor-Shipping-Calculator-3.png)
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

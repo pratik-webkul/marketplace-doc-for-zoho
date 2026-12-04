@@ -8,7 +8,7 @@ author: Chirag Tyagi
 # User Guide for Seller Profile Page Settings
 
 
-We have updated the [Multivendor Marketplace app](/zenith/introduction/overview.html) for Shopify and is now available with a new feature of Seller Profile Page.
+We have updated the [Multivendor Marketplace app](/zenith/introduction/overview.html) for Zoho Commerce and is now available with a new feature of Seller Profile Page.
 
 Each seller will have their respective seller profile page on the admin's Marketplace where all the products of that seller will be displayed itself.
 
@@ -30,7 +30,7 @@ After pasting the code, a seller link will be displayed on the product descripti
 
 Admin can also create a menu of Seller Listing Page on his/her store by referring to below-given steps:
 
-*   Visit Shopify Store Backend
+*   Visit Zoho Commerce Store Backend
 *   Click "Online Store"
 *   Go to Navigation
 *   Click on Main Menu (if Created otherwise Add Menu)
@@ -313,9 +313,9 @@ Now you can create seller collection pages instead of a seller profile page with
 The seller collection page can be created in two ways i.e,
 
 with collections OR without collection.  
-With collection: Select this if you want to create collections corresponding to all sellers on the Shopify side.
+With collection: Select this if you want to create collections corresponding to all sellers on the Zoho Commerce side.
 
-Without collection: Select this if you want to display the collection pages without creating the collections for all the corresponding sellers on the Shopify side.
+Without collection: Select this if you want to display the collection pages without creating the collections for all the corresponding sellers on the Zoho Commerce side.
 
 > **NOTE: Please check carefully before saving the changes**
 > 
@@ -341,9 +341,9 @@ If you want to change the seller profile type from "with collection" to "without
 
 If you want to change the seller profile type from "without collection to with collection" set the value to "1"
 
-[![screenshot-akram-store2.myshopify.com-2022.03.07-22_55_32](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.myshopify.com-2022.03.07-22_55_32-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.myshopify.com-2022.03.07-22_55_32-1200x581.png)
+[![screenshot-akram-store2.zoho commerce.com-2022.03.07-22_55_32](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.zoho commerce.com-2022.03.07-22_55_32-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.zoho commerce.com-2022.03.07-22_55_32-1200x581.png)
 
-[![screenshot-akram-store2.myshopify.com-2022.03.07-22_55_51](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.myshopify.com-2022.03.07-22_55_51-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.myshopify.com-2022.03.07-22_55_51-1200x581.png)
+[![screenshot-akram-store2.zoho commerce.com-2022.03.07-22_55_51](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.zoho commerce.com-2022.03.07-22_55_51-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.zoho commerce.com-2022.03.07-22_55_51-1200x581.png)
 
  Use Store Name & Description as Meta Title and Description for Seller Pages
 ------------------------------------------
@@ -372,16 +372,16 @@ To keep it effective and consistent:
 
 These values will automatically be used as the meta title and meta description on the seller's collection page.
 
-### Sync Seller Image and Description with the Corresponding Shopify Collection
+### Sync Seller Image and Description with the Corresponding Zoho Commerce Collection
 
-Follow these steps to sync the seller's image and description with the corresponding Shopify collection:
+Follow these steps to sync the seller's image and description with the corresponding Zoho Commerce collection:
 
 1.  Go to **MVM Admin Panel > Sellers > Seller Profile Page Settings**.
 2.  Enable **Sync Seller Details With Seller Collection**.
 3.  Select the details you want to sync, such as the seller's image and description.
 4.  Click **Save Changes** to apply the settings.
 
-Once configured, the selected seller details will sync with the corresponding Shopify collection.
+Once configured, the selected seller details will sync with the corresponding Zoho Commerce collection.
 
 ![collection](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/collection-1200x564.webp)
 
@@ -405,13 +405,13 @@ Copy following code into **collection-template.liquid** template and add class i
 To hide the products when customer switches from one Tab to another( Seller Product , Feedback , Reviews, Policy, Description ).  
 "wk-seller-products"
 
-**NOTE: Now, the seller collection is now compatible with Shopify store 2.0.**
+**NOTE: Now, the seller collection is now compatible with Zoho Commerce store 2.0.**
 
 [![akram](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/akram-1200x564.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/05/akram-1200x564.png)
 
-In the Shopify store 2.0:
+In the Zoho Commerce store 2.0:
 
-Follow the path to add seller category profile section **shopify store > online store > customize > collections > add section > select,**
+Follow the path to add seller category profile section **zoho commerce store > online store > customize > collections > add section > select,**
 
 **seller category profile** and click on save button.
 
@@ -434,18 +434,18 @@ Copy the following code into **main-collection-product-grid.liquid** template 
 
 The seller collection page will look similar to the seller profile page:
 
-[![screenshot-akram-store2.myshopify.com-2022.03.07-22_39_03](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.myshopify.com-2022.03.07-22_39_03-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.myshopify.com-2022.03.07-22_39_03-1200x581.png)
+[![screenshot-akram-store2.zoho commerce.com-2022.03.07-22_39_03](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.zoho commerce.com-2022.03.07-22_39_03-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/03/screenshot-akram-store2.zoho commerce.com-2022.03.07-22_39_03-1200x581.png)
 
 **Note:**
 
-*   Before proceeding further kindly make sure that the handle name should be the same on the Shopify seller collection end and multi-vendor seller end
+*   Before proceeding further kindly make sure that the handle name should be the same on the Zoho Commerce seller collection end and multi-vendor seller end
 *   In case Collection is not created then you can create it by going to **Multivendor Admin Panel >> Sellers >> Sellers Listing >> Click on Three dots >> Select Edit >>**
 *   **On Edit Seller Page click on "More Action" Button >> Click on Create Collection** as shown below.
-*   In case you are not finding this button then kindly wait as it takes a little time to create a collection at the Shopify end.
+*   In case you are not finding this button then kindly wait as it takes a little time to create a collection at the Zoho Commerce end.
 
 [![create-collection](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/08/create-collection.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/08/create-collection.png)
  
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

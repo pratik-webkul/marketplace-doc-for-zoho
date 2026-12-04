@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 **[Sendle](https://www.sendle.com/):-** An Australian-based shipping company that provides courier services locally within the country.
 
-The Sendle shipping is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Shopify to let sellers fulfill their orders via Sendle shipment service and generate shipping labels.
+The Sendle shipping is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Zoho Commerce to let sellers fulfill their orders via Sendle shipment service and generate shipping labels.
 
 This feature app costs you a minimal amount of **$11 per month** over and above your current Multivendor plan.
 
@@ -18,7 +18,7 @@ This feature app costs you a minimal amount of **$11 per month** over and above 
 *   The Sendle shipping feature app is available only with the Multivendor **MAX** **Plan** ($100/month).
 *   You need to enable the **[Shipping](/zenith/featured-app/overview)** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-Moreover, access to Shipping requires your Shopify store to be on the plan that supports [Real-Time Carrier-Calculated Shipping.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
+Moreover, access to Shipping requires your Zoho Commerce store to be on the plan that supports [Real-Time Carrier-Calculated Shipping.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
 
  Additional Feature
 -----------------------
@@ -141,4 +141,4 @@ That's all about the Sendle Shipping Feature App.
 DEMO
 ----
 
-Link to check the demo of Multi-vendor Marketplace app for Shopify: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Link to check the demo of Multi-vendor Marketplace app for Zoho Commerce: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)

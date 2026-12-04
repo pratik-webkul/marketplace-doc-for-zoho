@@ -12,7 +12,7 @@ Blue Dart
 
 Blue Dart is an Indian logistics company that provides courier delivery services. It has a business of ground transportation & integrated air. Thus, it distributes time-sensitive packages to various destinations.
 
-Now, Blue Dart is integrated with the very popular [Multi-vendor Marketplace](/zenith/introduction/) App for Shopify. So, you can now allow sellers to fulfill orders via Blue Dart fulfillment & courier delivery services. Additionally, allow sellers to generate shipping labels for fulfilled orders.
+Now, Blue Dart is integrated with the very popular [Multi-vendor Marketplace](/zenith/introduction/) App for Zoho Commerce. So, you can now allow sellers to fulfill orders via Blue Dart fulfillment & courier delivery services. Additionally, allow sellers to generate shipping labels for fulfilled orders.
 
 This feature of the Multivendor app will charge you a minimal amount of $11 per month over and above your current Multivendor plan.
 
@@ -118,4 +118,4 @@ Once generated, the seller can view the fulfillment details from the Order detai
 DEMO
 ----
 
-Link to check the demo of Multi-vendor Marketplace app for Shopify: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Link to check the demo of Multi-vendor Marketplace app for Zoho Commerce: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)

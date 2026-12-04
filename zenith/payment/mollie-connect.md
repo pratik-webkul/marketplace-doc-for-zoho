@@ -11,7 +11,7 @@ The Mollie Connect integration for the [Multivendor Marketplace Application](htt
 The routing is based on the configured payment routing rules set by the admin in Mollie
 
   
-Customers can select Mollie at Shopify checkout to pay for their orders. Once Mollie confirms the payment, the integration initiates the seller payment routing process based on the configured rules.  
+Customers can select Mollie at Zoho Commerce checkout to pay for their orders. Once Mollie confirms the payment, the integration initiates the seller payment routing process based on the configured rules.  
 
 The integration routes the funds to the respective sellers through Mollie based on the configured rules.
 
@@ -26,19 +26,19 @@ Go to the **Feature Applications** section in the Marketplace Admin Panel and en
 
 ![Mollie charges accept](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/mo2.webp)
 
-**Shopify-End Configuration**
+**Zoho Commerce-End Configuration**
 -----------------------------
 
-On the Shopify end, you will need to connect **Mollie Payments** as a payment option.  
+On the Zoho Commerce end, you will need to connect **Mollie Payments** as a payment option.  
 
-![Shopify- mollie payment method](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/mollie12.webp)
+![Zoho Commerce- mollie payment method](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/mollie12.webp)
 
 **Configure Mollie Connect**
 ----------------------------
 
 Here, you will need to enter the required API credentials.
 
-*   Payment method name - The name of the Mollie payment method name that you have set in shopify
+*   Payment method name - The name of the Mollie payment method name that you have set in zoho commerce
 
 ![Mollie payment method](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/09/mollie4.webp)
 
@@ -150,4 +150,4 @@ Furthermore, if you require any assistance or consultancy, please raise a suppor
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

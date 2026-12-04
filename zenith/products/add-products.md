@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for How To Add Products
 
-The [**Multi-vendor Marketplace app**](https://marketplace-doc.webkul.com/zenith/introduction/) is dedicated to convert your [Shopify store](https://shopify.com/free-trial?ref=webkul) into a fully-functional marketplace.
+The [**Multi-vendor Marketplace app**](https://marketplace-doc.webkul.com/zenith/introduction/) is dedicated to convert your [Zoho Commerce store](https://zoho commerce.com/free-trial?ref=webkul) into a fully-functional marketplace.
 
 It is a feature-rich eCommerce solution for every merchant to grow-up their online stores.
 
@@ -240,7 +240,7 @@ ADMIN PANEL
 
 Later, you can edit the unit for any of the product variants.
 
-You can now allow sellers to reorder product variants with the Multi-vendor Marketplace app for Shopify.
+You can now allow sellers to reorder product variants with the Multi-vendor Marketplace app for Zoho Commerce.
 
 Proceed to the **Products** section and select the variant that you wish to add for reOrder.
 
@@ -262,5 +262,5 @@ Proceed to the **Products** section and select the variant that you wish to add 
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

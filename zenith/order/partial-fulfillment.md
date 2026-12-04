@@ -40,9 +40,9 @@ On the order page, you will have the fulfilled & unfilled products listed:
 
 Drop your query/suggestion at support@webkul.com or create your ticket at [Webkul UV Desk](https://webkul.uvdesk.com/en/customer/create-ticket/).
 
- Read more: Order fulfillment in Multivendor Marketplace for Shopify
+ Read more: Order fulfillment in Multivendor Marketplace for Zoho Commerce
 --------------------
-In [Multi-Vendor Marketplace](/zenith/introduction/), once the order is being placed from the Shopify store then each seller can do the fulfillment of their respective products directly from their seller panel on the app.
+In [Multi-Vendor Marketplace](/zenith/introduction/), once the order is being placed from the Zoho Commerce store then each seller can do the fulfillment of their respective products directly from their seller panel on the app.
 
 But, we do give the Admin an option to restrict his Sellers from fulfilling the orders.
 
@@ -53,4 +53,4 @@ Check the two cases in depth by visiting this [link](/zenith/order/order-fulfill
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

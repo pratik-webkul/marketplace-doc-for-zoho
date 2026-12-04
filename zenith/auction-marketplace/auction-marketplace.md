@@ -58,13 +58,13 @@ So, to have multiple sellers on your website you need to look for an application
 
 let you convert your online store into a marketplace with an add-on to make it an online auction website as well.
 
-#### Multi-Vendor Online Auction Marketplace for Shopify
+#### Multi-Vendor Online Auction Marketplace for Zoho Commerce
 
-If you are using [Shopify](https://www.shopify.com/?ref=webkul) as your platform then the search for this solution will take you up to [Multi-Vendor Marketplace](https://apps.shopify.com/multi-vendor-marketplace) for Shopify  
+If you are using [Zoho Commerce](https://www.zoho commerce.com/?ref=webkul) as your platform then the search for this solution will take you up to [Multi-Vendor Marketplace](https://apps.shopify.com/multi-vendor-marketplace) for Zoho Commerce  
 
-Multi-Vendor Marketplace app for Shopify will help you set up a flexible online marketplace where you can add unlimited sellers and products with multiple add-ons to enhance your store.
+Multi-Vendor Marketplace app for Zoho Commerce will help you set up a flexible online marketplace where you can add unlimited sellers and products with multiple add-ons to enhance your store.
 
-One such add-on to create online auctions on your marketplace is [Product Auction for Sellers](/zenith/featured-app/marketplace-product-add-ons/product-auction-for-seller) which is basically an integration of the Shopify [Product Auction](https://apps.shopify.com/product-auction) app.
+One such add-on to create online auctions on your marketplace is [Product Auction for Sellers](/zenith/featured-app/marketplace-product-add-ons/product-auction-for-seller) which is basically an integration of the Zoho Commerce [Product Auction](https://apps.shopify.com/product-auction) app.
 
 This integration will let you allow your sellers to put products up for auction and later you can earn commission on each product sold on auction.
 
@@ -74,7 +74,7 @@ Moreover, all the auction-related details can be managed by the admin as well as
 
 ###### Demo of how your products with the auction will be displayed on the frontend using the app:
 
-[![online auction website](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/01064333/screencapture-auction-10-myshopify-products-antique-gramophone-2019-07-01-12-11-40.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/01064333/screencapture-auction-10-myshopify-products-antique-gramophone-2019-07-01-12-11-40.png)
+[![online auction website](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/01064333/screencapture-auction-10-zoho commerce-products-antique-gramophone-2019-07-01-12-11-40.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/07/01064333/screencapture-auction-10-zoho commerce-products-antique-gramophone-2019-07-01-12-11-40.png)
 
 Selling Artwork on Online Auction
 ---------------------------------
@@ -109,5 +109,5 @@ In case of any issue or suggestion, create a ticket at [Webkul UV desk](https:/
 _⠀⠀⠀⠀⠀⠀⠀⠀_
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

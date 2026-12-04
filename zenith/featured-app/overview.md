@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for Featured App Overview
 
-**Shopify Multivendor Marketplace- Feature Apps Upgraded**
+**Zoho Commerce Multivendor Marketplace- Feature Apps Upgraded**
 
 [Multivendor Marketplace](/zenith/introduction/) is an ultimate tool to convert your shop into a fully-functioning marketplace. Through this, you can add sellers to your online store and keep track of their sales.
 
@@ -37,7 +37,7 @@ the sellers will configure the shipping methods on the basis of the price and we
 
 This feature also allows sellers to add shipping range for products, add countries, enable/disable states as well as shipping methods from their end.
 
-If you want to get access to this shipping feature, you need to choose the Shopify store plan which supports “**Real-Time Carrier-Calculated Shipping”.**
+If you want to get access to this shipping feature, you need to choose the Zoho Commerce store plan which supports “**Real-Time Carrier-Calculated Shipping”.**
 
 **Important Note**:- This Shipping feature is available in the Max Plan ($100 USD) of the Multivendor App.
 
@@ -52,7 +52,7 @@ There is no need to pay an additional charge to install this feature app.
 
 **Currently, the USPS App is not available (depreciated).**
 
-Shopify Multivendor Marketplace USPS Shipping feature is now integrated with stamp.com. This feature helps the admin to allow his/her sellers to ship their products using USPS.
+Zoho Commerce Multivendor Marketplace USPS Shipping feature is now integrated with stamp.com. This feature helps the admin to allow his/her sellers to ship their products using USPS.
 
 Also, You can allow your sellers to generate Shipping Labels automatically for the fulfilled orders using Stamp.
 
@@ -60,7 +60,7 @@ Also, You can allow your sellers to generate Shipping Labels automatically for t
 
 This feature app costs $10 USD per month over and above your current Multivendor plan.
 
-**Important Note:-** To make the feature app work, the admin needs to choose the Shopify Store Plan which supports **“Real-Time Carrier Calculated Shipping”.**
+**Important Note:-** To make the feature app work, the admin needs to choose the Zoho Commerce Store Plan which supports **“Real-Time Carrier Calculated Shipping”.**
 
 Refer to the [**USER MANUAL**](https://marketplace-doc.webkul.com/zenith/Featured-App/Shipping/USPS%20SHIPPING.html) to know more about this feature app.   -->
 
@@ -73,9 +73,9 @@ The [Multi-vendor Marketplace](/zenith/introduction/) comes up with another shi
 
 The admin can allow sellers to manage the order fulfillment via PostNL and automatically generate shipping labels for the orders.
 
-**Note:-** To make the Post NL feature app work, it is mandatory to have **“Real-Time Carrier-Calculated Shipping”** enabled on your Shopify store.
+**Note:-** To make the Post NL feature app work, it is mandatory to have **“Real-Time Carrier-Calculated Shipping”** enabled on your Zoho Commerce store.
 
-Kindly contact Shopify support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
+Kindly contact Zoho Commerce support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
 
 This feature has an additional monthly charge of USD 11 over and above your current multivendor plan.
 
@@ -94,9 +94,9 @@ The admin can allow sellers to manage the order fulfillment via J&T Express and 
 
 **Moreover, you need to enable the [Shipping](/zenith/featured-app/shipping/marketplace-shipping) Add-on for FREE from the ‘Feature Apps’ section of the app.**
 
-Along with this, it is mandatory to enable "Real-Time-Carrier-Calculated Shipping" on your Shopify store.
+Along with this, it is mandatory to enable "Real-Time-Carrier-Calculated Shipping" on your Zoho Commerce store.
 
-Kindly contact Shopify support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
+Kindly contact Zoho Commerce support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
 
 **This feature has an additional monthly charge of USD 11 over and above your current multivendor plan.**
 
@@ -107,7 +107,7 @@ ECOM EXPRESS SHIPPING
 
 [![ecom express shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ecom.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ecom.webp)
 
-[Shopify Multivendor Marketplace](/zenith/introduction/) Ecom Express Shipping feature allows both admin and seller to manage the fulfillment.
+[Zoho Commerce Multivendor Marketplace](/zenith/introduction/) Ecom Express Shipping feature allows both admin and seller to manage the fulfillment.
 
 Once the customer places an order, the seller can directly fulfill it from the backend with this feature app.
 
@@ -122,7 +122,7 @@ SHIPMONDO
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shipmondo.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shipmondo.webp)
 
-Shopify Multivendor Marketplace's “SHIPMONDO” feature app is here.
+Zoho Commerce Multivendor Marketplace's “SHIPMONDO” feature app is here.
 
 **[Shipmondo](https://shipmondo.com/)**: They help you ship goods worldwide across carriers from one platform.
 
@@ -132,9 +132,9 @@ Using this featured app, merchants can allow vendors to ship their goods via mul
 
 **Charges:** This feature will have an additional charge of **USD 11 per month** over & above your current multivendor marketplace plan.
 
-**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Shopify store.
+**Before You Install**: It is mandatory to have **[real-time carrier calculated shipping](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)** within your Zoho Commerce store.
 
-This is a requirement defined by Shopify for your store to retrieve shipping rates from third-party sources, such as this shipping app.
+This is a requirement defined by Zoho Commerce for your store to retrieve shipping rates from third-party sources, such as this shipping app.
 
 This feature app is available only with the Multivendor Max Plan ($100/month). Moreover, you need to enable the [**Shipping**](/zenith/featured-app/shipping/marketplace-shipping) add-on (free) from the ‘featured apps’ section of the app.
 
@@ -145,9 +145,9 @@ SENDLE
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sendle.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sendle.webp)
 
-Shopify Multivendor Marketplace's “SENDLE” feature app is here.
+Zoho Commerce Multivendor Marketplace's “SENDLE” feature app is here.
 
-The Sendle shipping is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Shopify to let sellers fulfill their orders via Sendle shipment service and generate shipping labels.
+The Sendle shipping is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Zoho Commerce to let sellers fulfill their orders via Sendle shipment service and generate shipping labels.
 
 This feature app costs you a minimal amount of **$11 per month** over and above your current Multivendor plan.
 
@@ -156,7 +156,7 @@ This feature app costs you a minimal amount of **$11 per month** over and above 
 *   The Sendle shipping feature app is available only with the Multivendor Max Plan ($100/month).
 *   You need to enable the **[Shipping](https://marketplace-doc.webkul.com/zenith/Featured-App/Shipping/Marketplace%20Shipping.html)** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-Moreover, access to Shipping requires your Shopify store to be on the plan that supports [Real-Time Carrier-Calculated Shipping.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
+Moreover, access to Shipping requires your Zoho Commerce store to be on the plan that supports [Real-Time Carrier-Calculated Shipping.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
 
 [Refer to the User Guide to know more about this feature.](/zenith/featured-app/shipping/sendle-shipping)
 
@@ -165,7 +165,7 @@ SWISSPOST
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/skjdfkj.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/skjdfkj.webp)
 
-Shopify Multivendor Marketplace's “SWISSPOST” feature app is here.
+Zoho Commerce Multivendor Marketplace's “SWISSPOST” feature app is here.
 
 By enabling the Swiss Post shipping featured app, the admin can allow sellers to manage the order fulfillment via Swiss Post shipping.
 
@@ -177,7 +177,7 @@ NOTE:- This Swiss Post shipping feature app is available only with the Multiven
 
 Moreover, you need to enable the **[Shipping](/zenith/featured-app/shipping/marketplace-shipping)** Add-on for FREE from the ‘Feature Apps’ section of the app.
 
-Also, Access to Shipping requires your Shopify store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
+Also, Access to Shipping requires your Zoho Commerce store to be on the plan that supports [**Real-Time Carrier-Calculated Shipping**.](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers)
 
 The Swiss post Shipping feature is compatible with the **[Partial Fulfillment](/zenith/order/partial-fulfillment)** feature.
 
@@ -190,7 +190,7 @@ DELHIVERY
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/delhivery.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/delhivery.webp)
 
-Shopify Multivendor Marketplace's “DELHIVERY” feature app is here.
+Zoho Commerce Multivendor Marketplace's “DELHIVERY” feature app is here.
 
 **Delhivery**: Delhivery Private Limited is India’s largest B2B & C2C Logistic Courier Service Provider in India.
 
@@ -207,11 +207,11 @@ EASYPOST
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/easypost.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/easypost.webp)
 
-Shopify Multivendor Marketplace's “EASYPOST” feature app is here.
+Zoho Commerce Multivendor Marketplace's “EASYPOST” feature app is here.
 
 [EasyPost](https://www.easypost.com/) is known to be one of the most powerful shipping solutions to manage shipments.
 
-The **EasyPost API** is now integrated with the [Multi-vendor Marketplace app](/zenith/introduction/) for Shopify.
+The **EasyPost API** is now integrated with the [Multi-vendor Marketplace app](/zenith/introduction/) for Zoho Commerce.
 
 Merchants can visit the Multi-vendor admin panel and enable the **EasyPost shipping featured app**. Thus, allow sellers to manage the order fulfillment via EasyPost API.
 
@@ -226,7 +226,7 @@ EASYSHIP
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/easyship.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/easyship.webp)
 
-Shopify Multivendor Marketplace's “EASYSHIP” feature app is here.
+Zoho Commerce Multivendor Marketplace's “EASYSHIP” feature app is here.
 
 E-commerce has become an essential part of our lives. Easyship has led to an increase in demand for shipping services.
 
@@ -241,7 +241,7 @@ SHIPROCKET
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shiprocket.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shiprocket.webp)
 
-Shopify Multivendor Marketplace's “SHIPROCKET” feature app is here.
+Zoho Commerce Multivendor Marketplace's “SHIPROCKET” feature app is here.
 
 By enabling the Shiprocket shipping featured app,
 
@@ -256,7 +256,7 @@ SBEEDY SHIPPING
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sbeedy.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sbeedy.webp)
 
-Shopify Multivendor Marketplace's “SBEEDY SHIPPING” feature app is here.
+Zoho Commerce Multivendor Marketplace's “SBEEDY SHIPPING” feature app is here.
 
 This feature has an additional monthly charge of USD 11 over and above your current multivendor plan.
 
@@ -267,11 +267,11 @@ CANADA POST SHIPPING
 
 [![canada post shipping](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/canadappost.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/canadappost.webp)
 
-Shopify Multivendor Marketplace's “Canada Post Shipping” feature app is here.
+Zoho Commerce Multivendor Marketplace's “Canada Post Shipping” feature app is here.
 
 It helps Canadian sellers to ship their products worldwide. Sellers can also generate “Shipping Labels” from their accounts on the Multivendor app.
 
-_Important Note_:- To make this Canada Post feature work, it is mandatory to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+_Important Note_:- To make this Canada Post feature work, it is mandatory to choose the Zoho Commerce store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 This feature has an additional monthly charge of USD 11 over and above your current multivendor plan.
 
@@ -282,7 +282,7 @@ STORE PICK UP
 
 [![store pickup](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/storepickup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/storepickup.webp)
 
-Using the Shopify Multivendor Marketplace Store Pickup feature app, the admin can allow his sellers to provide an order pickup option to the customers.
+Using the Zoho Commerce Multivendor Marketplace Store Pickup feature app, the admin can allow his sellers to provide an order pickup option to the customers.
 
 Through this, customers can pick up their ordered products from the seller’s store and avoid shipping rates.
 
@@ -315,7 +315,7 @@ AUSTRALIA POST SHIPPING
 
 [![australia post](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/australia.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/australia.webp)
 
-Australia Post, a government-owned corporation known to provide postal services in Australia. Now, we have integrated it with the **[Multi-vendor Marketplace app](/zenith/introduction/)** for Shopify.
+Australia Post, a government-owned corporation known to provide postal services in Australia. Now, we have integrated it with the **[Multi-vendor Marketplace app](/zenith/introduction/)** for Zoho Commerce.
 
 Presenting Australia Post Feature app using which admin can allow the sellers to deliver their shipment via **Australia Post shipment method** and
 
@@ -323,7 +323,7 @@ can also **Generate Shipping Labels** from the app.
 
 This feature will have an additional charge of USD 11 per month over and above your current multivendor plan.
 
-Note:- To make Australia Post shipping feature work, you need to choose the Shopify store plan that supports the **“Real-Time Carrier-Calculated Shipping”.**  
+Note:- To make Australia Post shipping feature work, you need to choose the Zoho Commerce store plan that supports the **“Real-Time Carrier-Calculated Shipping”.**  
 
 [Refer to the **User Guide** to know more about this feature.](/zenith/featured-app/shipping/australia-post-shipping)
 
@@ -344,7 +344,7 @@ In addition to it, you can allow sellers to generate shipping labels of fulfille
 
 This feature of the Multivendor app will charge you an additional amount of $11 USD per month over and above your current Multivendor plan.
 
-> To make UPS shipping feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+> To make UPS shipping feature work, you need to choose the Zoho Commerce store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 **Important Note**:- “UPS Feature is available only in the Multivendor Max Plan ($100/month)** Plan **+** You need to enable the “[Shipping” Feature App](/zenith/featured-app/shipping/marketplace-shipping) which is **FREE** of cost.”  
 
@@ -363,7 +363,7 @@ Using this featured app, the merchants can enable shipment through **FedEx**. M
 
 **CHARGES:** This feature will have an additional charge of **USD 11 per month** over & above your current MVM plan.
 
-**NOTE:** Above all, access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
+**NOTE:** Above all, access to Shipping requires your Zoho Commerce store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.
 
 Currently, the FedEx Shipping feature app will only work for the **US Merchants**.  
 [Refer to the **User Guide** to know more about this feature.](/zenith/featured-app/shipping/fedex-shipping).
@@ -383,7 +383,7 @@ Using this featured app, the merchants can enable shipment through Vamaship. Mor
 
 **CHARGES:** This feature will have an additional charge of **USD 11 per month** over & above your current MVM plan.
 
-**NOTE:** Above all, access to Shipping requires your Shopify store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.  
+**NOTE:** Above all, access to Shipping requires your Zoho Commerce store to be on the plan that supports **Real-Time Carrier-Calculated Shipping**.  
 
 [Refer to the **User Guide** to know more about this feature.](/zenith/featured-app/shipping/vamaship).
 
@@ -392,7 +392,7 @@ BLUEDART
 
 [![Blue Dart](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/bluedart.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/bluedart.webp)
 
-Blue Dart is integrated with the very popular [Multi-vendor Marketplace](/zenith/introduction/) App for Shopify. So, you can now allow sellers to fulfill orders via Blue Dart fulfillment & courier delivery services.
+Blue Dart is integrated with the very popular [Multi-vendor Marketplace](/zenith/introduction/) App for Zoho Commerce. So, you can now allow sellers to fulfill orders via Blue Dart fulfillment & courier delivery services.
 
 Additionally, allow sellers to generate shipping labels for fulfilled orders.
 
@@ -404,7 +404,7 @@ This feature of the Multivendor app will charge you a minimal amount of $11 per 
 
 *   “Blue Dart Feature is available only in the Multivendor Max Plan ($100/month)** Plan **+** You need to enable the “Shipping” Feature App which is **FREE** of cost.”
 *   Please make sure that it is necessary for admin to have an account on Blue Dart. These Blue Dart account details will help the admin to configure settings in the app.
-*   Please Note:- To make this feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+*   Please Note:- To make this feature work, you need to choose the Zoho Commerce store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 *   Make the **Contact Number, a mandatory field for the customers** for checkout.
 
 [Refer to the **User Guide** to know more about this feature.](/zenith/featured-app/shipping/bluedart)
@@ -423,7 +423,7 @@ Envia Shipping
 
 [![image-83](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/envia.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/envia.webp)
 
-Multi-Vendor Marketplace for Shopify is here with another marketplace shipping feature app, i.e., [**Envia Shipping**.](/zenith/featured-app/shipping/envia-shipping)
+Multi-Vendor Marketplace for Zoho Commerce is here with another marketplace shipping feature app, i.e., [**Envia Shipping**.](/zenith/featured-app/shipping/envia-shipping)
 
 Using this featured app, the merchants can enable shipment through **Envia**. Moreover, he can allow sellers to automatically generate shipping labels.
 
@@ -454,9 +454,9 @@ Also, automatically generate shipping labels for the orders.
 
 This feature app will charge you a minimal amount of **$11 per month** over and above your current Multivendor plan.
 
-Along with this, it is mandatory to enable "Real-Time-Carrier-Calculated Shipping" on your Shopify store.
+Along with this, it is mandatory to enable "Real-Time-Carrier-Calculated Shipping" on your Zoho Commerce store.
 
-Kindly contact Shopify support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
+Kindly contact Zoho Commerce support if you face any concerns in enabling the **"Real-Time Carrier - Calculated Shipping".**
 
 Refer to the [**user guide**](/zenith/featured-app/shipping/swisspost-shipping) for more information on the Swiss Post feature application
 
@@ -469,7 +469,7 @@ SELLER BUYER CHAT
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellrbyrcht.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sellrbyrcht.webp)
 
-Shopify Multivendor Marketplace SELLER BUYER CHAT feature app.
+Zoho Commerce Multivendor Marketplace SELLER BUYER CHAT feature app.
 
 Using this integration, you can display a live chat widget on your storefront. The customers can connect with the sellers on the runtime and get their queries resolved.
 
@@ -480,7 +480,7 @@ Go through the [**User Manual**](/zenith/featured-app/seller-add-ons/seller-buye
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/socialntwrtbs.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/socialntwrtbs.webp)
 
-Shopify Multivendor Marketplace SOCIAL NETWORK TABS feature app.
+Zoho Commerce Multivendor Marketplace SOCIAL NETWORK TABS feature app.
 
 Admin can enable his/her sellers to connect their seller profile page with their own social media platforms like Facebook, Instagram, Digg, Flickr, Vimeo, etc.
 
@@ -493,7 +493,7 @@ SELLER TAGS AND CATEGORIES
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/sellercat.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/sellercat.webp)
 
-Shopify Multivendor Marketplace SELLER TAGS AND CATEGORIES feature app.
+Zoho Commerce Multivendor Marketplace SELLER TAGS AND CATEGORIES feature app.
 
 Using this featured app, the vendors will be able to choose tags & categories for themselves added by the admin. Further, these can be used as filters on the storefront.
 
@@ -506,7 +506,7 @@ ASK A QUESTION
 
 [![Ask a question](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/askques.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/askques.webp)
 
-Shopify Multivendor Marketplace Ask a Question feature app.
+Zoho Commerce Multivendor Marketplace Ask a Question feature app.
 
 It enables the customers to ask questions related to the product directly with the seller of that product even before purchasing the product.
 
@@ -521,9 +521,9 @@ Seller Membership
 
 [![seller membership](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/membership.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/membership.webp)
 
-[Shopify Multivendor Marketplace](/zenith/introduction/) Seller Membership feature.
+[Zoho Commerce Multivendor Marketplace](/zenith/introduction/) Seller Membership feature.
 
-It enables the store owner to create plans and seller needs to subscribe the plan if he/she wants to publish his/her products in the shopify store of the admin.
+It enables the store owner to create plans and seller needs to subscribe the plan if he/she wants to publish his/her products in the zoho commerce store of the admin.
 
 Admin will charge this membership fee from his seller within this feature app.
 
@@ -538,7 +538,7 @@ Seller Vacation App
 
 [![seller vacation](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/sellervacation.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/sellervacation.webp)
 
-Shopify Multivendor Marketplace Seller Vacation App is here to provide the information to the admin as well as to the buyer about the unavailability of the seller
+Zoho Commerce Multivendor Marketplace Seller Vacation App is here to provide the information to the admin as well as to the buyer about the unavailability of the seller
 
 so that they can manage the purchase accordingly.
 
@@ -553,11 +553,11 @@ PWA for Sellers
 
 [![Screenshot_by_Lightshot_1200x535_png_1200×535_-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/pwa.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/pwa.webp)
 
-Multivendor Marketplace App for Shopify is here with another feature app called **PWA** which lets you enable progressive web application functionality for your marketplace sellers.
+Multivendor Marketplace App for Zoho Commerce is here with another feature app called **PWA** which lets you enable progressive web application functionality for your marketplace sellers.
 
 Using this [featured app](/zenith/featured-app/seller-add-ons/pwa), the admin can send different kinds of push notifications to his sellers. The notifications can be **automatic** as well as **manual**.
 
-**NOTE:** PWA Feature App is only available for stores with [Custom Seller Domain](https://webkul.com/blog/customize-seller-login-url-multi-vendor-marketplace-for-shopify/) (with SSL).
+**NOTE:** PWA Feature App is only available for stores with [Custom Seller Domain](https://webkul.com/blog/customize-seller-login-url-multi-vendor-marketplace-for-zoho commerce/) (with SSL).
 
 Seller and customer badge
 -------------------------
@@ -575,7 +575,7 @@ Seller Time Slot Management
 
 [![image-87](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/sellertime.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/sellertime.webp)
 
-Multi-Vendor Marketplace for Shopify is here with another featured app called Seller Time Slot Management.
+Multi-Vendor Marketplace for Zoho Commerce is here with another featured app called Seller Time Slot Management.
 
 Using this feature app seller and admin can manage opening and closing time for the seller’s store. This is a great way to make your customers aware of the seller’s availability.
 
@@ -588,7 +588,7 @@ SELLER BUYER CHAT CONNECTOR
 
 [![e](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sllrbyrchatcnnctr.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/sllrbyrchatcnnctr.webp)
 
-Shopify Multivendor Marketplace SELLER BUYER CHAT CONNECTOR feature is here.
+Zoho Commerce Multivendor Marketplace SELLER BUYER CHAT CONNECTOR feature is here.
 
 [To know more about this feature, refer the **USER GUIDE**](/zenith/featured-app/seller-add-ons/seller-buyer-chat).
 
@@ -597,7 +597,7 @@ SOCIAL MEDIA LOGIN
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/socialmedia.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/socialmedia.webp)
 
-Shopify Multivendor Marketplace Social Media Login feature is here.
+Zoho Commerce Multivendor Marketplace Social Media Login feature is here.
 
 Through this sellers can log in to their [Multivendor Marketplace](/zenith/introduction/) seller panel using Gmail and Facebook accounts.
 
@@ -610,7 +610,7 @@ EMAIL MARKETING
 
 [![email](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/emailmarketing.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/emailmarketing.webp)
 
-Shopify Multivendor Marketplace EMAIL MARKETING feature is here.
+Zoho Commerce Multivendor Marketplace EMAIL MARKETING feature is here.
 
 If you are planning to send bulk emails to sellers manually, and want to create an email campaign for your sellers then this marketplace featured app is for you.
 
@@ -625,7 +625,7 @@ WHATSAPP INTEGRATION
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/whatsapp.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/10/whatsapp.webp)
 
-Shopify Multivendor Marketplace WHATSAPP INTEGRATION feature is here.
+Zoho Commerce Multivendor Marketplace WHATSAPP INTEGRATION feature is here.
 
 Now admin can send Automated WhatsApp Notification to sellers and customers.
 
@@ -644,7 +644,7 @@ Global Product
 
 [![global product](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/gloabalproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/gloabalproduct.webp)
 
-Shopify Multivendor Marketplace Global Product feature is here.
+Zoho Commerce Multivendor Marketplace Global Product feature is here.
 
 It enables the store owner to create “Global Product” on his/her end. These global products will be visible to the sellers in the Global Product Section.
 
@@ -660,7 +660,7 @@ Favorite Product/Seller
 
 [![favorite product/seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/faveproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/faveproduct.webp)
 
-Shopify Multivendor Marketplace Favorite Product/Seller.
+Zoho Commerce Multivendor Marketplace Favorite Product/Seller.
 
 Through this feature you can have your customers like your seller as well as your Products.
 
@@ -674,7 +674,7 @@ Stock Management
 
 [![stock management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/stockmanagement.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/stockmanagement.webp)
 
-Shopify Multivendor Marketplace Stock Management feature enables the admin to manage the product stock from seller.
+Zoho Commerce Multivendor Marketplace Stock Management feature enables the admin to manage the product stock from seller.
 
 Here, the admin can track the shipment while sellers will have the choice to select who will fulfill the order.
 
@@ -688,7 +688,7 @@ Make An Offer
 
 [![make an offer](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/makeanoffer.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/makeanoffer.webp)
 
-Shopify Multivendor Marketplace “Make an Offer” feature app is here.
+Zoho Commerce Multivendor Marketplace “Make an Offer” feature app is here.
 
 Once you enable this feature, you can get the request quotes from the customer on some or all product pages of your store. Thus, you can contact your customer and pursue them for purchase.
 
@@ -700,7 +700,7 @@ Product Feed
 
 [![product feed](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/productfeed.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/productfeed.webp)
 
-With the help of [Shopify Multivendor Marketplace](/zenith/introduction/) Product Feed app, merchant can add products from different ecommerce platform into Shopify store.
+With the help of [Zoho Commerce Multivendor Marketplace](/zenith/introduction/) Product Feed app, merchant can add products from different ecommerce platform into Zoho Commerce store.
 
 Admin can enable this feature with an additional charge of USD 11 per month over and above your selected Multivendor plan.  
 [To know more about this feature app, refer its **USER GUIDE**](/zenith/featured-app/marketplace-product-add-ons/product-feed)
@@ -710,7 +710,7 @@ Indian GST
 
 [![Indian GST](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/indiangst.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/indiangst.webp)
 
-We have introduced an “**Indian GST**” module in Shopify Multivendor Marketplace app. This feature enables the seller to declare the product price inclusive of GST along with the other taxes.
+We have introduced an “**Indian GST**” module in Zoho Commerce Multivendor Marketplace app. This feature enables the seller to declare the product price inclusive of GST along with the other taxes.
 
 Seller can add GST details from his end which will reflect in the “Seller to customer” invoice section of the admin panel.
 
@@ -724,7 +724,7 @@ Product Expiry
 
 [![Product Expiry](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productexpiry.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/productexpiry.webp)
 
-Shopify Multivendor Marketplace “Product Expiry” feature app is here. You can enable this feature to set an expiry date on products while creating it.
+Zoho Commerce Multivendor Marketplace “Product Expiry” feature app is here. You can enable this feature to set an expiry date on products while creating it.
 
 The product gets expired on the set date and will no longer available on the frontend.
 
@@ -750,7 +750,7 @@ Booking Product
 
 [![Booking Product 2](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/bookingproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/bookingproduct.webp)
 
-Shopify Multivendor Marketplace Booking Product.
+Zoho Commerce Multivendor Marketplace Booking Product.
 
 This feature enables both admin and the seller to present their product on frontend on the basis of booking. Both can create “booking product” and set the date slot for them.
 
@@ -764,7 +764,7 @@ Daily Deals
 
 [![daily deals](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dailydeals.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dailydeals.webp)
 
-_Multivendor Marketplace for Shopify- Daily Deals_ will now allow the Admin to grant permission to Sellers so that they can also add deals on their products.
+_Multivendor Marketplace for Zoho Commerce- Daily Deals_ will now allow the Admin to grant permission to Sellers so that they can also add deals on their products.
 
 Moreover, this is a great way to draw customers and increase sales of your shop.  
 [Explore!](/zenith/featured-app/marketplace-product-add-ons/daily-deals)
@@ -774,7 +774,7 @@ Artist Product Design
 
 [![artist product design ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/artistproductdesign.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/artistproductdesign.webp)
 
-Till now, the Admin was able to create/allow Sellers on his [Multivendor Marketplace for Shopify](/zenith/introduction/), but now with the new Multivendor Marketplace feature app, **Artist Product Design**,
+Till now, the Admin was able to create/allow Sellers on his [Multivendor Marketplace for Zoho Commerce](/zenith/introduction/), but now with the new Multivendor Marketplace feature app, **Artist Product Design**,
 
 Admin can create/add Artists on his store and let them add designs for the products to sell.
 
@@ -789,7 +789,7 @@ Product Auction for Sellers
 
 [![Feature_Apps_Admin_png_360×599_-1](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/auction.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/auction.webp)
 
-You might have used the [**Product Auction**](https://webkul.com/blog/shopify-product-auction/) app on your Shopify Store earlier but this time you will have this featured app available for your marketplace.
+You might have used the [**Product Auction**](https://webkul.com/blog/zoho commerce-product-auction/) app on your Zoho Commerce Store earlier but this time you will have this featured app available for your marketplace.
 
 Using Multivendor Marketplace **[Product Auction for Seller](/zenith/featured-app/marketplace-product-add-ons/product-auction-for-seller)** feature app, You as an admin can enable your sellers to add auction on products, and thus, customers will bid on the product of their choice.
 
@@ -800,7 +800,7 @@ SPONSORED PRODUCT
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sponseredproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/sponseredproduct.webp)
 
-This feature app allows Admin to create plans for the Sellers so that they can promote their product on the Admin Shopify store.
+This feature app allows Admin to create plans for the Sellers so that they can promote their product on the Admin Zoho Commerce store.
 
 Now you as an admin can promote your seller products on the Home page, Search, Product, and collection page.
 
@@ -815,7 +815,7 @@ You can get this feature app at a monthly subscription of $ 45 (USD) over & abov
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/susbcription.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/09/susbcription.webp)
 
-We have introduced an additional feature in our [Multivendor Marketplace app for Shopify](/zenith/introduction/) name “Subscription” Feature app which enables the Customers to subscribe to sellers as well as products.
+We have introduced an additional feature in our [Multivendor Marketplace app for Zoho Commerce](/zenith/introduction/) name “Subscription” Feature app which enables the Customers to subscribe to sellers as well as products.
 
 You can get this feature app at a monthly subscription of $ 11 (USD) over & above your current multivendor app plan.
 
@@ -826,9 +826,9 @@ CROWDFUNDING
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/crowdfunding.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/crowdfunding.webp)
 
-The [Multivendor Marketplace App](/zenith/introduction/) is now integrated with the [Crowd Funding App](https://apps.shopify.com/crowd-funding) for Shopify. Allow sellers to add crowdfunding projects/campaigns and raise funds for the cause.
+The [Multivendor Marketplace App](/zenith/introduction/) is now integrated with the [Crowd Funding App](https://apps.shopify.com/crowd-funding) for Zoho Commerce. Allow sellers to add crowdfunding projects/campaigns and raise funds for the cause.
 
-To use this feature, you need to install the **[Crowdfunding App](https://webkul.com/blog/shopify-crowd-funding-app/)** on your Shopify store from the [official Shopify app store](https://apps.shopify.com/crowd-funding).
+To use this feature, you need to install the **[Crowdfunding App](https://webkul.com/blog/zoho commerce-crowd-funding-app/)** on your Zoho Commerce store from the [official Zoho Commerce app store](https://apps.shopify.com/crowd-funding).
 
 The app will cost you **$15/month**.
 
@@ -839,9 +839,9 @@ PREORDER INTEGRATION
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/preorder.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/preorder.webp)
 
-[PreOrder](https://webkul.com/blog/preorder-strategy-2020-rev-up-your-shopify-store-sales/) is a great approach to determine the product in high demand. You can allow pre-order on your marketplace products and earn even before the product release.
+[PreOrder](https://webkul.com/blog/preorder-strategy-2020-rev-up-your-zoho commerce-store-sales/) is a great approach to determine the product in high demand. You can allow pre-order on your marketplace products and earn even before the product release.
 
-The [Multi-vendor Marketplace app](/zenith/introduction/) for Shopify is now integrated with the Pre-order Controller App.
+The [Multi-vendor Marketplace app](/zenith/introduction/) for Zoho Commerce is now integrated with the Pre-order Controller App.
 
 Enabling the PreOrder feature app, you can **auto-enable pre-order** for the seller’s products soon after the items get out of stock.
 
@@ -854,7 +854,7 @@ Delivery slot Management
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dsm.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/dsm.webp)
 
-Now, the [Delivery Slot Management app](https://webkul.com/blog/delivery-slot-management-for-shopify/) is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/)** for Shopify.
+Now, the [Delivery Slot Management app](https://webkul.com/blog/delivery-slot-management-for-zoho commerce/) is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/)** for Zoho Commerce.
 
 The app allows the merchants to add delivery method to the app, create slots for the customers for on-time deliveries and fixed-day deliveries.
 
@@ -867,7 +867,7 @@ PACK PRODUCT INTEGRATION
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/packproduct.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/packproduct.webp)
 
-The [Pack & Combo Product app](https://webkul.com/blog/shopify-pack-product-app/) is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Shopify.
+The [Pack & Combo Product app](https://webkul.com/blog/zoho commerce-pack-product-app/) is now integrated with the [Multi-vendor Marketplace App](/zenith/introduction/) for Zoho Commerce.
 
 Enabling this feature, you can allow sellers to create pack and combo products from their seller panel. You as an admin can also add pack & combo products from your admin panel in the app.
 
@@ -878,7 +878,7 @@ DELIVERY BOY INTEGRATION
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/deliveryboy.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/deliveryboy.webp)
 
-Now, the Delivery boy app by Webkul is integrated with the very popular Multi-vendor Marketplace app for Shopify.
+Now, the Delivery boy app by Webkul is integrated with the very popular Multi-vendor Marketplace app for Zoho Commerce.
 
 Delivery boy app by Webkul is a simplified solution for admin to add agents as delivery boys, assign orders to them, and track orders assigned for deliveries.
 
@@ -889,7 +889,7 @@ E-SIGNATURE
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/esign.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/esign.webp)
 
-Using our E-Signature Feature app in the [Multivendor Marketplace App for Shopify, admins,](https://apps.shopify.com/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
+Using our E-Signature Feature app in the [Multivendor Marketplace App for Zoho Commerce, admins,](https://apps.shopify.com/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
 
 These documents can be connected to seller products, allowing customers to sign them before adding items to their cart, streamlining the shopping experience.
 
@@ -910,18 +910,18 @@ A minimum (floor) price is set, and/or a suggested price may be indicated as gui
 --------------------
 Here is the list of all the connector add-ons available for the marketplace:-
 
-**Seller Shopify Store Connector**
+**Seller Zoho Commerce Store Connector**
 ----------------------------------
 
 [![Screenshot-2020-06-10T165956.831](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shopifyconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/shopifyconnector.webp)
 
-If your sellers also have Shopify stores and they want to add products from their respective stores to your Shopify store
+If your sellers also have Zoho Commerce stores and they want to add products from their respective stores to your Zoho Commerce store
 
-then this can be effortlessly achieved using the **Seller Shopify Store Connector** featured app of the [Multi-vendor Marketplace app](/zenith/introduction/).
+then this can be effortlessly achieved using the **Seller Zoho Commerce Store Connector** featured app of the [Multi-vendor Marketplace app](/zenith/introduction/).
 
 You can get this feature app at a monthly subscription of $ 40 (USD) over & above your current multivendor app plan.
 
-**[Detailed User Guide](/zenith/featured-app/connector/seller-shopify-store-connector)**
+**[Detailed User Guide](/zenith/featured-app/connector/seller-zoho commerce-store-connector)**
 
 Woocommerce Connector
 ---------------------
@@ -930,7 +930,7 @@ Woocommerce Connector
 
 Here is another feature app in the [Multivendor App](/zenith/introduction/) named **WooCommerce Connector** using which
 
-You as a Store Owner can allow your Sellers to sync their WooCommerce Store’s products with your Shopify Store.
+You as a Store Owner can allow your Sellers to sync their WooCommerce Store’s products with your Zoho Commerce Store.
 
 If your sellers have their online store on WooCommerce then they can use this app to sync their products.
 
@@ -945,7 +945,7 @@ Bigcommerce Connector
 
 Here is another feature app in the [Multivendor App](/zenith/introduction/) named **BigCommerce Connector** using which
 
-You as a Store Owner can allow your Sellers to sync their Bigcommerce Store’s products with your Shopify Store.
+You as a Store Owner can allow your Sellers to sync their Bigcommerce Store’s products with your Zoho Commerce Store.
 
 If your sellers have their online store on BigCommerce then they can use this app to sync their products.
 
@@ -959,7 +959,7 @@ NAVISION CONNECTOR
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/sfdfsdfsdaf.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/sfdfsdfsdaf.webp)
 
   
-Now you can manage every activity on Microsoft's Dynamic NAV related to collections, products, orders and customers in your Shopify store.
+Now you can manage every activity on Microsoft's Dynamic NAV related to collections, products, orders and customers in your Zoho Commerce store.
 
 To get this feature app, admin needs to approve the charge of $20 USD over and above your current Multivendor plan.  
 
@@ -968,7 +968,7 @@ Amazon Connector
 
 [![screenshot_1690815428463](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/amazonconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/amazonconnector.webp)
 
-Seller can import Amazon store products into the Shopify store and manage inventory, sync collection etc.
+Seller can import Amazon store products into the Zoho Commerce store and manage inventory, sync collection etc.
 
 [You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/amazon-connector)
 
@@ -979,11 +979,11 @@ SOOPOS CONNECTOR
 
 The Multi-vendor Marketplace app has come up with yet another connector add-on i.e. SooPOS Connector.
 
-SooPOS \[Shopify+POS\] is a perfect Shopify POS inventory order management solution for online stores. Learn
+SooPOS \[Zoho Commerce+POS\] is a perfect Zoho Commerce POS inventory order management solution for online stores. Learn
 
-SooPOS connector helps to get the seller’s products synced with the merchant’s store if the seller’s shop name will match the “vendor” field of the “Add Product” section of Shopify.
+SooPOS connector helps to get the seller’s products synced with the merchant’s store if the seller’s shop name will match the “vendor” field of the “Add Product” section of Zoho Commerce.
 
-Moreover, if the merchant will edit those SooPOS products from Shopify end then, the changes will get updated automatically in the multivendor app.
+Moreover, if the merchant will edit those SooPOS products from Zoho Commerce end then, the changes will get updated automatically in the multivendor app.
 
 [You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/soopos-connector) 
 
@@ -992,15 +992,15 @@ SHOPIFY EBAY CONNECTOR
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ebayconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/ebayconnector.webp)
 
-The Shopify eBay Connector allows sellers to integrate their eBay products into your marketplace, simplifying inventory management across both platforms.
+The Zoho Commerce eBay Connector allows sellers to integrate their eBay products into your marketplace, simplifying inventory management across both platforms.
 
 You’re likely familiar with [eBay](https://www.ebay.com/), a prominent global e-commerce platform where individuals and businesses trade a wide range of goods and services.
 
-If your sellers already have stores on eBay and wish to integrate their eBay products into your marketplace, the **Shopify eBay Connector** feature app is the solution.
+If your sellers already have stores on eBay and wish to integrate their eBay products into your marketplace, the **Zoho Commerce eBay Connector** feature app is the solution.
 
 Admin can activate this feature by approving an additional charge of up to $200 per month depending on their seller count.
 
-[You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/shopify-ebay-connector)
+[You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/zoho commerce-ebay-connector)
 
 DYTEL POS CONNECTOR
 -------------------
@@ -1009,36 +1009,36 @@ DYTEL POS CONNECTOR
 
 DYTEL POS offers a seamless, centralized system for managing orders, payments, and inventory in one place.
 
-If you have a restaurant marketplace and use DYTEL POS, you can streamline operations by integrating it with [Shopify Multivendor Marketplace](/zenith/introduction/) for efficient vendor and transaction management .
+If you have a restaurant marketplace and use DYTEL POS, you can streamline operations by integrating it with [Zoho Commerce Multivendor Marketplace](/zenith/introduction/) for efficient vendor and transaction management .
 
 [You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/dytel-pos-connector) 
 
-Shopify Magento Connector
+Zoho Commerce Magento Connector
 -------------------------
 
 [![Magento connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/magentoconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/magentoconnector.webp)
 
-We have now introduced the most awaited feature app i.e. Shopify-Magento Connector using which you as a store owner
+We have now introduced the most awaited feature app i.e. Zoho Commerce-Magento Connector using which you as a store owner
 
-can allow your sellers to connect their Magento stores with admin’s Shopify store. Sellers can **auto-sync** their Magento store’s products with Shopify or
+can allow your sellers to connect their Magento stores with admin’s Zoho Commerce store. Sellers can **auto-sync** their Magento store’s products with Zoho Commerce or
 
  **import the products** from Magento via SKU’s CSV file.
 
 To get this feature app, admin needs to approve the charge of $25 USD over and above your current Multivendor plan.  
-[You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/shopify-magento-connector).
+[You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/zoho commerce-magento-connector).
 
-Shopify Prestashop Connector
+Zoho Commerce Prestashop Connector
 ----------------------------
 
 [![PrestaShop connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/prestaconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/prestaconnector.webp)
 
-If the sellers registered on admin’s marketplace have their stores on Prestashop and they want to connect their stores with admin’s Shopify store then,
+If the sellers registered on admin’s marketplace have their stores on Prestashop and they want to connect their stores with admin’s Zoho Commerce store then,
 
 this can be achieved using **PrestaShop Connector** Feature App.
 
-[You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/shopify-prestashop-connector).
+[You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/zoho commerce-prestashop-connector).
 
-Shopify Etsy Connector
+Zoho Commerce Etsy Connector
 ----------------------
 
 [![Etsy connector](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/etsyconnector.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/etsyconnector.webp)
@@ -1047,14 +1047,14 @@ You might have heard about [Etsy](https://www.etsy.com/), a well-known online 
 
 So, if Your registered sellers have their stores on [Etsy](https://www.etsy.com/) too and they want their Etsy store’s products to be sold on admin’s marketplace then this can be accomplished using **Etsy Connector** APP.
 
-[You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/shopify-etsy-connector)
+[You can go through the **User Guide** of this Feature App for app understanding.](/zenith/featured-app/connector/zoho commerce-etsy-connector)
 
 Squareup Connector
 ------------------
 
 [![Screenshot-55](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/squareup.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/squareup.webp)
 
-[**Square up**](/zenith/featured-app/connector/squareup-connector) is now integrated with the Multi-vendor Marketplace app for Shopify. This integration will help your sellers to connect their Square POS to the admin’s Shopify store.
+[**Square up**](/zenith/featured-app/connector/squareup-connector) is now integrated with the Multi-vendor Marketplace app for Zoho Commerce. This integration will help your sellers to connect their Square POS to the admin’s Zoho Commerce store.
 
 Thus, the marketplace sellers can manage products, inventory, pricing at a single location.
 
@@ -1063,9 +1063,9 @@ Squarespace connector
 
 [![screenshot_1690783006248](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/squarespace.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/squarespace.webp)
 
-**[Square space](https://www.squarespace.com/ecommerce-website)** is now integrated with the Multi-vendor Marketplace app for Shopify.
+**[Square space](https://www.squarespace.com/ecommerce-website)** is now integrated with the Multi-vendor Marketplace app for Zoho Commerce.
 
-This integration will help your sellers to connect their Squarespace store to the admin’s Shopify store.
+This integration will help your sellers to connect their Squarespace store to the admin’s Zoho Commerce store.
 
 The sellers will be able to sync their products with the marketplace panel and have the orders created in their Squarespace store.
 
@@ -1093,7 +1093,7 @@ STRIPE CONNECT
 
 [![screenshot_1691416257398](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/08/screenshot_1691416257398.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2023/08/screenshot_1691416257398.png)
 
-We have launched the Stripe Connect payment gateway in the [Multivendor Marketplace](/zenith/introduction/) app for Shopify where now after the customer pays the amount for the order,
+We have launched the Stripe Connect payment gateway in the [Multivendor Marketplace](/zenith/introduction/) app for Zoho Commerce where now after the customer pays the amount for the order,
 
 the amount will go to the respective Seller and Admin account directly as per the share configured on the basis of commission.
 
@@ -1108,7 +1108,7 @@ PAYPAL ADAPTIVE
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/dfgsfgfdgdfg.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/dfgsfgfdgdfg.webp)
 
-We are here to introduce another feature app in [Multivendor Marketplace](/zenith/introduction/) for Shopify named **“PayPal Adaptive”** to manage payment within the app in a more secure way.
+We are here to introduce another feature app in [Multivendor Marketplace](/zenith/introduction/) for Zoho Commerce named **“PayPal Adaptive”** to manage payment within the app in a more secure way.
 
 Through PayPal Adaptive, once the customer pays amount for the order via PayPal amount will get transferred automatically to the respective admin
 
@@ -1121,7 +1121,7 @@ PAYPAL MARKETPLACE
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/lkjhngb.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/lkjhngb.webp)
 
-The **[Multi-vendor Marketplace app](/zenith/introduction/)** for Shopify has come up with the **PayPal Marketplace** feature app.
+The **[Multi-vendor Marketplace app](/zenith/introduction/)** for Zoho Commerce has come up with the **PayPal Marketplace** feature app.
 
 It allows the merchants to auto-pay to the sellers via **[PayPal](https://www.paypal.com/us/home)** once the customer pays the order amount.
 
@@ -1144,14 +1144,14 @@ You just need to enable the "SMS Alert" feature from the "Feature Apps" section 
 
 **Note**:- To make this feature work on your store, you need to have a clockwork account. Select the [**Pricing Plan**](https://www.clockworksms.com/pricing/) and get this additional benefit.
 
-Refer to the [**User Guide**](/zenith/featured-app/marketplace-miscellaneous-add-ons/sms-alert) to know more about Shopify Multivendor Marketplace Clockwork Integration.
+Refer to the [**User Guide**](/zenith/featured-app/marketplace-miscellaneous-add-ons/sms-alert) to know more about Zoho Commerce Multivendor Marketplace Clockwork Integration.
 
 Weglot Translation
 ------------------
 
 [![Weglot Translation](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/Screenshot-12-2.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/04/Screenshot-12-2.png)
 
-Shopify Multivendor Marketplace App has now integrated with Weglot Translation Tool. Through this, you can translate your multivendor app into multiple languages as per the [Weglot Translation Plans.](https://weglot.com/pricing)
+Zoho Commerce Multivendor Marketplace App has now integrated with Weglot Translation Tool. Through this, you can translate your multivendor app into multiple languages as per the [Weglot Translation Plans.](https://weglot.com/pricing)
 
 This feature app is free of cost but you need to choose a Weglot plan which is chargeable.
 
@@ -1164,7 +1164,7 @@ TAXJAR
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/poiuygb.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/10/poiuygb.webp)
 
-[Multivendor Marketplace](/zenith/introduction/) for Shopify is here with another feature app called “Taxjar” which helps you to calculate sales tax on products automatically.
+[Multivendor Marketplace](/zenith/introduction/) for Zoho Commerce is here with another feature app called “Taxjar” which helps you to calculate sales tax on products automatically.
 
 With the help of Taxjar, admin can allow their sellers to collect sales tax from the buyers in the state where they have sales tax nexus.
 
@@ -1285,7 +1285,7 @@ Multivendor API
 
 [![Multivendor API](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/mvmapi.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/mvmapi.webp)
 
-With this Shopify Multivendor Marketplace **API** feature, admin can access the API (Application Programming Interface)
+With this Zoho Commerce Multivendor Marketplace **API** feature, admin can access the API (Application Programming Interface)
 
 which helps him building sync and get the details about the activities of eCommerce store.
 
@@ -1310,7 +1310,7 @@ Admin Staff
 
 [![Admin Staff](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/adminstaff.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/adminstaff.webp)
 
-Shopify Multivendor Marketplace Admin Staff feature app enables the store owner to add staff members and assign different permissions to them in order to manage activities on the admin panel.
+Zoho Commerce Multivendor Marketplace Admin Staff feature app enables the store owner to add staff members and assign different permissions to them in order to manage activities on the admin panel.
 
 Admin will provide a public URL to his staff from where the staff can log in to the admin’s account to manage permitted activities. The staff will get all the login credentials via mail.
 
@@ -1324,7 +1324,7 @@ Multi Location Inventory
 
 With this featured app, both merchants and sellers can track inventory on multiple locations and manage orders accordingly.
 
-The merchant first needs to “Enable Inventory at Locations” and add various locations from the Shopify store backend.
+The merchant first needs to “Enable Inventory at Locations” and add various locations from the Zoho Commerce store backend.
 
 There is no need to pay an additional charge to install this featured app as it is just Free of Cost.
 
@@ -1351,11 +1351,11 @@ Customer Order Management
 
 [![customer order management](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Feature-Apps-Admin-12.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/11/Feature-Apps-Admin-12.png)
 
-You might be using the [Multi-vendor Marketplace app](/zenith/introduction/) on your Shopify store.
+You might be using the [Multi-vendor Marketplace app](/zenith/introduction/) on your Zoho Commerce store.
 
 Till now, your customers had no option to manage orders on their own once they purchase any seller’s products.
 
-Keeping this in mind, we have integrated the [Customer Order Management App](https://webkul.com/blog/shopify-customer-order-management/) in the Multi-vendor Marketplace App.
+Keeping this in mind, we have integrated the [Customer Order Management App](https://webkul.com/blog/zoho commerce-customer-order-management/) in the Multi-vendor Marketplace App.
 
 Now, you can allow sellers to let customers manage orders. Sellers, on the other hand, update the order status from their respective seller panels.
 
@@ -1373,7 +1373,7 @@ Hyperlocal Marketplace
 
 [![hyperlocal marketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/hyperlocal.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/hyperlocal.webp)
 
-[Multi-Vendor Marketplace for Shopify](https://webkul.com/blog/shopify-multivendor-marketplace-app-new-upgraded-features/) is here with another feature app called **Hyperlocal Marketplace.**
+[Multi-Vendor Marketplace for Zoho Commerce](https://webkul.com/blog/shopify-multivendor-marketplace-app-new-upgraded-features/) is here with another feature app called **Hyperlocal Marketplace.**
 
 In a hyperlocal marketplace, the merchant can restrict their service area to a particular geographical region.
 
@@ -1414,7 +1414,7 @@ ZOHO Integration
 
 [![screenshot_1691577503232](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/zoho.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/zoho.webp)
 
-**Zoho Integration For Shopify Multi-vendor** is an efficient tool that sets up a connection between your Shopify Store and Zoho.
+**Zoho Integration For Zoho Commerce Multi-vendor** is an efficient tool that sets up a connection between your Zoho Commerce Store and Zoho.
 
 This module facilitates the store admin to synchronize their store’s data such as seller’s information 
 
@@ -1429,7 +1429,7 @@ Route Insurance
 
 [![screenshot_1691651724408](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/route.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/route.webp)
 
-Using the [Multi-vendor Marketplace app](/zenith/introduction/) for Shopify, you can allow customers to ensure their orders with **[Route](https://route.com/)**.
+Using the [Multi-vendor Marketplace app](/zenith/introduction/) for Zoho Commerce, you can allow customers to ensure their orders with **[Route](https://route.com/)**.
 
 In Short, you can allow customers to enable insurance on product purchases and virtually track the packages to be shipped.
 
@@ -1444,5 +1444,5 @@ To know more about this feature app, do refer to the [**user guide.**](/zenith/f
 In case of any query regarding any of the feature apps, email at support@webkul.com
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

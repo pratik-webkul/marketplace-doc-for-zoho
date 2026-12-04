@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 **THIS APP IS CURRENTLY DEPRECIATED**
 
-With the help of the [**Multivendor Marketplace app for Shopify**](/zenith/introduction/)**\- Social Network tabs** feature app,
+With the help of the [**Multivendor Marketplace app for Zoho Commerce**](/zenith/introduction/)**\- Social Network tabs** feature app,
 
 Admin can enable his/her sellers to connect their seller profile page with their own social media platforms like Facebook, Instagram, Digg, Flickr, Vimeo, etc.
 

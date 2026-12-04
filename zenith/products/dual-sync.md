@@ -8,14 +8,14 @@ author: Chirag Tyagi
 # User Guide for Dual Sync
 
 
-Are you using Multivendor Marketplace app & would like to edit the products from shopify products? If yes then "Dual Sync" feature is for you:
+Are you using Multivendor Marketplace app & would like to edit the products from zoho commerce products? If yes then "Dual Sync" feature is for you:
 
 We are here with this much awaited feature in our [Multivendor Marketplace App](/zenith/introduction/) .
 
 
  ### Video Guide: App Installation
 
-You can go through the **Video Guide** to understand how Dual Sync Process works in Multivendor app on your Shopify Store.
+You can go through the **Video Guide** to understand how Dual Sync Process works in Multivendor app on your Zoho Commerce Store.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
   <iframe
@@ -29,7 +29,7 @@ You can go through the **Video Guide** to understand how Dual Sync Process works
   </iframe>
 </div>
 
-With the help of this feature, Admin can edit the product details from the Shopify end and the updated changes reflect automatically on the Marketplace.
+With the help of this feature, Admin can edit the product details from the Zoho Commerce end and the updated changes reflect automatically on the Marketplace.
 
 Let us check out this feature in detail below:
 
@@ -50,16 +50,16 @@ Tick the fields which you want to update automatically from in multivendor app:
 
 [![yuyu](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/dualsyncproducttickcheckbox.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/10/dualsyncproducttickcheckbox.webp)
 
-Now, Let's edit these fields on products from the Shopify end.
+Now, Let's edit these fields on products from the Zoho Commerce end.
 
 Then the updated changes will reflect automatically on the Multi-vendor Marketplace app.
 
 **An Important Point:**
 
-When you'll update the data from shopify then wait for some time to see the updated changes in Multivendor app.
+When you'll update the data from zoho commerce then wait for some time to see the updated changes in Multivendor app.
 
 Because the products are added to the queue in the backend for processing.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

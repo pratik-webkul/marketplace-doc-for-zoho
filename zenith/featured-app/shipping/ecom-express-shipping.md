@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 [Ecom Express](https://ecomexpress.in/) is one of the leading end-to-end logistics solutions for the express delivery services to eCommerce Industries.
 
-We are here with another [Multivendor Marketplace](/zenith/introduction/) App for Shopify called **Ecom Express Shipping** for the order fulfillment service. This feature will help both the admin and the seller to manage the fulfillment in the simplest possible way.
+We are here with another [Multivendor Marketplace](/zenith/introduction/) App for Zoho Commerce called **Ecom Express Shipping** for the order fulfillment service. This feature will help both the admin and the seller to manage the fulfillment in the simplest possible way.
 
 Once the customer places an order, the sellers will manage the fulfillment from their respective seller panels. While fulfilling an order, the seller will have the option to cancel the order with a reason.
 
@@ -19,7 +19,7 @@ You can configure the shipping charges of the product with the same shipping flo
 
 **Important Note**:- “Ecom Express Shipping Feature is available only in the Multivendor Max Plan ($100/month)** Plan **+** You need to enable the “Shipping” Feature App which is **FREE** of cost.”
 
-Please Note:- To make Ecom Express shipping feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+Please Note:- To make Ecom Express shipping feature work, you need to choose the Zoho Commerce store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 THE ECOM EXPRESS SHIPPING FEATURE APP IS AVAILABLE **ONLY FOR FULFILLMENT**.
 

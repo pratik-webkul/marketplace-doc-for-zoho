@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 ## User guide for Seller Membership Payment Methods
 
-[Multi-Vendor Marketplace for Shopify](/zenith/introduction/) has got an add-on by the name Seller Membership. This app lets the Admin create different membership plans for his sellers.
+[Multi-Vendor Marketplace for Zoho Commerce](/zenith/introduction/) has got an add-on by the name Seller Membership. This app lets the Admin create different membership plans for his sellers.
 
 Sellers can subscribe to the one they want to start selling on the admin's store.
 
@@ -27,7 +27,7 @@ In this blog, we are going to discuss the seven different payment methods regard
 
 If you want to learn more about the Seller Membership app (installation, configuration or other settings), then visit the following link:
 
-**[Multivendor Marketplace for Shopify: Seller Membership](/zenith/featured-app/seller-add-ons/seller-membership)**
+**[Multivendor Marketplace for Zoho Commerce: Seller Membership](/zenith/featured-app/seller-add-ons/seller-membership)**
 
 (This blog is specifically to explain the **payment** **methods** in depth.)
 
@@ -342,4 +342,4 @@ Square will now be configured as the payment method for seller memberships.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

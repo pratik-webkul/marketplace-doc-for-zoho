@@ -9,7 +9,7 @@ author: Chirag Tyagi
 
 ## Introduction
 
-We have launched the **Network International Payment Integration** in the Shopify Multivendor Marketplace app. This integration allows the marketplace admin to send seller payouts directly through **Network International**.
+We have launched the **Network International Payment Integration** in the Zoho Commerce Multivendor Marketplace app. This integration allows the marketplace admin to send seller payouts directly through **Network International**.
 
 Using this integration, the admin can configure **automatic** or **manual payouts** for sellers. Once configured, payouts can be triggered after **order delivery** or **order fulfillment**, depending on the admin’s preference.
 
@@ -214,4 +214,4 @@ You can also contact at **support@webkul.com** to get proper assistance.
 Thank You for reading this Blog!
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

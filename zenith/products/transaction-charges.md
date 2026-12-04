@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User Guide for Transaction Charges
 
-Here in the blog, we will understand **how to manage transaction charges** on orders placed via **[Multivendor Marketplace for Shopify](/zenith/introduction/)**. Before we move further, let's understand what are handling & transaction charges.
+Here in the blog, we will understand **how to manage transaction charges** on orders placed via **[Multivendor Marketplace for Zoho Commerce](/zenith/introduction/)**. Before we move further, let's understand what are handling & transaction charges.
 
 **What is** **Handling & Transaction Charge** ?
 --------------------
@@ -77,7 +77,7 @@ Transaction charges on Seller Panel:
 
 So, this is how the transaction charges will be managed on orders in the Multi-vendor app.
 
-**Don’t Have a Shopify Store? [Create One](https://www.shopify.com/free-trial?ref=webkul)**
+**Don’t Have a Zoho Commerce Store? [Create One](https://www.zoho commerce.com/free-trial?ref=webkul)**
 
 Need Support?
 -------------
@@ -89,5 +89,5 @@ You can also contact at **support@webkul.com** to get proper assistance.
 Thank You for reading this Blog!
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

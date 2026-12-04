@@ -6,9 +6,9 @@ author: Chirag Tyagi
 
 # User Guide for Delivery Boy Integration
 
-**[Delivery boy app by Webkul](https://webkul.com/blog/delivery-boy-app-for-shopify/)** is a simplified solution for admin to add agents as delivery boys, assign orders to them, and track orders assigned for deliveries.
+**[Delivery boy app by Webkul](https://webkul.com/blog/delivery-boy-app-for-zoho commerce/)** is a simplified solution for admin to add agents as delivery boys, assign orders to them, and track orders assigned for deliveries.
 
-Now, the **[Delivery boy app by Webkul](https://webkul.com/blog/delivery-boy-app-for-shopify/)** is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/)** for Shopify.
+Now, the **[Delivery boy app by Webkul](https://webkul.com/blog/delivery-boy-app-for-zoho commerce/)** is integrated with the very popular **[Multi-vendor Marketplace app](/zenith/introduction/)** for Zoho Commerce.
 
 By enabling this featured app, the merchant can allow sellers to add warehouses and manage delivery agents and orders for sellers also.
 
@@ -16,7 +16,7 @@ The agents will manage the deliveries via the Android/iOS mobile app.
 
  Additional Features of this App
 -------------
-*   Add delivery agents to manage deliveries for the orders received on your Shopify store.
+*   Add delivery agents to manage deliveries for the orders received on your Zoho Commerce store.
 *   Agents can easily access the orders received and manage deliveries via the Android/iOS mobile app.
 *   You will have a complete order history to check past deliveries.
 *   The delivery agent can accept/cancel order directly from the app.
@@ -82,7 +82,7 @@ The admin/merchant has to enable "auto assign warehouse on order line item" opti
 
 [![editss](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/editss-1200x619.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/07/editss-1200x619.png)
 
-After admin enable "auto assign the warehouse on order line item" the admin will manage that seller's orders from the delivery boy app for Shopify only.
+After admin enable "auto assign the warehouse on order line item" the admin will manage that seller's orders from the delivery boy app for Zoho Commerce only.
 
  Warehouse management
 ---------------
@@ -276,7 +276,7 @@ Additionally, you can create a demo for your shop on your mobile phone using the
 
 Now, you can use the app.
 
-This is all about how to allow delivery agents to manage the order process using the app on your Shopify store.
+This is all about how to allow delivery agents to manage the order process using the app on your Zoho Commerce store.
 
 Let’s understand the delivery agent’s interface i.e. Delivery Boy Mobile App.
 
@@ -343,5 +343,5 @@ After installation: Go to **iPhone settings** → **General** → **Device 
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

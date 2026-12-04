@@ -8,11 +8,11 @@ author: Chirag Tyagi
 # User Guide for Payment
 
 
-**Shopify Multivendor Marketplace | Seller Payment Flow |**
+**Zoho Commerce Multivendor Marketplace | Seller Payment Flow |**
 ---------------------------
-The [Multivendor Marketplace app for Shopify](/zenith/introduction/) is a great tool to convert your shop into a fully functioning marketplace,allowing you to manage seller payments .
+The [Multivendor Marketplace app for Zoho Commerce](/zenith/introduction/) is a great tool to convert your shop into a fully functioning marketplace,allowing you to manage seller payments .
 
-This user manual perfectly guides you to understand the Seller **payment** in the Multivendor Marketplace app for Shopify, from setting up the payment methods to sending the payments to your sellers.
+This user manual perfectly guides you to understand the Seller **payment** in the Multivendor Marketplace app for Zoho Commerce, from setting up the payment methods to sending the payments to your sellers.
 
 By default, Admin receives the complete amount of the order paid by the buyer/customer, and then Admin transfers it to the seller after deducting his/her commission.
 
@@ -50,7 +50,7 @@ Admin can use these payment methods offline and can just track the amount in the
 *   Internet Banking
 *   Bank Wire Transfer
 
- Shopify Multivendor Marketplace | Payment Flow
+ Zoho Commerce Multivendor Marketplace | Payment Flow
 ---------------------------
 ### Payment Methods Setup:-
 
@@ -241,7 +241,7 @@ Steps to Enable Scheduled Auto Pay:
 ADD SELLER TOTAL DUE EARNING
 
 
-The **Shopify Multi Vendor Marketplace (MVM)** app gives store admins better control over how seller earnings are tracked.
+The **Zoho Commerce Multi Vendor Marketplace (MVM)** app gives store admins better control over how seller earnings are tracked.
 
 The feature is called **"Add Seller Total Due Earning,"** and **with the help of this**, you can define **precisely** when a seller's order earnings should be reflected in their payment summary.
 
@@ -350,4 +350,4 @@ The admin can then review the request and proceed with the payment release as re
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

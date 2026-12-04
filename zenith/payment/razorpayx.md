@@ -175,9 +175,9 @@ Pay to seller >> select payment resource >> Razorpayx
 
 [![to pay the seller](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/razor6.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/razor6.webp)
 
-This is all for the Razor payment method for your Multivendor app for Shopify.
+This is all for the Razor payment method for your Multivendor app for Zoho Commerce.
 
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

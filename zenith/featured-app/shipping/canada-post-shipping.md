@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Canada Post Shipping
 
-[Multivendor Marketplace app for Shopify](/zenith/introduction/) -Canada Post feature helps the sellers of Canada to ship their products worldwide
+[Multivendor Marketplace app for Zoho Commerce](/zenith/introduction/) -Canada Post feature helps the sellers of Canada to ship their products worldwide
 
 And sellers can also generate "shipping label" from their account on Multivendor Marketplace App.
 
@@ -16,7 +16,7 @@ And sellers can also generate "shipping label" from their account on Multivendor
 This feature will have additional charges of USD 10 per month over and above your current multivendor plan.
 
 Moreover, please Note:-   
-To make this shipping feature work, you need to choose the Shopify store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
+To make this shipping feature work, you need to choose the Zoho Commerce store plan which supports the **“Real-Time Carrier-Calculated Shipping”.**
 
 So let's understand its workflow:-
 
@@ -73,9 +73,9 @@ Make **Shipping** **Address Phone Number** Mandatory
 
 To use this feature add-on, the admin needs to make the **Shipping** **address phone number mandatory** at the time of **checkout**.
 
-So, to do this, go to **Shopify Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
+So, to do this, go to **Zoho Commerce Backend** > **Settings** > **Checkout** > Under **Form Options**, make **Shipping** **address phone number** as **Required**:
 
-[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Shopify-1200x597.png)
+[![133](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Zoho Commerce-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2019/09/demo-store-Checkout-Zoho Commerce-1200x597.png)
 
  SELLER END
 -----------------
@@ -150,4 +150,4 @@ Seller end >>orders>>order listing>>click on view button in the “Action” sec
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)

@@ -8,7 +8,7 @@ author: Chirag Tyagi
 # User Guide for Invoice Configuration
 
 
-In [Multivendor Marketplace](/zenith/introduction/) App for Shopify, we have introduced Invoice feature which enables both admin and seller to generate an invoice from their respective ends.
+In [Multivendor Marketplace](/zenith/introduction/) App for Zoho Commerce, we have introduced Invoice feature which enables both admin and seller to generate an invoice from their respective ends.
 
 **NOTE:** It is mandatory to have a **Multi-Vendor Marketplace Max plan** to have the invoice feature.
 
@@ -409,5 +409,5 @@ Refer to the screenshots below:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

@@ -76,5 +76,5 @@ A C2C marketplace expands the traditional multivendor model by enabling customer
 For detailed setup and usage, refer to the configuration link above.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

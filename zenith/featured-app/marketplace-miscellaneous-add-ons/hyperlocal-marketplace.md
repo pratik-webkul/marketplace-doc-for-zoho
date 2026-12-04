@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Hyperlocal Marketplace
 
-[Multi-Vendor Marketplace for Shopify](/zenith/introduction/overview.html) is here with another feature app called **Hyperlocal Marketplace.**
+[Multi-Vendor Marketplace for Zoho Commerce](/zenith/introduction/overview.html) is here with another feature app called **Hyperlocal Marketplace.**
 
 Defining Hyperlocal Marketplace:
 --------------------------------
@@ -18,7 +18,7 @@ Since the hyperlocal ecosystem is based on the ‘near me’ concept, this makes
 
 The hyperlocal marketplace uses the geographical location detector for detecting the current location of the customer.
 
-It further scans the nearest registered service providers (vendors). Therefore, making the services a faster solution in terms of delivery! [Know More](https://webkul.com/blog/shopify-hyperlocal-marketplace/).
+It further scans the nearest registered service providers (vendors). Therefore, making the services a faster solution in terms of delivery! [Know More](https://webkul.com/blog/zoho commerce-hyperlocal-marketplace/).
 
 [![hyperlocalmarketplace](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/hyperlocalmarketplace-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/07/hyperlocalmarketplace-1200x597.png)
 
@@ -90,8 +90,8 @@ Steps to restriction:
 [![Restrict-and-rename…-–-APIs-Services-–-Test-Project-–-Google-API-Console](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/Restrict-and-rename%E2%80%A6-%E2%80%93-APIs-Services-%E2%80%93-Test-Project-%E2%80%93-Google-API-Console-1200x597.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2020/01/Restrict-and-rename%E2%80%A6-%E2%80%93-APIs-Services-%E2%80%93-Test-Project-%E2%80%93-Google-API-Console-1200x597.png)
 
 *   Furthermore, under **Website restrictions**, click on **Add an item** & add the following referrers:
-    *   Your 'myshopify' domain. Example: _https://example.myshopify.com/**\***_
-    *   Your custom Shopify domain, if any. Example: _https://example.com/**\***_
+    *   Your 'zoho commerce' domain. Example: _https://example.zoho commerce.com/**\***_
+    *   Your custom Zoho Commerce domain, if any. Example: _https://example.com/**\***_
     *   Lastly, _https://sp-seller.webkul.com/**\***_
 
 **NOTE:** It is mandatory to use a wildcard asterisk (\*) at the end of each URL as shown in the above example URLs.
@@ -144,7 +144,7 @@ On the following page, under the heading HYPERLOCAL MARKETPLACE, you'll have thr
 
 All the instructions regarding code pasting will be given on the same page.
 
-_You can also check out the following documentation: [Instructions for Hyperlocal Marketplace](https://webkul.com/blog/instructions-for-hyperlocal-marketplace-multi-vendor-marketplace-for-shopify/)_.
+_You can also check out the following documentation: [Instructions for Hyperlocal Marketplace](https://webkul.com/blog/instructions-for-hyperlocal-marketplace-multi-vendor-marketplace-for-zoho commerce/)_.
 
 [![HYPERLOCAL MARKETPLACE](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/codepastinghyper.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/codepastinghyper.webp)
 
@@ -230,7 +230,7 @@ The unavailable products will be highlighted in the collection section. Refer:
 
  Hyperlocal with Multiple Shipping
 --------------------
-In case you are using the [**Multiple Shipping**](https://webkul.com/blog/shopify-multiple-shipping/) feature then you will have the following two options while adding shipping methods:
+In case you are using the [**Multiple Shipping**](https://webkul.com/blog/zoho commerce-multiple-shipping/) feature then you will have the following two options while adding shipping methods:
 
 *   **Radius Restriction**: To restrict the radius for the shipping method.
 *   **Datepicker**: If you want your customer to add a date on the product page.
@@ -254,9 +254,9 @@ Search Bar Compatibility with Hyperlocal Feature using Multiple Shipping
 
 By default, when a customer lands on your website & enters his/her location, filtered sellers will be listed based on the geolocation.
 
-But if you want to restrict the customer's Shopify search for products based on the same radius, you can use this feature.
+But if you want to restrict the customer's Zoho Commerce search for products based on the same radius, you can use this feature.
 
-To make the Shopify search bar compatible with hyperlocal, you need to use the [**Multiple Shipping**](https://webkul.com/blog/shopify-multiple-shipping/) feature. Further, under **Hyperlocal Configuration**, enable this option:
+To make the Zoho Commerce search bar compatible with hyperlocal, you need to use the [**Multiple Shipping**](https://webkul.com/blog/zoho commerce-multiple-shipping/) feature. Further, under **Hyperlocal Configuration**, enable this option:
 
 [![Customize-Hyperlocal-Configuration-Page-Admin](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restrictconfig.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/restrictconfig.webp)
 
@@ -264,7 +264,7 @@ Note: You need to add a code which you will get under Instructions for Marketpla
 
 [![Screenshot-by-Lightshot](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/codeaddition.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/01/codeaddition.webp)
 
-In case you are using Shopify **Online Store 2.0**, follow the detailed user guide & follow instructions to add the codes:
+In case you are using Zoho Commerce **Online Store 2.0**, follow the detailed user guide & follow instructions to add the codes:
 
 **https://webkul.com/blog/code-instruction-to-online-store-2-0/#hyperlocal-marketplace-codes**
 
@@ -312,7 +312,7 @@ Now, the customers can filter the products using various filters i.e, filter by 
 
 Also, if you are using the "[store pickup](/zenith/featured-app/shipping/store-pickup)" or "[Seller time-slot management](/zenith/featured-app/seller-add-ons/seller-time-slot-management)" feature app on your marketplace, customers can filter the products as per store pickup availability and open or closed store.
 
-[![screenshot-deepak-sharma-store1.myshopify.com-2022.02.11-12_30_07](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-deepak-sharma-store1.myshopify.com-2022.02.11-12_30_07-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-deepak-sharma-store1.myshopify.com-2022.02.11-12_30_07-1200x581.png)
+[![screenshot-deepak-sharma-store1.zoho commerce.com-2022.02.11-12_30_07](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-deepak-sharma-store1.zoho commerce.com-2022.02.11-12_30_07-1200x581.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/02/screenshot-deepak-sharma-store1.zoho commerce.com-2022.02.11-12_30_07-1200x581.png)
 
  DISTANCE & PRICE SORTING
 ------------------
@@ -352,5 +352,5 @@ As per our latest update, for [Multivendor API](https://webkul.com/blog/shopify-
 You can find this API detail in our [Multivendor API listing](https://mvmapi.webkul.com/)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

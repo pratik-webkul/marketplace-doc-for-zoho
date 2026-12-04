@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Stock Management
 
-In the [Multivendor Marketplace](/zenith/introduction/) app for Shopify: Stock Management feature app, the Admin can manage the product stock from his sellers.
+In the [Multivendor Marketplace](/zenith/introduction/) app for Zoho Commerce: Stock Management feature app, the Admin can manage the product stock from his sellers.
 
 Admin can track the shipment while the seller has the choice to select who will fulfill the order, the admin or the seller.
 
@@ -27,11 +27,11 @@ To get this app, you have to pay 11$ (USD) per month over and above the monthly 
 ----------------
 Go to the feature app section and click on enable as shown in the screenshot below:
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/stockmanagement.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/stockmanagement.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/stockmanagement.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/stockmanagement.webp)
 
 Once you have clicked on enable, a new box will open where you need to agree:
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384788713.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384788713.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384788713.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384788713.webp)
 
 Once the charge is approved, the app is enabled and can be used.
 
@@ -51,7 +51,7 @@ Once the featured app Stock Management is enabled then in configuration menu one
 
 *   Fulfillment Configuration
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384850403.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384850403.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384850403.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/1780384850403.webp)
 
 On the Fulfilment Configuration page, the admin needs to add labels and logos to make it visible on the product description page.
 
@@ -90,25 +90,25 @@ Once the Order gets fulfilled, the details will be shown like this:-
 **Points To Be Noted:-**
 
 *   As per the Shipping Cost Distribution Configuration (Payment Configuration):- If the admin will fulfill any respective product's order then the admin will get the shipping cost. If the seller will fulfill any respective product's order then the shipping cost goes to the seller.
-*   In case of specific product fulfillment, if the admin fulfills any product's order from Shopify then, the complete order fulfillment will be managed by the admin only from Shopify end.
+*   In case of specific product fulfillment, if the admin fulfills any product's order from Zoho Commerce then, the complete order fulfillment will be managed by the admin only from Zoho Commerce end.
 
 You will have the Fulfillment Request menu on sellers menu as shown in the screenshot below:
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260446767.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260446767.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260446767.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260446767.webp)
 
 In the fulfillment request page, the admin can see all the fulfillment requests from the sellers.
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Fulfillment-Request-Admin.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Fulfillment-Request-Admin.png)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Fulfillment-Request-Admin.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Fulfillment-Request-Admin.png)
 
  Seller End
 ---------------
 New sub-menu 'Fulfillment configuration' will be added in the configuration menu of the seller panel:
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260766730.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260766730.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260766730.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260766730.webp)
 
 When you click on the Fulfilment configuration, you will get the option to choose who will fulfill the product for the customer.
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260794824.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260794824.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260794824.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260794824.webp)
 
 The seller can select whether he/she wants to fulfill the products on his own or wants the admin to fulfill the products.
 
@@ -119,7 +119,7 @@ Once the seller selects the **Self-fulfillment** service, the seller needs to up
 
 Thus, the seller will fulfill the products on his own in this case.
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260824459.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260824459.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260824459.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781260824459.webp)
 
 **In Case of Fulfillment by admin:**
 ------------------------------------
@@ -134,19 +134,19 @@ Let's see how the seller sends the product quantity to the merchant so that he c
 
 Go to the products >> product listing >> click on edit:
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600798240.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600798240.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600798240.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600798240.webp)
 
 Click on More Action >> Send It:
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600839072.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600839072.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600839072.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600839072.webp)
 
 Enter the quantity and click on send to the merchant:
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600876853.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600876853.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600876853.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600876853.webp)
 
 The seller can see the products list sent to the admin in-stock products page in the product menu.
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600989316.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600989316.webp)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600989316.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781600989316.webp)
 
 **PLEASE NOTE:-**
 -----------------
@@ -198,14 +198,14 @@ Here admin would be able to see the order status and other details as shown belo
 
 [![list](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601632987.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/06/781601632987.webp)
 
- Shopify Store Front
+ Zoho Commerce Store Front
 -------------
 If the seller selects the product "fulfilled by the admin" then it will be shown on the product page.  
 Please refer to the screenshot below:  
 
-[![Multivendor Marketplace for Shopify: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Designer-Shoes-–-stock-management-demo.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Designer-Shoes-–-stock-management-demo.png)
+[![Multivendor Marketplace for Zoho Commerce: Stock Management](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Designer-Shoes-–-stock-management-demo.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2018/03/Designer-Shoes-–-stock-management-demo.png)
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

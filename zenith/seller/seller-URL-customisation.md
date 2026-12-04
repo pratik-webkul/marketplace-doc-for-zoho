@@ -7,7 +7,7 @@ author: Chirag Tyagi
 # User Guide for Seller Url Customisation
 
 
-In this documentation, we'll find out how the admin can customize the seller login URL/seller subdomain for [Multi-Vendor Marketplace App](/zenith/introduction/) for Shopify.
+In this documentation, we'll find out how the admin can customize the seller login URL/seller subdomain for [Multi-Vendor Marketplace App](/zenith/introduction/) for Zoho Commerce.
 
 Note: During the app Installation and onboarding process. You can now modify the part of your existing(default) Seller URL that appears before ".sp-seller.webkul.com" once
 
@@ -18,11 +18,11 @@ Steps to Customize Seller Login URL:
 
 ### In case you are using any other Web hosting Services other than Cloudflare
 
-You need to create a CNAME record through your web hosting platform, such as GoDaddy, Shopify, Domain Factory, etc.
+You need to create a CNAME record through your web hosting platform, such as GoDaddy, Zoho Commerce, Domain Factory, etc.
 
-As an example, we will use Shopify here:
+As an example, we will use Zoho Commerce here:
 
-Visit your **Shopify backend** > **Setting** \> **Domains**.
+Visit your **Zoho Commerce backend** > **Setting** \> **Domains**.
 
 Select the Domain.
 
@@ -63,5 +63,5 @@ Next, enter the required details, such as the **Name**, and set the **Target** t
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

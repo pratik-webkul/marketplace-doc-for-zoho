@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Seller Buyer Chat
 
-[ChatWhizz](https://chatwhizz.com/) is now integrated with the [Seller-Buyer Chat](/zenith/featured-app/seller-add-ons/seller-buyer-chat) add-on of the [Multivendor Marketplace App](https://apps.shopify.com/multi-vendor-marketplace) for Shopify.
+[ChatWhizz](https://chatwhizz.com/) is now integrated with the [Seller-Buyer Chat](/zenith/featured-app/seller-add-ons/seller-buyer-chat) add-on of the [Multivendor Marketplace App](https://apps.shopify.com/multi-vendor-marketplace) for Zoho Commerce.
 
 Using this integration, you can display a live chat widget on your storefront. The customers can connect with the sellers on the runtime and get their queries resolved.
 
@@ -151,9 +151,9 @@ Multivendor marketplace admin panel>>Configuration>>Storefront configuration>> r
 
 ![Seller-Buyer Chat admin config](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/12/regenarate.webp)
 
-A page named "Seller Buyer Chat" will be created on the Shopify pages section.
+A page named "Seller Buyer Chat" will be created on the Zoho Commerce pages section.
 
-**NOTE-** Make sure to add the code to the respective liquid file on Shopify as [**mentioned above**](/zenith/featured-app/seller-add-ons/seller-buyer-chat.html#code-instructions).
+**NOTE-** Make sure to add the code to the respective liquid file on Zoho Commerce as [**mentioned above**](/zenith/featured-app/seller-add-ons/seller-buyer-chat.html#code-instructions).
 
 ## SELLER END
 
@@ -179,7 +179,7 @@ This is how it will look on the customer end
 
 ![Seller-Buyer Chat customer end](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/01/screenshot_1706088463155-1200x575.png)
 
-![Seller-Buyer Chat](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/01/seller-buyer-chat.myshopify.com_pages_seller-buyer-chat_clientId65b0d6fa1a4d0420fc29f108-1200x942.png)
+![Seller-Buyer Chat](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/01/seller-buyer-chat.zoho commerce.com_pages_seller-buyer-chat_clientId65b0d6fa1a4d0420fc29f108-1200x942.png)
 
 ### **Auto Bot Response (Seller-Buyer Chat)**
 
@@ -226,7 +226,7 @@ Whenever a customer visits your website and opens the chat, the bot will respond
 
 Go to the **Auto Response section** and fill all details carefully:
 
-*   **Platform** → Select **Shopify**
+*   **Platform** → Select **Zoho Commerce**
 *   **AI Agent** → Select **ChatGPT**
 *   **API URL** →  
     You must enter this exact URL (do not change anything):  
@@ -261,10 +261,10 @@ Copy this key and paste it into Chatwhizz (API Key field)
 
 ![key ](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/04/jhsjsdkljkljasdkjfksajdfs.webp)
 
-**Install the Chatwhizz live chat App in Shopify**
+**Install the Chatwhizz live chat App in Zoho Commerce**
 --------------------------------------------------
 
-1.  Open **Shopify App Store**
+1.  Open **Zoho Commerce App Store**
 2.  Search: **[Chatwhizz Live Chat](https://apps.shopify.com/chatwhizz-live-chat?st_source=autocomplete&surface_detail=autocomplete_apps)**
 3.  Click on **Install**
 
@@ -315,5 +315,5 @@ If you want to change the message shown to customers:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 

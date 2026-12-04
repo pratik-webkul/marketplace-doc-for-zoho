@@ -7,17 +7,17 @@ author: Chirag Tyagi
 
 # User Guide for Digital Storage
 
-If you are looking to build a marketplace with no restriction of shop type then [Multi-Vendor Marketplace for Shopify](/zenith/introduction/) is the solution.
+If you are looking to build a marketplace with no restriction of shop type then [Multi-Vendor Marketplace for Zoho Commerce](/zenith/introduction/) is the solution.
 
 Selling physical as well as digital products on this Multi-Vendor Marketplace is really flexible & easy.
 
-In **Multivendor Marketplace App** for Shopify, a merchant can set up a store for physical (normal) products, digital products & even both.
+In **Multivendor Marketplace App** for Zoho Commerce, a merchant can set up a store for physical (normal) products, digital products & even both.
 
 They can easily select the **Shop Type** from the app's configuration section. Check out: [Sell Digital Products on MultiVendor Marketplace](/zenith/products/digital-products)
 
 Now, for adding digital products to your multivendor store, you require digital storage. The app in itself comes with defined storage depending on the subscription plan.
 
-The digital storage provided in the Multivendor Marketplace for Shopify depends on the plan that you have activated:
+The digital storage provided in the Multivendor Marketplace for Zoho Commerce depends on the plan that you have activated:
 
 *   Max Plan ($100/month)- 15 GB digital storage
 *   Executive Plan ($40/month)- 5 GB digital storage
@@ -150,12 +150,12 @@ The redirected page:
 *   **Manifest**: This will store the manifest details. (Only for merchants using ‘[PWA for Sellers](/zenith/featured-app/seller-add-ons/pwa)‘ feature app.)
 *   **Manifest Icon**: This will store the image used in the manifest configuration. (Only for merchants using ‘[PWA for Sellers](/zenith/featured-app/seller-add-ons/pwa)‘ feature app.)
 *   **PWA Icon**: This will store the PWA icon used in your marketplace. (Only for merchants using ‘[PWA for Sellers](/zenith/featured-app/seller-add-ons/pwa)‘ feature app.)
-*   **OG Image**: Will store the OG image used in ‘[PWA for sellers](/zenith/featured-app/seller-add-ons/pwa)‘ & ‘[Create an app for sellers](/zenith/featured-app/connector/seller-shopify-store-connector)‘ feature app.
+*   **OG Image**: Will store the OG image used in ‘[PWA for sellers](/zenith/featured-app/seller-add-ons/pwa)‘ & ‘[Create an app for sellers](/zenith/featured-app/connector/seller-zoho commerce-store-connector)‘ feature app.
 
 #### 💡 Need Help?
 
 Drop your query/suggestion at support@webkul.com or create your ticket at [Webkul UV Desk](https://webkul.uvdesk.com/en/customer/create-ticket/)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Shopify ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
 
