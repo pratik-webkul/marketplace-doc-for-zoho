@@ -191,5 +191,5 @@ Go to Multivendor Admin Panel>> Configuration>>Zoho Commerce private apps>> Clic
 Otherwise, the access token will get expired and no API call gets hit from the Multi-vendor app.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

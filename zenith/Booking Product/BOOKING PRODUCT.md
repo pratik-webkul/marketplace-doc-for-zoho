@@ -519,5 +519,5 @@ Follow the below link to use the demo of Multivendor Marketplace-Booking app for
 [https://multivendor-booking-demo.zoho commerce.com/pages/demo](https://multivendor-booking-demo.zoho commerce.com/pages/demo)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

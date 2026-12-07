@@ -46,5 +46,5 @@ Configuration-> Products -> Products listing -> Click on "Edit button" of "Actio
 
 ### DEMO
 
-Check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

@@ -118,5 +118,5 @@ You can drop your suggestions for further improving this module at support@webk
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

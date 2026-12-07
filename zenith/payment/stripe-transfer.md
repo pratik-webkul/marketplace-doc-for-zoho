@@ -117,4 +117,4 @@ Also, the Admin won’t be able to choose the ‘pay after’ as delivery or ful
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)

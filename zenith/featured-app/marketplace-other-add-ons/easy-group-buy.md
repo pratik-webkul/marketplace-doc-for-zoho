@@ -131,5 +131,5 @@ You can access groups by navigating to Product >> Group Buy Groups.
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

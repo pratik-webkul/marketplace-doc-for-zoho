@@ -127,5 +127,5 @@ Multivendor Marketplace Seller Vacation Demo Details
 
 Follow the below links and credentials to use the demo of  Multi-vendor Marketplace app:
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

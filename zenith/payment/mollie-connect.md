@@ -6,7 +6,7 @@ author: Chirag Tyagi
 
 # User guide for Mollie Connect
 
-The Mollie Connect integration for the [Multivendor Marketplace Application](https://apps.shopify.com/multi-vendor-marketplace) enables the admin to route payments between the admin and sellers through [Mollie](https://www.mollie.com/),
+The Mollie Connect integration for the [Multivendor Marketplace Application](https://www.wix.com/app-market/multi-vendor-marketplace) enables the admin to route payments between the admin and sellers through [Mollie](https://www.mollie.com/),
 
 The routing is based on the configured payment routing rules set by the admin in Mollie
 
@@ -150,4 +150,4 @@ Furthermore, if you require any assistance or consultancy, please raise a suppor
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)

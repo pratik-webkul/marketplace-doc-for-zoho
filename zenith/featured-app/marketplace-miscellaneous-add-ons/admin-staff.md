@@ -129,5 +129,5 @@ Enable this option to restrict Admin/Staff users from accessing the app through 
 
 ### Demo Link
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

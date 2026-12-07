@@ -173,4 +173,4 @@ That’s all about the Shiprocket Shipping Feature App.
 ### Demo
 
 Link to check the demo of Multi-vendor Marketplace app for Zoho Commerce:   
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)

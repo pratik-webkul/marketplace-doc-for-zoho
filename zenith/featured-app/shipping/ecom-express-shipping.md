@@ -124,4 +124,4 @@ That is how the Ecom Express Shipping feature app works to manage the order fulf
 
 ### Demo
 
-Please check the Demo here: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Please check the Demo here: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)

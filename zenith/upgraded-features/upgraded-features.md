@@ -1022,6 +1022,6 @@ A toggle button has been added to the **Listing and Edit pages**, allowing users
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 
 Keep following this blog of ours to know about all the recent updates.

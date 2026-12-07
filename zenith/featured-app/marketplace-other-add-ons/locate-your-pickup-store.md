@@ -103,5 +103,5 @@ He/She can only activate or deactivate the Seller store location by clicking on 
 [![cdasdcs](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/11/cdasdcs-1200x451.png)](https://cdnblog.webkul.com/blog/wp-content/uploads/2022/11/cdasdcs-1200x451.png)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

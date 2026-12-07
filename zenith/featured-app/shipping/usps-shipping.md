@@ -179,4 +179,4 @@ DEMO
 
 Follow the below links and credentials to use the demo of the Multi-vendor Marketplace app for Zoho Commerce:
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)

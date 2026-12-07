@@ -159,5 +159,5 @@ This way you and your sellers can add Product Feeds using this feature app.
 
 ### Demo
 
-Check the Demo: [https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile](https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile)
+Check the Demo: [https://webkul.bookingcommerce.com/en/zoho-commercepages/seller-profile](https://webkul.bookingcommerce.com/en/zoho-commercepages/seller-profile)
 !

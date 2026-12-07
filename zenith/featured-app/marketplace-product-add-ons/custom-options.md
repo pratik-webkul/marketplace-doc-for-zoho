@@ -901,4 +901,4 @@ with
 
 ### Demo
 
-Check the demo of the Multi-vendor Marketplace App: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check the demo of the Multi-vendor Marketplace App: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)

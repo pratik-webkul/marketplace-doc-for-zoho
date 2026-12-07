@@ -175,5 +175,5 @@ To check other Shipping Services integrated with the App, [**Click Here**](/zen
 Thank you for taking the time to read our blog. To stay up-to-date with our latest articles, please stay connected with us.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

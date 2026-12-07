@@ -352,5 +352,5 @@ As per our latest update, for [Multivendor API](https://webkul.com/blog/shopify-
 You can find this API detail in our [Multivendor API listing](https://mvmapi.webkul.com/)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

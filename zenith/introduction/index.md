@@ -9,7 +9,7 @@ author: Webkul Team
 # User Guide for Multivendor Marketplace
 
 Introduction to the Multivendor Marketplace App for Zoho Commerce
-The [Zoho Commerce Multivendor Marketplace App by Webkul](https://apps.shopify.com/multi-vendor-marketplace) is a powerful solution that transforms any Zoho Commerce store into a fully functional marketplace. With this app, store owners can invite multiple vendors to sell their products through a single storefront, creating an ecosystem similar to Amazon, Etsy, or eBay,all within Zoho Commerce.
+The [Zoho Commerce Multivendor Marketplace App by Webkul](https://www.wix.com/app-market/multi-vendor-marketplace) is a powerful solution that transforms any Zoho Commerce store into a fully functional marketplace.
 
 Designed for flexibility and scalability, the app allows merchants to manage vendor registrations, assign products, set commission rules, and handle orders effortlessly. Vendors get a dedicated dashboard to manage their products, orders, and profile, while the admin retains full control over the store.
 
@@ -21,7 +21,7 @@ Vendor registration & approval system
 Commission management (global, category-wise, vendor-wise)
 Separate vendor dashboards
 Product, order, and shipping management
-Wide range of add-ons for enhanced functionality (e.g., seller subscriptions, reviews, memberships, etc.)
+Wide range of add-ons for enhanced functionality
 With over a decade of expertise, Webkul ensures robust support, regular updates, and feature-rich enhancements to empower entrepreneurs and enterprises building on Zoho Commerce.
 
 

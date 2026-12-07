@@ -69,4 +69,4 @@ So this way admin, as well as seller, can use Multilevel Collection at the produ
 
 ### DEMO DETAILS
 
-Check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)

@@ -223,5 +223,5 @@ So, that’s all about the Delivery Slot Management app for the seller.
 Please check the **Demo** here: [https://delivery-slot-management-demo.zoho commerce.com/pages/demo](https://delivery-slot-management-demo.zoho commerce.com/pages/demo)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

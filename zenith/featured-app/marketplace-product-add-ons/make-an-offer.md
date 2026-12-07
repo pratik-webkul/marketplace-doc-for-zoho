@@ -360,5 +360,5 @@ Check the Demo of Make an Offer App:
 [https://multivendor-makeanoffer.zoho commerce.com/products/travel-bags-1](https://multivendor-makeanoffer.zoho commerce.com/products/travel-bags-1)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

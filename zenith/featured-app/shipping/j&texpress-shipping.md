@@ -108,4 +108,4 @@ Shipping Label via J&T Express
 DEMO
 ----
 
-Link to check the demo of Multi-vendor Marketplace app for Zoho Commerce: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Link to check the demo of Multi-vendor Marketplace app for Zoho Commerce: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)

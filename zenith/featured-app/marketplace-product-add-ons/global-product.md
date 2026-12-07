@@ -638,5 +638,5 @@ To search for a Global Product:
 Follow the below links and credentials to check the demo of the Global Product Feature app: [https://multivendor-global-product.zoho commerce.com/pages/demo](https://multivendor-global-product.zoho commerce.com/pages/demo)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

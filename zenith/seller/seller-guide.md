@@ -135,4 +135,4 @@ The feedback submenu will show all the feedback received by the seller from the 
 
 ### Multivendor Marketplace: Seller Guide Demo
 
-Further, check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Further, check out: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)

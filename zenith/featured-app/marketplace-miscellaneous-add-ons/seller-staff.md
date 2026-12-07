@@ -170,5 +170,5 @@ This enhancement provides greater flexibility in managing staff access and helps
 
 Follow the below links to use the demo of Multivendor Marketplace app for Zoho Commerce:
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

@@ -115,5 +115,5 @@ The admin created an instance and instance is in active status for 2 hours then 
 But in case the instance is in active state for more than 2 hours then you will be charged 5$ per hour.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

@@ -490,5 +490,5 @@ This was all about the **Ask a Question app**.
 Go to the below link to use the demo: [https://multivendor-ask-a-question.zoho commerce.com/pages/demo](https://multivendor-ask-a-question.zoho commerce.com/pages/demo)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

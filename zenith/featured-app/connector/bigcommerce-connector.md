@@ -183,6 +183,6 @@ that he wants to sync with the Barcode field in Admin Zoho Commerce by navigatin
 Demo Details
 ------------
 
-Follow the below link to use the demo of Multi-vendor Marketplace app: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Follow the below link to use the demo of Multi-vendor Marketplace app: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)
 
 Thanks for reading !!

@@ -351,5 +351,5 @@ The Order page displays inputs for box dimensions, dunnage dimensions, and contr
 [![ord](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/ones.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/07/ones.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

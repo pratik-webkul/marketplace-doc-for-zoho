@@ -91,5 +91,5 @@ After this, you will receive the tracking number for the product, along with the
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy6-1200x518.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/11/sbeedy6-1200x518.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

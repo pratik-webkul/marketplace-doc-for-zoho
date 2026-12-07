@@ -111,5 +111,5 @@ The Seller KYC feature in the Multivendor Marketplace app allows sellers to comp
 This helps ensure that seller information is accurate while promoting trust across the platform.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

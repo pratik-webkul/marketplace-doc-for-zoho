@@ -889,7 +889,7 @@ E-SIGNATURE
 
 [![image](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/esign.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/11/esign.webp)
 
-Using our E-Signature Feature app in the [Multivendor Marketplace App for Zoho Commerce, admins,](https://apps.shopify.com/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
+Using our E-Signature Feature app in the [Multivendor Marketplace App for Zoho Commerce, admins,](https://www.wix.com/app-market/multi-vendor-marketplace) and sellers can effortlessly create E-Signature documents.
 
 These documents can be connected to seller products, allowing customers to sign them before adding items to their cart, streamlining the shopping experience.
 
@@ -1444,5 +1444,5 @@ To know more about this feature app, do refer to the [**user guide.**](/zenith/f
 In case of any query regarding any of the feature apps, email at support@webkul.com
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

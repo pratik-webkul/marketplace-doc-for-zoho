@@ -7,7 +7,7 @@ author: Chirag Tyagi
 
 # User Guide for Seller Buyer Chat
 
-[ChatWhizz](https://chatwhizz.com/) is now integrated with the [Seller-Buyer Chat](/zenith/featured-app/seller-add-ons/seller-buyer-chat) add-on of the [Multivendor Marketplace App](https://apps.shopify.com/multi-vendor-marketplace) for Zoho Commerce.
+[ChatWhizz](https://chatwhizz.com/) is now integrated with the [Seller-Buyer Chat](/zenith/featured-app/seller-add-ons/seller-buyer-chat) add-on of the [Multivendor Marketplace App](https://www.wix.com/app-market/multi-vendor-marketplace) for Zoho Commerce.
 
 Using this integration, you can display a live chat widget on your storefront. The customers can connect with the sellers on the runtime and get their queries resolved.
 
@@ -315,5 +315,5 @@ If you want to change the message shown to customers:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

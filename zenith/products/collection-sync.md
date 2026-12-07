@@ -57,5 +57,5 @@ The seller can view the smart collection either as shown in the above screenshot
 
 ### Zoho Commerce Multivendor Marketplace Demo
 
-Check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

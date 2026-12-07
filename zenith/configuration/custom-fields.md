@@ -432,7 +432,7 @@ Now if you want to update multiple custom fields at once?
 [![edit in bulk ](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/save-edited.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/07/save-edited.webp)
 
 Don't have a marketplace but want to build one?  
-Get the app: [Multi-Vendor Marketplace for Zoho Commerce](https://apps.shopify.com/multi-vendor-marketplace).
+Get the app: [Multi-Vendor Marketplace for Zoho Commerce](https://www.wix.com/app-market/multi-vendor-marketplace).
 
 ## New Configuration: Permission for Seller in Custom Fields
 
@@ -533,4 +533,4 @@ To use this feature:
 
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)

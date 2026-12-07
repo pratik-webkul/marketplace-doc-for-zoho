@@ -299,5 +299,5 @@ Then at checkout page customer will get
                 If no shipping is common between both sellers than the customer will not be able to checkout out(in that case the customer has to check out each product individually).
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

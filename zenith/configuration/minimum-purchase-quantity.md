@@ -112,5 +112,5 @@ Moreover, in any case, if the customer adds a lesser quantity than the required 
 [Minimum Purchase Amount: Multi-vendor Marketplace for Zoho Commerce](/zenith/configuration/minimum-purchase-amount)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

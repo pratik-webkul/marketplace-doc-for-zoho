@@ -281,8 +281,8 @@ markdown: {
     nav: [
       // { text: 'Zenith Theme', link: '/zenith/introduction/' },
       { text: 'Webkul', link: 'https://webkul.com/' },
-      { text: 'Get App', link: 'https://apps.shopify.com/multi-vendor-marketplace' },
-      { text: 'Book a Demo', link: 'https://egsma.io/shopify-multivendor-marketplace/' },
+      { text: 'Get App', link: 'https://www.wix.com/app-market/multi-vendor-marketplace' },
+      { text: 'Book a Demo', link: 'https://webkul.bookingcommerce.com/en/zoho-commerce' },
       { text: 'Support', link: 'https://webkul.uvdesk.com/en/customer/create-ticket/' }
 
     ],
@@ -587,17 +587,17 @@ markdown: {
           {text:'Zone wise shipping',link:'/zenith/marketplace-shipping/zone-wise-shipping'},
           ]
         },
-        {
-          text: 'Whitelisted IPs',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Whitelisted IPs',
-              link: '/zenith/whitelisted-IPs/whitelisted-IPs'
-            }
-          ]
-        },
+        // {
+        //   text: 'Whitelisted IPs',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Whitelisted IPs',
+        //       link: '/zenith/whitelisted-IPs/whitelisted-IPs'
+        //     }
+        //   ]
+        // },
         // {
         //   text: 'Distributed Marketplace',
         //   collapsible: true,
@@ -609,65 +609,65 @@ markdown: {
         //     }
         //   ]
         // },
-        {
-          text: 'Hyperlocal Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Hyperlocal marketplace',
-              link: '/zenith/hyperlocal-marketplace/hyperlocal-marketplace'
-            }
-          ]
-        },
-        {
-          text: 'Digital Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'E book marketplace',
-              link: '/zenith/digital-marketplace/e-book-marketplace'
-            },
-            {
-              text: 'Music marketplace',
-              link: '/zenith/digital-marketplace/music-marketplace'
-            }
-          ]
-        },
-        {
-          text: 'B2B Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'B2B marketplace',
-              link: '/zenith/B2B-marketplace/B2B-marketplace'
-            }
-          ]
-        },
-        {
-          text: 'C2C Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'C2C marketplace',
-              link: '/zenith/C2C-marketplace/C2C-marketplace'
-            }
-          ]
-        },
-        {
-          text: 'Auction Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Auction marketplace',
-              link: '/zenith/auction-marketplace/auction-marketplace'
-            }
-          ]
-        },
+        // {
+        //   text: 'Hyperlocal Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Hyperlocal marketplace',
+        //       link: '/zenith/hyperlocal-marketplace/hyperlocal-marketplace'
+        //     }
+        //   ]
+        // },
+        // {
+        //   text: 'Digital Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'E book marketplace',
+        //       link: '/zenith/digital-marketplace/e-book-marketplace'
+        //     },
+        //     {
+        //       text: 'Music marketplace',
+        //       link: '/zenith/digital-marketplace/music-marketplace'
+        //     }
+        //   ]
+        // },
+        // {
+        //   text: 'B2B Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'B2B marketplace',
+        //       link: '/zenith/B2B-marketplace/B2B-marketplace'
+        //     }
+        //   ]
+        // },
+        // {
+        //   text: 'C2C Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'C2C marketplace',
+        //       link: '/zenith/C2C-marketplace/C2C-marketplace'
+        //     }
+        //   ]
+        // },
+        // {
+        //   text: 'Auction Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Auction marketplace',
+        //       link: '/zenith/auction-marketplace/auction-marketplace'
+        //     }
+        //   ]
+        // },
         // {
         //   text: 'Service-Based Marketplace',
         //   collapsible: true,
@@ -721,17 +721,17 @@ markdown: {
         //     }
         //   ]
         // },
-        {
-          text: 'Freelancing Marketplace',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Freelancing marketplace',
-              link: '/zenith/freelancing-marketplace/freelancing-marketplace'
-            }
-          ]
-        },
+        // {
+        //   text: 'Freelancing Marketplace',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Freelancing marketplace',
+        //       link: '/zenith/freelancing-marketplace/freelancing-marketplace'
+        //     }
+        //   ]
+        // },
         // {
         //   text: 'Creator & Print-on-Demand Marketplace',
         //   collapsible: true,
@@ -747,28 +747,28 @@ markdown: {
         //     }
         //   ]
         // },
-        {
-          text: 'Digital Storage',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Digital Storage',
-              link: '/zenith/digital-storage/digital-storage'
-            }
-          ]
-        },
-        {
-          text: 'Subscription Pause',
-          collapsible: true,
-          collapsed: true,
-          items: [
-            {
-              text: 'Subscription Pause',
-              link: '/zenith/subscription-plan/subscription-plan'
-            }
-          ]
-        },
+        // {
+        //   text: 'Digital Storage',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Digital Storage',
+        //       link: '/zenith/digital-storage/digital-storage'
+        //     }
+        //   ]
+        // },
+        // {
+        //   text: 'Subscription Pause',
+        //   collapsible: true,
+        //   collapsed: true,
+        //   items: [
+        //     {
+        //       text: 'Subscription Pause',
+        //       link: '/zenith/subscription-plan/subscription-plan'
+        //     }
+        //   ]
+        // },
         // {
         //   text: 'Ask a Question',
         //   collapsible: true,

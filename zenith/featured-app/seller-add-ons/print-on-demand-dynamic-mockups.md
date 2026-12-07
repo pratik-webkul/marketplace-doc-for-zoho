@@ -126,5 +126,5 @@ The product will appear in the store, allowing customers to view and purchase it
 This was all about the **Print-On-Demand Products: Dynamic Mockups** featured App for the **Multivendor Marketplace** for **Zoho Commerce**.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

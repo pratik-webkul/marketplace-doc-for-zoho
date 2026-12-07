@@ -148,5 +148,5 @@ TLS is the upgraded version of SSL as it uses stronger encryption algorithms as 
 DEMO
 ----
 
-[https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+[https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

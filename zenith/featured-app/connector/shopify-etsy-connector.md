@@ -194,5 +194,5 @@ Demo Details
 
 Moreover, follow the below links and credentials to use the demo of the Multivendor Marketplace app:
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

@@ -179,5 +179,5 @@ In the price rule menu, the seller can create a price rule to manage the price o
 [![screenshot_1697042967585](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/acl.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2026/05/acl.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

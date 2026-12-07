@@ -8,7 +8,7 @@ author: Webkul Team
 # User Guide for Multivendor Marketplace Documentation
 
 
-[Multivendor Marketplace App for Zoho Commerce](https://store.webkul.com/Zoho Commerce-Multi-Vendor-Marketplace.html) is here with a new theme now and it would be really exciting to learn about its functions for the Admin and the Seller.
+[Multivendor Marketplace App for Zoho Commerce](https://store.webkul.com/multi-vendor-marketplace-for-zoho-commerce.html) is here with a new theme now and it would be really exciting to learn about its functions for the Admin and the Seller.
 
 This guide will help you to understand the new theme and its functionalities.
 
@@ -16,7 +16,7 @@ Multivendor Marketplace App is the ultimate tool to convert your store into a fu
 
 Here, multiple sellers can register who can sell their products locally or globally and the admin can charge a commission on each seller's earnings.
 
-Firstly, let's see how to install the Multivendor App on the Zoho Commerce Store.
+<!-- Firstly, let's see how to install the Multivendor App on the Zoho Commerce Store.
 
  ### Video Guide: App Installation
 
@@ -30,7 +30,7 @@ Firstly, let's see how to install the Multivendor App on the Zoho Commerce Store
     style="position: absolute; top:0; left:0; width:100%; height:100%; border-radius:12px;"
   >
   </iframe>
-</div>
+</div> -->
 
 <!--### Import configurations from other Zoho Commerce store
 
@@ -73,8 +73,8 @@ More interactive dashboard for the Admin and the Sellers both.*   Translation ma
 *   The Admin can now create the subcategories of a particular collection for the product page with the help of our new feature name "[Multilevel collection](/zenith/products/multilevel-collection)".
 *   Admin can now add the staff members and assign permissions to them to manage the activities on the admin panel with the help of our new feature app named "[Admin staff"](/zenith/featured-app/marketplace-miscellaneous-add-ons/admin-staff).
 *   He can also allow his sellers to add the staff to manage the activities on the seller panel with the help of our new feature app "[Seller Staff](/zenith/featured-app/marketplace-miscellaneous-add-ons/seller-staff)".
-*   Sellers can now disable their products or can sell their products (with a message display) for customers if in case he/she is not available to fulfill the orders with the help of "[Seller Vacation](/zenith/featured-app/seller-add-ons/seller-vacation-app)" feature app.
-*   Both admin and Sellers can now add booking products on their end and allow more than one customer to book a slot at a time using the [Booking Product](/zenith/featured-app/marketplace-product-add-ons/booking-product) feature app which is now integrated with [Booking App for Zoho Commerce](https://webkul.com/blog/zoho commerce-booking-app/) by Webkul.
+<!-- *   Sellers can now disable their products or can sell their products (with a message display) for customers if in case he/she is not available to fulfill the orders with the help of "[Seller Vacation](/zenith/featured-app/seller-add-ons/seller-vacation-app)" feature app. -->
+<!-- *   Both admin and Sellers can now add booking products on their end and allow more than one customer to book a slot at a time using the [Booking Product](/zenith/featured-app/marketplace-product-add-ons/booking-product) feature app which is now integrated with [Booking App for Zoho Commerce](https://webkul.com/blog/zoho commerce-booking-app/) by Webkul. -->
 *   Now, Product Custom Fields are also exported in Order export CSV.
 
 ### Understanding the Menus

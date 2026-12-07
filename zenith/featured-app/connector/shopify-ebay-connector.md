@@ -299,5 +299,5 @@ To edit product details, sellers need to follow these steps:
 That’s all about the Zoho Commerce eBay Connector Feature App, which allows admins to easily enable their sellers to connect their eBay stores with the admin’s Zoho Commerce store.
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

@@ -168,5 +168,5 @@ The **Favorite Products** section is now available on the seller dashboard, allo
 
 ### Multivendor Marketplace App for Zoho Commerce: Favorite Product/Seller Demo
 
-Check out: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Check out: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

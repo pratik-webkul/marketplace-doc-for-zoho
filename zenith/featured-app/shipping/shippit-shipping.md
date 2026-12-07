@@ -179,5 +179,5 @@ Additionally, It is the same for the print Manifest, click on Actions > Print Ma
 [![Manifest report](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/jkl-3.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2024/12/jkl-3.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

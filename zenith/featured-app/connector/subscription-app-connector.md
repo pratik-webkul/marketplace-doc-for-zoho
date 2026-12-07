@@ -156,5 +156,5 @@ If they want to see more details about a specific subscription, they can click o
 [![Product Subscription feature -view-order](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/04/subscription-view-order-1200x626.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/04/subscription-view-order-1200x626.webp)
 ### SCHEDULE DEMO
 
-[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://egsma.io/shopify-multivendor-marketplace/)
+[Click here to Schedule the demo of Multivendor marketplace App for Zoho Commerce ](https://webkul.bookingcommerce.com/en/zoho-commerce)
 

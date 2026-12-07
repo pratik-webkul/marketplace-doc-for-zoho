@@ -140,6 +140,6 @@ So, that's all about the Squarespace Connector feature app.
 
 ### Demo **Details**
 
-Follow the below link to use the demo of the Multi-vendor Marketplace app: [https://egsma.io/shopify-multivendor-marketplace/](https://egsma.io/shopify-multivendor-marketplace/)
+Follow the below link to use the demo of the Multi-vendor Marketplace app: [https://webkul.bookingcommerce.com/en/zoho-commerce](https://webkul.bookingcommerce.com/en/zoho-commerce)
 
 Thanks for reading !!

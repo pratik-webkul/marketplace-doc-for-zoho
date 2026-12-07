@@ -109,5 +109,5 @@ This is how the Route Insurance Feature App works.
 Demo Details
 ------------
 
-You can check the demo of the Multivendor Marketplace App for Zoho Commerce: [https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile](https://egsma.io/shopify-multivendor-marketplace/pages/seller-profile)
+You can check the demo of the Multivendor Marketplace App for Zoho Commerce: [https://webkul.bookingcommerce.com/en/zoho-commercepages/seller-profile](https://webkul.bookingcommerce.com/en/zoho-commercepages/seller-profile)
 
