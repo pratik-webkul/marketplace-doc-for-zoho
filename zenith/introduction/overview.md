@@ -93,16 +93,16 @@ With this, you can manage the Configuration of the App.
 
 [![dashboard](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/configuration.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/configuration.webp)
 
-**Instruction for Marketplace**
+<!-- **Instruction for Marketplace**
 ---------------------------------
 
 [![Details Multivendor Marketplace for Zoho Commerce by Webkul](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/instruction-1-scaled.webp)](https://cdnblog.webkul.com/blog/wp-content/uploads/2025/08/instruction-1-scaled.webp)
 
-This includes all the information, which was there in the "configuration" menu before, i.e., the old theme.
+<!-- This includes all the information, which was there in the "configuration" menu before, i.e., the old theme. -->
 
-From here, the admin can view all the instructions provided for the configuration of the marketplace.
+<!-- From here, the admin can view all the instructions provided for the configuration of the marketplace. -->
 
-> In case you need help with adding the codes, feel free to connect via **support@webkul.com**
+<!-- > In case you need help with adding the codes, feel free to connect via **support@webkul.com** --> 
 
 **General Configuration**
 --------------------------
