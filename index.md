@@ -1,10 +1,9 @@
+---
+layout: page
+---
+
 <script setup>
-import { useRouter } from 'vitepress'
-import { onMounted } from 'vue'
-
-const router = useRouter()
-
-onMounted(() => {
-  router.go('/zenith/introduction/')
-})
+import GuideHome from './.vitepress/theme/GuideHome.vue'
 </script>
+
+<GuideHome />
